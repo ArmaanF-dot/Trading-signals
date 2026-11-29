@@ -1032,7 +1032,8 @@
   const VIEWS = ["overview", "markets", "portfolio", "calendar", "travel", "world", "fight", "signals", "data", "tools"];
   function showView(v, { scroll = true } = {}) {
     if (!VIEWS.includes(v)) v = "overview";
-    for (const el of document.querySelectorAll(".view")) el.hidden = el.dataset.view !== v;
+    const from = VIEWS.indexOf(store.get("view", "overview")), dir = VIEWS.indexOf(v) >= from ? "r" : "l";
+    for (const el of document.querySelectorAll(".view")) { el.hidden = el.dataset.view !== v; if (!el.hidden) { el.dataset.dir = dir; el.style.animation = "none"; void el.offsetWidth; el.style.animation = ""; } }
     for (const b of document.querySelectorAll("#tabs [data-go]")) { const on = b.dataset.go === v; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); }
     store.set("view", v);
     if (location.hash.slice(1) !== v) history.replaceState(null, "", "#" + v);
