@@ -1,0 +1,515 @@
+{
+ "generated_at": "2026-11-29T03:18:16+00:00",
+ "window_days": 7,
+ "counts": {
+  "gdelt": 21,
+  "ofsi": 10,
+  "usgs": 2
+ },
+ "items": [
+  {
+   "id": "gdelt:b34acae5c15b9a58",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T21:15:00+00:00",
+   "title": "Data breach exposes New Mexico Cancer Center patient medical information",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.abqjournal.com/business/data-breach-exposes-new-mexico-cancer-center-patients-medical-information/3170429",
+   "tickers": [],
+   "zones": [
+    "abqjournal.com"
+   ]
+  },
+  {
+   "id": "gdelt:28df043c6b8bceaf",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-11-28T20:30:00+00:00",
+   "title": "Southern California 5 . 0 Earthquake Hits Near Manhattan Beach as Shoppers Gather and Refinery Smoke Rises",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.ibtimes.co.uk/southern-california-earthquake-refinery-smoke-1835391",
+   "tickers": [],
+   "zones": [
+    "ibtimes.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:efe9017f4161ae51",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T19:45:00+00:00",
+   "title": "UK pensions department says cyberattack hit services , payments unaffected",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://arynews.tv/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected",
+   "tickers": [],
+   "zones": [
+    "arynews.tv"
+   ]
+  },
+  {
+   "id": "gdelt:fca5ce7f19c66921",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T19:45:00+00:00",
+   "title": "Cyberattack hits united kingdom pensions and welfare department online services",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.business-standard.com/world-news/cyberattack-hits-uk-pensions-and-welfare-department-s-online-services-126112801004_1.html",
+   "tickers": [],
+   "zones": [
+    "business-standard.com"
+   ]
+  },
+  {
+   "id": "gdelt:a2d856c90c77cf60",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T18:30:00+00:00",
+   "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.bbc.com/news/live/c6rrg94lgjrjt",
+   "tickers": [],
+   "zones": [
+    "bbc.com"
+   ]
+  },
+  {
+   "id": "gdelt:e8d2a75492cf00d2",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T17:45:00+00:00",
+   "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Syria",
+   "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+   "tickers": [],
+   "zones": [
+    "english.aawsat.com"
+   ]
+  },
+  {
+   "id": "gdelt:84d78fea1c57dd68",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T17:45:00+00:00",
+   "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Saudi Arabia",
+   "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
+   "tickers": [],
+   "zones": [
+    "arabnews.com"
+   ]
+  },
+  {
+   "id": "gdelt:a1e48e8f06aaefcc",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T17:30:00+00:00",
+   "title": "UK pensions department says it was targeted in cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.aol.com/articles/uk-pensions-department-says-targeted-163632000.html",
+   "tickers": [],
+   "zones": [
+    "aol.com"
+   ]
+  },
+  {
+   "id": "gdelt:042558a09650b873",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T17:30:00+00:00",
+   "title": "UK govt pensions department says targeted cyberattack took services offline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Israel",
+   "url": "http://www.jpost.com/international/article-916390",
+   "tickers": [],
+   "zones": [
+    "jpost.com"
+   ]
+  },
+  {
+   "id": "usgs:us6000ue4w",
+   "source": "usgs",
+   "kind": "quake",
+   "ts": "2026-11-28T17:10:04+00:00",
+   "title": "M 5.5 - 189 km N of Hicks Bay, New Zealand",
+   "magnitude": 5.5,
+   "lat": -35.8894,
+   "lon": 178.3801,
+   "region": "189 km N of Hicks Bay, New Zealand",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "gdelt:6ec6022e382b807b",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T15:30:00+00:00",
+   "title": "Marseille Coach Condemns Violence After Europa League Trouble",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://arynews.tv/marseille-coach-condemns-violence-after-europa-league-crowd-trouble",
+   "tickers": [],
+   "zones": [
+    "arynews.tv"
+   ]
+  },
+  {
+   "id": "gdelt:8075c559f1fc3417",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T15:15:00+00:00",
+   "title": "Gleneagles Hospital Hong Kong eHealth access suspended after leak of patient data",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Malaysia",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/gleneagles-hospital-hong-kongs-ehealth-access-suspended-after-leak-of-patients-data",
+   "tickers": [],
+   "zones": [
+    "thestar.com.my"
+   ]
+  },
+  {
+   "id": "gdelt:5f934cee741a7eeb",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T14:45:00+00:00",
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.aol.co.uk/articles/costa-rica-bars-un-rapporteur-141153000.html",
+   "tickers": [],
+   "zones": [
+    "aol.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:92c43e3cc55346bf",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T14:15:00+00:00",
+   "title": "Foundation sues Odido over February data breach affecting 6 million accounts",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Netherlands",
+   "url": "https://nltimes.nl/2026/11/28/foundation-sues-odido-february-data-breach-affecting-6-million-accounts",
+   "tickers": [],
+   "zones": [
+    "nltimes.nl"
+   ]
+  },
+  {
+   "id": "gdelt:7caafee7c430d601",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T13:45:00+00:00",
+   "title": "WHO Calls for End to US Oil Blockade With Cuba Child Cancer Survival Rate Plunging From 85 % to Just 65 % ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.ibtimes.co.uk/who-links-cuba-child-cancer-survival-fall-fuel-restrictions-1835349",
+   "tickers": [],
+   "zones": [
+    "ibtimes.co.uk"
+   ]
+  },
+  {
+   "id": "usgs:us6000ue3p",
+   "source": "usgs",
+   "kind": "quake",
+   "ts": "2026-11-28T13:15:07+00:00",
+   "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+   "magnitude": 6.7,
+   "lat": 53.7048,
+   "lon": 157.9928,
+   "region": "62 km NNW of Yelizovo, Russia",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "gdelt:4a72f841ee583ba6",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T12:45:00+00:00",
+   "title": "The Gulf survived a short , hot war . A long , cold one will be harder",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Austria",
+   "url": "https://www.derstandard.at/consent/tcf/story/3000000351013/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder",
+   "tickers": [],
+   "zones": [
+    "derstandard.at"
+   ]
+  },
+  {
+   "id": "gdelt:3435f333a18abaa4",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T10:45:00+00:00",
+   "title": "Consortium agrees to take Russian oil assets | The Arkansas Democrat - Gazette",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.arkansasonline.com/news/2026/nov/28/consortium-agrees-to-take-russian-oil-assets/",
+   "tickers": [],
+   "zones": [
+    "arkansasonline.com"
+   ]
+  },
+  {
+   "id": "gdelt:1ee90ffcc6aa73c0",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T08:30:00+00:00",
+   "title": "US disables ship trying to breach blockade in Iran",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.theadvocate.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
+   "tickers": [],
+   "zones": [
+    "theadvocate.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:1704742f3ac4ebf3",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T08:30:00+00:00",
+   "title": "US disables ship trying to breach blockade in Iran",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.canberratimes.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
+   "tickers": [],
+   "zones": [
+    "canberratimes.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:e0935d5e6eccdcd6",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T06:30:00+00:00",
+   "title": "US disables ship trying to leave Iran , as Tehran vows to confront blockade",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Singapore",
+   "url": "https://www.asiaone.com:443/world/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade",
+   "tickers": [],
+   "zones": [
+    "asiaone.com"
+   ]
+  },
+  {
+   "id": "gdelt:aba9c53f97690760",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T05:15:00+00:00",
+   "title": "Internet Post Office hacked , personal data of 113 , 000 customers leaked",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.prokerala.com/news/articles/a1842052.html",
+   "tickers": [],
+   "zones": [
+    "prokerala.com"
+   ]
+  },
+  {
+   "id": "gdelt:3a7a52e7bed88b30",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T04:30:00+00:00",
+   "title": "Chicago news today : Clerk of the Circuit Court of Cook County online portal is down following cybersecurity incident",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://abc7chicago.com/post/chicago-news-today-clerk-circuit-court-cook-county-online-portal-is-down-following-cybersecurity-incident/20093079/",
+   "tickers": [],
+   "zones": [
+    "abc7chicago.com"
+   ]
+  },
+  {
+   "id": "ofsi:GHR0217",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates  AL-HOUTHI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:LIB0080",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates IMO 8027705 (Ship, The Libya)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Libya",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0215",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates MOUFLEH  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0216",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates AL KHAIWANI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0214",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates MUFADDAL  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0218",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates HLAING (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:MYA0086",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates Oo (Individual, The Myanmar)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:MYA0088",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates TUN (Individual, The Myanmar)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:MYA0089",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates SOE (Individual, The Myanmar)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:MYA0090",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates OO (Individual, The Myanmar)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  }
+ ]
+}
