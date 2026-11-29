@@ -23,6 +23,8 @@
     if (!root || !root.clientHeight) return;
     const items = [...root.querySelectorAll(sel)]; items.forEach((i) => (i.style.display = ""));
     for (let i = items.length - 1; i >= 1 && root.scrollHeight > root.clientHeight + 1; i--) items[i].style.display = "none";
+    // a heading with nothing left under it goes too
+    for (const h of root.querySelectorAll("h3")) { h.style.display = ""; const ul = h.nextElementSibling; if (ul && ![...ul.children].some((li) => li.style.display !== "none")) h.style.display = "none"; }
   }
 
   // ---------- Right now ----------
@@ -118,8 +120,28 @@
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><g stroke-width="1.2">${d}${rings}${ticks}</g></svg>`; };
     const uri = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     const cs = getComputedStyle(document.documentElement), col = (v, d) => (cs.getPropertyValue(v).trim() || d);
-    const paint = () => { box.style.setProperty("--ia", uri(lines(col("--text", "#f4efe8"), .07))); box.style.setProperty("--ib", uri(lines(col("--accent", "#e3b341"), .9))); };
+    let img = B.store.get("revealImg", null);
+    const paint = () => {
+      box.classList.toggle("img", !!img);
+      if (img) { box.style.setProperty("--ia", `url("${img}")`); box.style.setProperty("--ib", `url("${img}")`); }
+      else { box.style.setProperty("--ia", uri(lines(col("--text", "#f4efe8"), .07))); box.style.setProperty("--ib", uri(lines(col("--accent", "#e3b341"), .9))); }
+      const ib = $("#h-reveal-img"); if (ib) { ib.textContent = img ? "Remove image" : "Image"; ib.title = img ? "Remove your picture and go back to the map" : "Choose a picture for the reveal layer. It stays on this device."; }
+    };
     paint(); new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    const file = $("#h-reveal-file"), pick = $("#h-reveal-img");
+    pick.addEventListener("click", () => { if (img) { img = null; B.store.set("revealImg", null); paint(); } else file.click(); });
+    file.addEventListener("change", () => {
+      const f = file.files && file.files[0]; if (!f) return;
+      const url = URL.createObjectURL(f), im = new Image();
+      im.onload = () => {
+        const k = Math.min(1, 1600 / im.width), c = document.createElement("canvas"); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+        c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+        img = c.toDataURL("image/jpeg", 0.82);
+        try { B.store.set("revealImg", img); } catch { /* too big to remember: it still works until reload */ }
+        paint(); file.value = "";
+      };
+      im.src = url;
+    });
     let on = B.store.get("reveal", true), raf = 0, mx = -999, my = -999;
     const apply = () => { host.classList.toggle("rv-on", on); btn.setAttribute("aria-pressed", String(on)); btn.textContent = on ? "Reveal: on" : "Reveal: off"; };
     btn.addEventListener("click", () => { on = !on; B.store.set("reveal", on); apply(); });
