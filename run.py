@@ -1,29 +1,74 @@
 """Entry point: python run.py form4|fca|combo|all"""
 import sys
 
-USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | reversal | ml-rank | quality-value | oil-tanks | risk | dashboard"
+USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study | energy-followup"
 
 
 def study_runner(what: str, argv: list[str]):
     """The backtest studies; each writes to reports/, after which the risk summary is rebuilt."""
+    if what == "letf":
+        from edge import letf
+        return lambda: letf.main("--refresh" in argv)
+    if what == "carry":
+        from edge import carry
+        return lambda: carry.main("--refresh" in argv)
+    if what == "satellite-study":
+        from edge import satellite
+        return satellite.main
     if what == "oil-tanks":
         from edge import oil_tanks
         return oil_tanks.main
     if what == "attention-study":
         from edge import attention
         return attention.main
+    if what == "call-study":
+        from edge import calls
+        return calls.main
+    if what == "text-study":
+        from edge import textchg
+        return textchg.main
+    if what == "combine":
+        from edge import combine
+        return combine.main
+    if what == "jets-study":
+        from edge.jets import study as jstudy
+        return jstudy.main
+    if what == "jobs-deep":
+        from edge.jobs import deep
+        return deep.main
+    if what == "jobs-study":
+        from edge.jobs import study
+        return study.main
     if what == "pead-study":
         from edge import pead
         return pead.main
     if what == "quality-value":
         from edge import quality_value
         return quality_value.main
+    if what == "slowtilt":
+        from edge import slowtilt
+        return slowtilt.main
+    if what == "multifactor":
+        from edge import multifactor
+        return multifactor.main
     if what == "ml-rank":
         from edge import ml_rank
         return ml_rank.main
+    if what == "energy-study":
+        from edge.energy import study
+        return study.main
+    if what == "energy-followup":
+        from edge.energy import followup
+        return followup.main
+    if what == "energy":
+        from edge.energy import daily
+        return daily.main
     if what == "reversal":
         from edge import reversal
         return reversal.main
+    if what == "trend":
+        from edge import trend
+        return trend.main
     if what == "frontier":
         from edge import frontier
         return frontier.main
@@ -57,6 +102,36 @@ def main(argv: list[str]) -> int:
         from edge import dashboard
         dashboard.main()
         return 0
+    if what == "jobs":
+        from edge.jobs import collect
+        collect.run()
+        return 0
+    if what == "voice":
+        from edge.voice import collect as vcollect
+        vcollect.run()
+        return 0
+    if what == "products":
+        from edge.products import collect as pcollect
+        pcollect.run()
+        return 0
+    if what == "events":
+        from edge.eventfeeds import collect as ecollect
+        ecollect.run()
+        return 0
+    if what == "jets-watchlist":
+        from edge.jets import registry
+        registry.run()
+        return 0
+    if what == "jets":
+        from edge.jets import collect as jcollect
+        jcollect.run()
+        return 0
+    if what == "jets-history":
+        from edge.jets import history
+        return history.main(argv[2:])
+    if what == "ufc":
+        from edge import ufc
+        return ufc.main(argv)
     if what == "risk":
         from edge import risk
         print(risk.run())

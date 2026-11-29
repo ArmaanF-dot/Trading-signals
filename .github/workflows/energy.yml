@@ -1,0 +1,30 @@
+name: energy
+# Daily forward log of the GFS forecast-revision signal for natural gas (info only, no alerts).
+# Runs after the 12z GFS is out; weekends too, so every day has a snapshot to difference against.
+on:
+  schedule:
+    - cron: "40 21 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py energy
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Commit
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/energy
+          git diff --cached --quiet && exit 0
+          git commit -m "data: gas forecast revision log"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1

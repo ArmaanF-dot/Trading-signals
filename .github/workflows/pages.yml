@@ -2,9 +2,9 @@ name: dashboard
 on:
   push:
     branches: [main]
-    paths: ["dashboard/**", "app/**", "edge/dashboard.py", "signals/**", "reports/risk_summary.json", "data/fca_shorts/**", ".github/workflows/pages.yml"]
+    paths: ["dashboard/**", "app/**", "edge/dashboard.py", "edge/datamap.py", "edge/advice.py", "edge/events.py", "edge/travel.py", "edge/ufc.py", "config.py", "data/ufc_predictions.json", "signals/**", "reports/risk_summary.json", "data/fca_shorts/**", ".github/workflows/pages.yml"]
   workflow_run:
-    workflows: [form4, fca, feed]
+    workflows: [form4, fca, feed, events]
     types: [completed]
   schedule:
     # Every 30 minutes, 07:00-21:30 UTC on weekdays (covers London and New York hours),
