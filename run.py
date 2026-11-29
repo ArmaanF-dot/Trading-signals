@@ -1,7 +1,7 @@
 """Entry point: python run.py form4|fca|combo|all"""
 import sys
 
-USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events"
+USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study"
 
 
 def study_runner(what: str, argv: list[str]):
@@ -45,6 +45,12 @@ def study_runner(what: str, argv: list[str]):
     if what == "ml-rank":
         from edge import ml_rank
         return ml_rank.main
+    if what == "energy-study":
+        from edge.energy import study
+        return study.main
+    if what == "energy":
+        from edge.energy import daily
+        return daily.main
     if what == "reversal":
         from edge import reversal
         return reversal.main
