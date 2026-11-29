@@ -1,4 +1,4 @@
-name: wacky-study22
+name: wacky-study2
 # Re-runs the combined "wacky" alt-data study batch 2 (14 combos). Reads data/wacky_cache only;
 # run `python run.py wacky-fetch2` locally to refresh the cache.
 on:
