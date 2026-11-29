@@ -1,0 +1,29 @@
+name: flu-log
+# Weekly forward log of the flu+cold score (info only). CDC publishes ILINet on Fridays.
+on:
+  schedule:
+    - cron: "30 21 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py flu-log
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Commit log
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/wacky signals/flu_cold.md data/wacky_cache/flu_nat.csv data/wacky_cache/cpc_hdd_live.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "data: flu+cold forward log"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
