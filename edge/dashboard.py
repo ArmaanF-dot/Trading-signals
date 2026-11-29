@@ -22,7 +22,7 @@ import pandas as pd
 import requests
 
 import config
-from edge import events, travel, ufc
+from edge import datamap, events, travel, ufc
 from edge.store import read_csv
 
 SOURCE_DIR = config.ROOT / "dashboard"
@@ -405,6 +405,7 @@ def build_data(today: date | None = None, get=requests.get, env=os.environ) -> d
         "news": safe(lambda: events.news(get), []),
         "ufc": safe(lambda: ufc.current(get), None),
         "travel": safe(lambda: travel.build(get=get), None),
+        "datamap": safe(lambda: datamap.build(today=today), None),
     }
     prev = previous_brief(env.get("PREVIOUS_DATA_URL"), today, get)
     ai = (prev or cli_brief(data, env.get("CLAUDE_CODE_OAUTH_TOKEN"))

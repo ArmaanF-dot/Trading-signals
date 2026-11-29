@@ -1029,7 +1029,7 @@
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
   // ---------- sections ----------
-  const VIEWS = ["overview", "markets", "portfolio", "calendar", "travel", "world", "fight", "signals", "tools"];
+  const VIEWS = ["overview", "markets", "portfolio", "calendar", "travel", "world", "fight", "signals", "data", "tools"];
   function showView(v, { scroll = true } = {}) {
     if (!VIEWS.includes(v)) v = "overview";
     const from = VIEWS.indexOf(store.get("view", "overview")), dir = VIEWS.indexOf(v) >= from ? "r" : "l";
