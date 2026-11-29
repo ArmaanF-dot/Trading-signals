@@ -9,6 +9,9 @@ def study_runner(what: str, argv: list[str]):
     if what == "oil-tanks":
         from edge import oil_tanks
         return oil_tanks.main
+    if what == "attention-study":
+        from edge import attention
+        return attention.main
     if what == "pead-study":
         from edge import pead
         return pead.main
