@@ -8,3 +8,4 @@ _site/
 data/carry_cache/
 live_runs/
 .venv-live/
+data/wacky_raw/
