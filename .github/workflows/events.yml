@@ -1,0 +1,31 @@
+name: events
+# Every 6 hours: earthquakes, storms, fires, GDELT headlines and sanctions lists -> data/events, signals/events.json
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py events
+        env:
+          PYTHONUNBUFFERED: "1"
+          # Optional free key for NASA FIRMS satellite fire detections; skipped when unset.
+          FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
+      - name: Commit
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/events signals/events.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: world events"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1

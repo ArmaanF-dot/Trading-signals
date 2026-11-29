@@ -36,6 +36,7 @@
       <button type="button" role="tab" data-go="overview">Overview</button>
       <button type="button" role="tab" data-go="portfolio">Portfolio</button>
       <button type="button" role="tab" data-go="calendar">Calendar</button>
+      <button type="button" role="tab" data-go="world">World</button>
       <button type="button" role="tab" data-go="fight">Fight night</button>
       <button type="button" role="tab" data-go="signals">Signals</button>
       <button type="button" role="tab" data-go="tools">Tools</button>
@@ -296,6 +297,36 @@
   </div>
 </div>
 
+<div class="view" id="v-world" data-view="world" hidden>
+  <section class="page-head rise">
+    <p class="eyebrow">World</p>
+    <h1>What is happening out there</h1>
+    <p class="sub">Earthquakes, storms, fires, sanctions and news from free public feeds, updated through the day. A company link means it has assets near the event. It is something to look at, not a trade signal: these links have not been tested yet.</p>
+  </section>
+  <div class="grid">
+    <section class="card span-12 rise" style="--i:1">
+      <div class="card-head"><h2>Could touch a company</h2><label class="toggle"><input type="checkbox" id="ev-mine"><span>Only my names</span></label></div>
+      <p class="hint" id="ev-note"></p>
+      <div id="ev-exposed"></div>
+    </section>
+    <section class="card span-6 rise" style="--i:2">
+      <div class="card-head"><h2>Earthquakes, storms and fires</h2><span class="badge" id="ev-nat-n"></span></div>
+      <p class="hint">Quakes of magnitude 5.5 or more, tropical storms, severe US weather and recent wildfires, from USGS, NOAA and NASA.</p>
+      <div id="ev-nature"></div>
+    </section>
+    <section class="card span-6 rise" style="--i:3">
+      <div class="card-head"><h2>Sanctions</h2><span class="badge" id="ev-san-n"></span></div>
+      <p class="hint">New US (OFAC) and UK (OFSI) designations. UK entries are those made in the last 30 days.</p>
+      <div id="ev-sanctions"></div>
+    </section>
+    <section class="card span-12 rise" style="--i:4">
+      <div class="card-head"><h2>Headlines to watch</h2><span class="badge">GDELT</span></div>
+      <p class="hint">Global news matching supply disruption, cyber attacks, trade restrictions and sanctions. Titles only, often not in English.</p>
+      <div id="ev-news"></div>
+    </section>
+  </div>
+</div>
+
 <div class="view" id="v-fight" data-view="fight" hidden>
   <section class="page-head rise">
     <p class="eyebrow">Fight night</p>
@@ -434,6 +465,7 @@
 <script src="app.js"></script>
 <script src="book.js"></script>
 <script src="world.js"></script>
+<script src="events.js"></script>
 <script src="home.js"></script>
 </body>
 </html>
