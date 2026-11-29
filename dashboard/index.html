@@ -49,11 +49,13 @@
 
 <main class="wrap">
 <div class="view" id="v-overview" data-view="overview">
+  <div class="reveal" id="h-rv" aria-hidden="true"><i class="a"></i><i class="b"></i></div>
   <div class="topline">
   <div class="who">
     <p class="eyebrow" id="today"></p>
     <h1 id="greeting">Hello</h1>
     <p class="sub" id="next"></p>
+    <p class="say" id="h-say"></p>
   </div>
   <section class="ask rise" style="--i:1">
     <form class="ask-bar" id="ask-form" autocomplete="off">
@@ -90,16 +92,20 @@
     </div>
   </section>
 
+  <button type="button" class="btn rv-toggle" id="h-reveal" aria-pressed="true" title="Prototype: move the mouse to reveal a second layer">Reveal</button>
   <div class="sessions" id="clocks" aria-label="Market hours"></div>
   </div>
 
   <section class="home" id="home" aria-label="Command centre">
     <div class="panel hero" id="h-now"></div>
     <button type="button" class="panel mk" data-go="markets" id="h-mkt"></button>
+    <button type="button" class="panel ag" data-go="calendar" id="h-agenda"></button>
     <button type="button" class="panel kpi" data-go="portfolio" id="h-pf"></button>
     <button type="button" class="panel kpi" data-go="fight" id="h-ufc"></button>
     <button type="button" class="panel kpi" data-go="travel" id="h-travel"></button>
+    <button type="button" class="panel kpi" data-go="travel" id="h-tube"></button>
     <button type="button" class="panel kpi" data-go="calendar" id="h-soon"></button>
+    <button type="button" class="panel kpi" data-go="world" id="h-wld"></button>
     <nav class="strip" aria-label="More sections">
       <button type="button" data-go="world" id="h-world"></button>
       <button type="button" data-go="signals" id="h-sig"></button>
