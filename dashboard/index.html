@@ -41,6 +41,7 @@
       <button type="button" role="tab" data-go="world">World</button>
       <button type="button" role="tab" data-go="fight">Fight night</button>
       <button type="button" role="tab" data-go="signals">Signals</button>
+      <button type="button" role="tab" data-go="data">Data</button>
       <button type="button" role="tab" data-go="tools">Tools</button>
     </div>
   </nav>
@@ -265,6 +266,32 @@
         <details class="track" id="track" hidden><summary>How past signals did</summary><pre id="track-text"></pre></details>
       </div>
     </details>
+  </section>
+</div>
+
+<div class="view" id="v-data" data-view="data" hidden>
+  <section class="page-head dm-head rise">
+    <div>
+      <p class="eyebrow">Data</p>
+      <h1>How your data flows</h1>
+      <p class="sub">Every collection you run, the models it feeds and what they put on Baco. Data moves along the links as it arrives; live price ticks travel in real time. Drag to turn, scroll to zoom, select anything for detail.</p>
+    </div>
+    <div class="dm-tools">
+      <div class="seg" id="dm-filter" role="group" aria-label="Show">
+        <button type="button" data-f="all" class="on">All</button><button type="button" data-f="live">Live</button><button type="button" data-f="tracking">Tracking</button><button type="button" data-f="retired">Retired</button>
+      </div>
+      <button class="btn" type="button" id="dm-mode">List</button>
+      <button class="btn" type="button" id="dm-spin" aria-pressed="true">Pause</button>
+    </div>
+  </section>
+  <section class="dm" id="dm">
+    <div class="dm-stage" id="dm-stage" aria-label="3D map of data collections, models and outputs" role="img">
+      <div class="dm-labels" id="dm-labels" aria-hidden="true"></div>
+      <div class="dm-tip" id="dm-tip" hidden></div>
+      <p class="dm-msg" id="dm-msg">Loading the map…</p>
+    </div>
+    <div class="dm-list" id="dm-list" hidden></div>
+    <aside class="dm-panel" id="dm-panel" aria-live="polite"></aside>
   </section>
 </div>
 
@@ -494,6 +521,7 @@
 <script src="book.js"></script>
 <script src="world.js"></script>
 <script src="events.js"></script>
+<script src="datamap.js"></script>
 <script src="home.js"></script>
 </body>
 </html>
