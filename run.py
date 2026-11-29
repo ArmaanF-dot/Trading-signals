@@ -1,7 +1,7 @@
 """Entry point: python run.py form4|fca|combo|all"""
 import sys
 
-USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets"
+USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events"
 
 
 def study_runner(what: str, argv: list[str]):
@@ -95,6 +95,10 @@ def main(argv: list[str]) -> int:
     if what == "products":
         from edge.products import collect as pcollect
         pcollect.run()
+        return 0
+    if what == "events":
+        from edge.eventfeeds import collect as ecollect
+        ecollect.run()
         return 0
     if what == "jets-watchlist":
         from edge.jets import registry

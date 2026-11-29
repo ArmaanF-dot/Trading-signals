@@ -30,6 +30,7 @@ SITE_DIR = config.ROOT / "_site"
 
 # Daily signal feed written by `python run.py feed` (read only here).
 FEED_JSON = config.ROOT / "signals" / "feed.json"
+EVENTS_JSON = config.ROOT / "signals" / "events.json"   # written by `python run.py events`
 TRACK_MD = config.ROOT / "signals" / "track_record.md"
 TRACK_JSON = config.ROOT / "signals" / "track_record.json"     # written by edge/track.py
 RISK_JSON = config.ROOT / "reports" / "risk_summary.json"      # written by edge/risk.py
@@ -396,6 +397,7 @@ def build_data(today: date | None = None, get=requests.get, env=os.environ) -> d
             "combo": c,
         },
         "feed": feed(),
+        "world_events": safe(lambda: json.loads(EVENTS_JSON.read_text()), None),
         "risk": risk_record(),
         "uk_names": uk_name_quotes(a, c, get),
         "analyst": analyst_trends([r["ticker"] for r in w if r.get("ticker")], env.get("FINNHUB_API_KEY"), get),
