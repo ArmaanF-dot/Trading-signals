@@ -1029,7 +1029,7 @@
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
   // ---------- sections ----------
-  const VIEWS = ["overview", "portfolio", "calendar", "world", "fight", "signals", "tools"];
+  const VIEWS = ["overview", "markets", "portfolio", "calendar", "travel", "world", "fight", "signals", "tools"];
   function showView(v, { scroll = true } = {}) {
     if (!VIEWS.includes(v)) v = "overview";
     for (const el of document.querySelectorAll(".view")) el.hidden = el.dataset.view !== v;

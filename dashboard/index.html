@@ -33,9 +33,11 @@
   </div>
   <nav class="tabs" id="tabs" aria-label="Sections">
     <div class="tabs-in" role="tablist">
-      <button type="button" role="tab" data-go="overview">Overview</button>
+      <button type="button" role="tab" data-go="overview">Home</button>
+      <button type="button" role="tab" data-go="markets">Markets</button>
       <button type="button" role="tab" data-go="portfolio">Portfolio</button>
       <button type="button" role="tab" data-go="calendar">Calendar</button>
+      <button type="button" role="tab" data-go="travel">Travel</button>
       <button type="button" role="tab" data-go="world">World</button>
       <button type="button" role="tab" data-go="fight">Fight night</button>
       <button type="button" role="tab" data-go="signals">Signals</button>
@@ -91,15 +93,27 @@
     </div>
   </section>
 
-  <section class="home rise" style="--i:2" aria-label="Everything at a glance">
+  <section class="home" id="home" aria-label="Everything at a glance">
+    <button type="button" class="tile-go" data-go="markets" id="h-mkt"></button>
+    <button type="button" class="tile-go" data-go="markets" id="h-brief"></button>
+    <button type="button" class="tile-go" data-go="markets" id="h-alert"></button>
     <button type="button" class="tile-go" data-go="portfolio" id="h-pf"></button>
     <button type="button" class="tile-go" data-go="fight" id="h-ufc"></button>
-    <button type="button" class="tile-go" data-go="calendar" id="h-travel"></button>
+    <button type="button" class="tile-go" data-go="travel" id="h-travel"></button>
     <button type="button" class="tile-go" data-go="calendar" id="h-soon"></button>
+    <button type="button" class="tile-go" data-go="world" id="h-world"></button>
     <button type="button" class="tile-go" data-go="signals" id="h-sig"></button>
-    <button type="button" class="tile-go" data-go="signals" id="h-mood"></button>
+    <button type="button" class="tile-go" data-go="markets" id="h-news"></button>
+    <button type="button" class="tile-go" data-go="markets" id="h-crypto"></button>
+    <button type="button" class="tile-go" data-go="tools" id="h-tools"></button>
   </section>
+</div>
 
+<div class="view" id="v-markets" data-view="markets" hidden>
+  <section class="page-head rise">
+    <p class="eyebrow">Markets</p>
+    <h1>Brief, mood and live prices</h1>
+  </section>
   <div class="grid">
     <section class="card brief-card span-7 rise" style="--i:2">
       <div class="card-head"><h2>Today's brief</h2><span class="badge" id="brief-src"></span></div>
@@ -137,14 +151,6 @@
   </div>
 
   <div class="grid">
-    <section class="card travel span-6 rise" style="--i:5" id="travel-card">
-      <div class="card-head"><h2>Getting around</h2><span class="badge" id="travel-badge"></span></div>
-      <div id="travel"><p class="hint">Loading times…</p></div>
-    </section>
-    <section class="card span-6 rise" style="--i:6">
-      <div class="card-head"><h2>Coming up</h2><button class="btn" type="button" data-go="calendar">Full calendar</button></div>
-      <div id="soon"></div>
-    </section>
     <section class="card span-7 rise" style="--i:7">
       <div class="card-head"><h2>Headlines</h2><span class="badge" id="news-src"></span></div>
       <ul class="news" id="news"></ul>
@@ -181,7 +187,23 @@
       <ul class="list" id="crypto"></ul>
     </section>
   </div>
+</div>
 
+<div class="view" id="v-travel" data-view="travel" hidden>
+  <section class="page-head rise">
+    <p class="eyebrow">Travel</p>
+    <h1>Bus and tube</h1>
+  </section>
+  <div class="grid">
+    <section class="card travel span-12 rise" style="--i:5" id="travel-card">
+      <div class="card-head"><h2>Getting around</h2><span class="badge" id="travel-badge"></span></div>
+      <div id="travel"><p class="hint">Loading times…</p></div>
+    </section>
+    <section class="card span-12 rise" style="--i:6">
+      <div class="card-head"><h2>Coming up</h2><button class="btn" type="button" data-go="calendar">Full calendar</button></div>
+      <div id="soon"></div>
+    </section>
+  </div>
 </div>
 
 <div class="view" id="v-signals" data-view="signals" hidden>
