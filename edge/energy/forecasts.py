@@ -43,12 +43,12 @@ def daily_means(times, values) -> pd.Series:
     return out
 
 
-def fetch_city_year(name: str, year: int, model: str = "gfs_seamless", tries: int = 6) -> pd.DataFrame | None:
+def fetch_city_year(name: str, year: int, model: str = "gfs_seamless", tries: int = 6, cities: dict | None = None) -> pd.DataFrame | None:
     """Daily mean temperature forecasts at leads 1..7 for one city-year, cached on disk."""
     path = CACHE / f"{name.replace(' ', '_')}_{model}_{year}.csv"
     if path.exists():
         return pd.read_csv(path, index_col=0, parse_dates=True)
-    lat, lon, _ = CITIES[name]
+    lat, lon, _ = (cities or CITIES)[name]
     start = f"{year}-01-01"
     end = min(pd.Timestamp(f"{year}-12-31"), pd.Timestamp.today().normalize() - pd.Timedelta(days=1)).strftime("%Y-%m-%d")
     params = dict(latitude=lat, longitude=lon, start_date=start, end_date=end, models=model, timezone="auto",
@@ -69,15 +69,23 @@ def fetch_city_year(name: str, year: int, model: str = "gfs_seamless", tries: in
     return None
 
 
-def national_dd(years, model: str = "gfs_seamless") -> tuple[pd.DataFrame, pd.DataFrame] | None:
+EU_CITIES = {
+    "London": (51.51, -0.13, 2.0), "Manchester": (53.48, -2.24, 0.7), "Berlin": (52.52, 13.41, 1.5),
+    "Frankfurt": (50.11, 8.68, 1.0), "Paris": (48.86, 2.35, 1.5), "Amsterdam": (52.37, 4.9, 1.0),
+    "Milan": (45.46, 9.19, 1.5), "Rome": (41.9, 12.5, 0.7),
+}
+
+
+def national_dd(years, model: str = "gfs_seamless", cities: dict | None = None,
+                base_f: float = 65.0) -> tuple[pd.DataFrame, pd.DataFrame] | None:
     """Weighted (HDD, CDD) per lead (columns lead1..lead7, index = target date). Needs every city-year."""
     ph, pc, w = {}, {}, {}
-    for name, (_, _, wt) in CITIES.items():
-        frames = [fetch_city_year(name, y, model) for y in years]
+    for name, (_, _, wt) in (cities or CITIES).items():
+        frames = [fetch_city_year(name, y, model, cities=cities) for y in years]
         if any(f is None for f in frames):
             return None
         t = pd.concat(frames)
-        ph[name], pc[name] = hdd_cdd(t)
+        ph[name], pc[name] = hdd_cdd(t, base_f)
         w[name] = wt
     return weighted_sum(ph, w), weighted_sum(pc, w)
 
