@@ -918,8 +918,9 @@ button.panel:hover .go { color: var(--accent); }
 .topline h1 { font-size: 22px; }
 .reveal canvas.b { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; -webkit-mask-image: none; mask-image: none; }
 .reveal .a { background-size: cover; background-position: center; }
-.rv-on .panel, .rv-on .strip button { background: color-mix(in srgb, var(--surface-2) 86%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
-.rv-on .hero { background: color-mix(in srgb, var(--surface-3) 88%, transparent); }
+.rv-on .panel, .rv-on .strip button { background: color-mix(in srgb, var(--surface-2) 68%, transparent); -webkit-backdrop-filter: blur(5px) saturate(1.2); backdrop-filter: blur(5px) saturate(1.2); }
+.rv-on .hero { background: color-mix(in srgb, var(--surface-3) 74%, transparent); }
+.rv-on .kpi { background: color-mix(in srgb, var(--surface-2) 62%, transparent); }
 
 /* highlights */
 .mrows li { border-radius: 4px; padding: 0 8px; margin: 0 -8px; }
