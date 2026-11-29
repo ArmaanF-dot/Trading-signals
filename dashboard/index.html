@@ -291,8 +291,16 @@
     </section>
     <aside class="card span-4 tr-side rise" style="--i:2" id="tr-side" aria-live="polite"></aside>
   </div>
+  <section class="card block br-card rise" style="--i:3">
+    <div class="card-head"><h2>Model brain</h2><div class="dm-tools"><span class="badge" id="br-count"></span><button class="btn" type="button" id="br-pause">Pause</button></div></div>
+    <p class="hint">Everything the model knows, as one network: your data on the left, decisions on the right. The highlighted chain is what it is thinking about now, from raw data through each piece of evidence to a verdict. Hover any node to see its links, select a stock to make it think about that one.</p>
+    <div class="br">
+      <div class="br-stage" id="br-stage"><div class="dm-labels" id="br-labels" aria-hidden="true"></div><div class="dm-tip" id="br-tip" hidden></div><p class="dm-msg" id="br-msg" hidden></p></div>
+      <div class="br-side"><h3 class="dm-h">Thinking now</h3><ol class="br-stream" id="br-stream" aria-live="polite"></ol></div>
+    </div>
+  </section>
   <div class="grid">
-    <section class="card span-7 rise" style="--i:3">
+    <section class="card span-7 rise" style="--i:4">
       <div class="card-head"><h2>Core building blocks</h2><span class="badge">For a Stocks and Shares ISA</span></div>
       <p class="hint">Where most of the money should go. Trend shown for context only: timing these has not paid in your studies.</p>
       <div class="scroll"><table class="tbl" id="tr-blocks"><thead><tr><th>Fund</th><th class="r">Fee</th><th class="r">3 months</th><th>Trend</th><th class="r">Volatility</th><th>Use</th></tr></thead><tbody></tbody></table></div>
@@ -559,6 +567,7 @@
 <script src="events.js"></script>
 <script src="datamap.js"></script>
 <script src="trade.js"></script>
+<script src="brain.js"></script>
 <script src="home.js"></script>
 <script src="paint.js"></script>
 </body>

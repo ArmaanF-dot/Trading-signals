@@ -1065,3 +1065,29 @@ button.panel:hover .go { color: var(--accent); }
 .tr-wt li span { grid-column: 1 / -1; color: var(--text-3); font-size: 12px; line-height: 1.45; }
 .tr-wt li em { font-style: normal; color: var(--accent-text); font-variant-numeric: tabular-nums; font-size: 12.5px; }
 .tr-wt li.soon { opacity: .55; }
+
+/* ---------- Model brain (brain.js) ---------- */
+.br-card { margin-bottom: 16px; }
+.br { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; }
+.br-stage { position: relative; height: 620px; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: radial-gradient(ellipse at 50% 45%, var(--surface-2), var(--surface) 72%); cursor: grab; touch-action: none; }
+.br-stage canvas { display: block; width: 100%; height: 100%; }
+.br-label { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 11px; line-height: 1; padding: 2px 5px; border-radius: 4px; color: var(--text-2); pointer-events: none; will-change: transform; }
+.br-label.g-idea, .br-label.g-stance { color: var(--text); font-weight: 600; }
+.br-label.g-stance { font: 600 13px/1 var(--display); }
+.br-label.g-source { color: var(--accent-text); }
+.br-label.g-market { color: var(--warn); }
+.br-label.g-evidence { color: var(--text-3); font-size: 10.5px; }
+.br-side { display: flex; flex-direction: column; min-width: 0; }
+.br-side .dm-h { margin-top: 0; }
+.br-stream { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13px; line-height: 1.45; color: var(--text-2); }
+.br-stream li { padding: 8px 10px; border-radius: 8px; background: var(--surface-2); animation: drop .35s var(--ease); }
+.br-stream li:nth-last-child(n+6) { opacity: .5; }
+.br-stream li.head { background: transparent; border-left: 2px solid var(--accent); border-radius: 0; color: var(--text); }
+.br-stream li.consider { border-left: 2px solid var(--up); color: var(--text); }
+.br-stream li.avoid { border-left: 2px solid var(--down); color: var(--text); }
+.br-stream li.watch { border-left: 2px solid var(--warn); color: var(--text); }
+.br-stream b { color: var(--text); font-weight: 600; }
+.br-stream em { font-style: normal; font-variant-numeric: tabular-nums; color: var(--text-3); margin-left: 4px; }
+.br-stream em.up { color: var(--up); } .br-stream em.down { color: var(--down); }
+@media (max-width: 1100px) { .br { grid-template-columns: minmax(0, 1fr); } .br-stage { height: 480px; } }
+@media (max-width: 640px) { .br-stage { height: 380px; } }
