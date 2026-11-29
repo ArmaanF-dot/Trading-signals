@@ -37,3 +37,28 @@ def test_us_landfall_filter_from_cache():
     names = set(e.loc[e["kind"] == "landfall", "name"])
     assert {"KATRINA", "ANDREW", "MICHAEL", "IAN"} <= names
     assert "KYLE" not in names  # 2008 landfall was in Nova Scotia
+
+
+def test_entry_dates_skip_gaps():
+    from edge.wacky import harness as H
+    trading = pd.DatetimeIndex(["2001-09-17", "2001-09-18"])
+    out = H.entry_dates(pd.DatetimeIndex(["2000-12-20", "2001-09-14"]), trading)
+    assert pd.isna(out[0]) and out[1] == pd.Timestamp("2001-09-17")
+
+
+def test_eval_events_declusters():
+    from edge.wacky import harness as H
+    idx = pd.bdate_range("2010-01-01", periods=300)
+    p = pd.Series(range(100, 400), index=idx, dtype=float)
+    rows = H.eval_events("x", ["2010-03-01", "2010-03-03", "2010-06-01"], p, None, "2011-01-01", horizons=(5,))
+    assert rows[0]["n"] == 2
+
+
+def test_anomaly_same_period_is_causal():
+    from edge.wacky import harness as H
+    idx = pd.date_range("2000-01-31", periods=12 * 8, freq="ME")
+    s = pd.Series(range(len(idx)), index=idx, dtype=float)
+    key = pd.Series(idx.month, index=idx)
+    a = H.anomaly_same_period(s, key, years=3)
+    b = H.anomaly_same_period(s.iloc[:60], key.iloc[:60], years=3)
+    assert a.iloc[:60].equals(b)

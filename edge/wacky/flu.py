@@ -27,6 +27,18 @@ def epiweek_end(ew: int) -> pd.Timestamp:
     return start + pd.Timedelta(days=6 + 7 * (w - 1))
 
 
+LIVE_HDD = core.C / "cpc_hdd_live.csv"
+
+
+def load_hdd() -> pd.Series:
+    """CONUS population-weighted HDD: the energy study's cache plus any newer days fetched by the forward log."""
+    dd = pd.read_csv("data/energy_cache/cpc_dd.csv", index_col=0, parse_dates=True)["Population.Heating"]
+    if LIVE_HDD.exists():
+        live = pd.read_csv(LIVE_HDD, index_col=0, parse_dates=True).iloc[:, 0]
+        dd = pd.concat([dd, live[live.index > dd.index[-1]]])
+    return dd.sort_index()
+
+
 def weekly_signal() -> pd.DataFrame:
     f = pd.read_csv(core.C / "flu_nat.csv")
     f["end"] = f["epiweek"].map(epiweek_end)
@@ -39,7 +51,7 @@ def weekly_signal() -> pd.DataFrame:
         prev = f[(f["wk"] == row["wk"]) & (f["year"] < row["year"]) & (f["year"] >= row["year"] - 5)]["wili"]
         base.append(prev.mean() if len(prev) >= 3 else np.nan)
     f["U"] = np.log(f["wili"]) - np.log(pd.Series(base))
-    dd = pd.read_csv("data/energy_cache/cpc_dd.csv", index_col=0, parse_dates=True)["Population.Heating"]
+    dd = load_hdd()
     f["hdd"] = [dd.loc[e - pd.Timedelta(days=6):e].sum() if (e - pd.Timedelta(days=6)) >= dd.index[0] else np.nan
                 for e in f["end"]]
     cold = []
