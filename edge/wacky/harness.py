@@ -140,3 +140,33 @@ def anomaly_same_period(s: pd.Series, key: pd.Series, years: int = 10, min_years
 def zscore_is(s: pd.Series, split: str) -> pd.Series:
     ins = s[s.index < pd.Timestamp(split)]
     return (s - ins.mean()) / ins.std()
+
+
+def placebo_same_season(name: str, dates, target: pd.Series, bench: pd.Series | None, h: int, sign: int = 1,
+                        window: int = 30, n_perm: int = 3000, seed: int = 0, min_gap_days: int = 10) -> dict:
+    """Random-date check for an event study: for each event draw a random trading day within +-`window` days of it
+    (same year and season) and recompute the mean signed excess return. p = share of draws >= the real mean."""
+    kept = []
+    for d in sorted(set(pd.DatetimeIndex(dates).normalize())):
+        if not kept or (d - kept[-1]).days > min_gap_days:
+            kept.append(d)
+    r = core.fwd_ret(target, h)
+    if bench is not None:
+        r = r - core.fwd_ret(bench.reindex(target.index).ffill(), h)
+    r = r.dropna()
+    ent = entry_dates(pd.DatetimeIndex(kept), target.index)
+    real_vals = [r.get(e, np.nan) for e in ent if pd.notna(e)]
+    real = sign * np.nanmean(real_vals) if real_vals else np.nan
+    pools = []
+    for e in ent:
+        if pd.isna(e):
+            continue
+        pool = r[(r.index >= e - pd.Timedelta(days=window)) & (r.index <= e + pd.Timedelta(days=window))]
+        if len(pool):
+            pools.append(pool.values)
+    if not pools:
+        return {"idea": name, "h": h, "n": 0}
+    rng = np.random.default_rng(seed)
+    null = np.array([sign * np.mean([p[rng.integers(len(p))] for p in pools]) for _ in range(n_perm)])
+    return {"idea": name, "h": h, "n": len(pools), "real_pct": real * 100, "placebo_pct": null.mean() * 100,
+            "p": float((null >= real).mean())}

@@ -62,3 +62,11 @@ def test_anomaly_same_period_is_causal():
     a = H.anomaly_same_period(s, key, years=3)
     b = H.anomaly_same_period(s.iloc[:60], key.iloc[:60], years=3)
     assert a.iloc[:60].equals(b)
+
+
+def test_placebo_same_season_runs():
+    from edge.wacky import harness as H
+    idx = pd.bdate_range("2010-01-01", periods=400)
+    p = pd.Series(100 * (1.0005 ** pd.Series(range(400))).values, index=idx)
+    out = H.placebo_same_season("x", ["2010-03-01", "2010-08-02"], p, None, 5, n_perm=50)
+    assert out["n"] == 2 and 0 <= out["p"] <= 1
