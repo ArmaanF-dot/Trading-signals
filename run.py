@@ -42,6 +42,9 @@ def study_runner(what: str, argv: list[str]):
     if what == "quality-value":
         from edge import quality_value
         return quality_value.main
+    if what == "slowtilt":
+        from edge import slowtilt
+        return slowtilt.main
     if what == "multifactor":
         from edge import multifactor
         return multifactor.main

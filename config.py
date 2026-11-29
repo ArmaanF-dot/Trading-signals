@@ -98,6 +98,7 @@ MF_MIN_DOLLAR_VOLUME_US = 2e7  # median monthly dollar volume over the last 3 mo
 MF_MIN_GBP_VOLUME_UK = 1e7  # same for UK, in pounds
 MF_IC_LOOKBACK = 36  # months of past rank ICs used by the walk-forward IC-weighted composite
 MF_MIN_RANKED = 150
+SLOW_COSTS = [0.005, 0.01, 0.02]  # round trip for the slow long-only tilt: tight, realistic retail, house 2%
 # cost scenarios: (round trip per trade, annual cost of carrying the short book)
 MF_COSTS = {
     "us_large": {"low": (0.002, 0.005), "retail_2": (0.02, 0.025), "retail_3": (0.03, 0.025)},
