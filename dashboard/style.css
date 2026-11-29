@@ -910,3 +910,42 @@ button.panel:hover .go { color: var(--accent); }
   .kpi { grid-column: span 1; grid-row: auto; padding: 12px 16px; } .kpi .v { font-size: 22px; } .kpi .cap { font-size: 12px; } .kpi .go, .kpi .bar { display: none; }
   .strip { display: none; }
 }
+
+/* ---------- painted backdrop, tighter top, highlights and motion ---------- */
+.tape { display: none; }
+.wrap:has(#v-overview:not([hidden])) { padding-top: 10px; }
+#v-overview { height: calc(100dvh - var(--hd, 120px) - 26px); gap: 12px; }
+.topline h1 { font-size: 22px; }
+.reveal canvas.b { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; -webkit-mask-image: none; mask-image: none; }
+.reveal .a { background-size: cover; background-position: center; }
+.rv-on .panel, .rv-on .strip button { background: color-mix(in srgb, var(--surface-2) 86%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.rv-on .hero { background: color-mix(in srgb, var(--surface-3) 88%, transparent); }
+
+/* highlights */
+.mrows li { border-radius: 4px; padding: 0 8px; margin: 0 -8px; }
+.mrows li.hot { background: rgba(var(--accent-rgb), .10); box-shadow: inset 2px 0 0 var(--accent); }
+.mrows .tag { margin-left: 8px; font-style: normal; font-size: 11px; font-weight: 600; letter-spacing: .04em; color: var(--accent-text); }
+.mrows .ch i { font-style: normal; display: inline-block; min-width: 64px; padding: 2px 8px; border-radius: 4px; text-align: right; }
+.mrows .ch.up i { background: rgba(var(--up-rgb), .14); } .mrows .ch.down i { background: rgba(var(--down-rgb), .14); }
+.mrows li.flash.f-up { animation: flashUp 1.2s ease-out; } .mrows li.flash.f-down { animation: flashDown 1.2s ease-out; }
+@keyframes flashUp { 0% { background: rgba(var(--up-rgb), .35); } 100% { background: transparent; } }
+@keyframes flashDown { 0% { background: rgba(var(--down-rgb), .35); } 100% { background: transparent; } }
+.ag li.hot { background: rgba(var(--brand-rgb), .12); box-shadow: inset 2px 0 0 var(--brand); padding-left: 8px; padding-right: 8px; margin: 0 -8px; border-radius: 4px; }
+.ag li.hot .r { color: var(--text); font-weight: 600; }
+.hero .when.pill { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border-2); }
+.hero .when.pill.up { color: var(--up); background: rgba(var(--up-rgb), .12); border-color: rgba(var(--up-rgb), .35); }
+.hero .when.pill.down { color: var(--down); background: rgba(var(--down-rgb), .12); border-color: rgba(var(--down-rgb), .35); }
+.hero .when.pill.warn { color: var(--warn); background: rgba(var(--warn-rgb), .12); border-color: rgba(var(--warn-rgb), .35); }
+.kpi .bar.hot u { background: var(--brand); }
+
+/* motion 1: widgets arrive in a quick cascade */
+.home > * { animation: pop .55s var(--ease) both; }
+.home > :nth-child(2) { animation-delay: .05s; } .home > :nth-child(3) { animation-delay: .1s; } .home > :nth-child(4) { animation-delay: .15s; }
+.home > :nth-child(5) { animation-delay: .18s; } .home > :nth-child(6) { animation-delay: .21s; } .home > :nth-child(7) { animation-delay: .24s; }
+.home > :nth-child(8) { animation-delay: .27s; } .home > :nth-child(9) { animation-delay: .3s; } .home > :nth-child(10) { animation-delay: .34s; }
+@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.985); } }
+/* motion 2: tabs slide in from the side you are heading to */
+.view[data-dir="r"] { animation: inR .4s var(--ease) both; } .view[data-dir="l"] { animation: inL .4s var(--ease) both; }
+@keyframes inR { from { opacity: 0; transform: translateX(28px); } } @keyframes inL { from { opacity: 0; transform: translateX(-28px); } }
+/* motion 3: prices flash when they change (above), and the backdrop is painted by your brush */
+@media (prefers-reduced-motion: reduce) { .home > *, .view[data-dir] { animation: none; } .mrows li.flash { animation: none; } }
