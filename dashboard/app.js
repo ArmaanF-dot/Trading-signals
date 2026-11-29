@@ -1045,6 +1045,7 @@
   // Shared helpers and hooks for book.js and world.js (the portfolio, calendar, fights and travel panels).
   const Baco = window.Baco = {
     $, store, esc, num, fmt, px, signed, chg, pctTxt, money, cap, shortDate, daysAgo, ageDays, setHTML, setText, setClass, titleCase, countTo, toTicker,
+    tiles: () => TILES.map((t) => ({ key: t.key, name: t.name, invert: t.invert, crypto: t.crypto, ...tileState(t) })),
     get data() { return DATA; }, us, crypto, CRYPTO, get watch() { return watch; }, quoteFor, keys, mark, showView,
     onRender: [], onData: [], answerHooks: [], alertHooks: [], extraSyms: () => [], reconnectUS: () => connectUS(),
     gbpusd: () => { const q = quoteFor("GBPUSD=X"); return q && num(q.price) ? q.price : null; },

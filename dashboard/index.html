@@ -49,15 +49,12 @@
 
 <main class="wrap">
 <div class="view" id="v-overview" data-view="overview">
-  <section class="masthead rise">
-    <div>
-      <p class="eyebrow" id="today"></p>
-      <h1 id="greeting">Hello</h1>
-      <p class="sub" id="next"></p>
-    </div>
-    <div class="sessions" id="clocks" aria-label="Market hours"></div>
-  </section>
-
+  <div class="topline">
+  <div class="who">
+    <p class="eyebrow" id="today"></p>
+    <h1 id="greeting">Hello</h1>
+    <p class="sub" id="next"></p>
+  </div>
   <section class="ask rise" style="--i:1">
     <form class="ask-bar" id="ask-form" autocomplete="off">
       <svg class="ask-ico" viewBox="0 0 32 32" aria-hidden="true"><path class="a-arc" d="M7.2 20.5A9.5 9.5 0 0 1 24.8 20.5"/><path class="a-needle" d="M16 20.5 21.2 13.2"/><circle class="a-hub" cx="16" cy="20.5" r="2.3"/></svg>
@@ -93,19 +90,20 @@
     </div>
   </section>
 
-  <section class="home" id="home" aria-label="Everything at a glance">
-    <button type="button" class="tile-go" data-go="markets" id="h-mkt"></button>
-    <button type="button" class="tile-go" data-go="markets" id="h-brief"></button>
-    <button type="button" class="tile-go" data-go="markets" id="h-alert"></button>
-    <button type="button" class="tile-go" data-go="portfolio" id="h-pf"></button>
-    <button type="button" class="tile-go" data-go="fight" id="h-ufc"></button>
-    <button type="button" class="tile-go" data-go="travel" id="h-travel"></button>
-    <button type="button" class="tile-go" data-go="calendar" id="h-soon"></button>
-    <button type="button" class="tile-go" data-go="world" id="h-world"></button>
-    <button type="button" class="tile-go" data-go="signals" id="h-sig"></button>
-    <button type="button" class="tile-go" data-go="markets" id="h-news"></button>
-    <button type="button" class="tile-go" data-go="markets" id="h-crypto"></button>
-    <button type="button" class="tile-go" data-go="tools" id="h-tools"></button>
+  <div class="sessions" id="clocks" aria-label="Market hours"></div>
+  </div>
+
+  <section class="home" id="home" aria-label="Command centre">
+    <div class="panel hero" id="h-now"></div>
+    <button type="button" class="panel mk" data-go="markets" id="h-mkt"></button>
+    <button type="button" class="panel pf" data-go="portfolio" id="h-pf"></button>
+    <button type="button" class="panel sm" data-go="fight" id="h-ufc"></button>
+    <button type="button" class="panel sm" data-go="travel" id="h-travel"></button>
+    <button type="button" class="panel sm" data-go="calendar" id="h-soon"></button>
+    <button type="button" class="panel sm" data-go="world" id="h-world"></button>
+    <button type="button" class="panel sm" data-go="signals" id="h-sig"></button>
+    <button type="button" class="panel sm" data-go="tools" id="h-tools"></button>
+    <div class="statusbar" id="h-bar"></div>
   </section>
 </div>
 
