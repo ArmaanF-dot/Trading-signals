@@ -1,8 +1,8 @@
-/* Baco Data tab: a 3D map of every data collection, the models it feeds and what they put on
-   Baco. Collections sit on the top ring, models in the middle (live nearest the centre, retired
-   studies furthest out), outputs on the bottom ring around the Baco core. Particles carry data
-   along the links at a rate set by how much each collection took in over the last week, and every
-   live price tick in this browser sends a bright particle through to the home screen.
+/* Baco Data tab: your data as a vortex. Collections ride the wide rim at the top, models sit
+   on the funnel wall (live ones deepest, retired studies high up), outputs circle near the tip and
+   everything drains into the Baco core. Data spirals down the wall at a rate set by how much each
+   collection took in over the last week, and every live price tick in this browser sends a bright
+   particle all the way down to the home screen.
    three.js loads only when the tab is first opened. */
 (() => {
   "use strict";
@@ -76,27 +76,59 @@
     }
   }
 
+  // ---------- vortex geometry ----------
+  // Everything sits on the wall of a funnel: wide at the top where the collections are, narrowing
+  // to the Baco core at the tip. The funnel turns, faster towards the bottom, and twists back and
+  // forth so the links stay readable. Data spirals down the wall from level to level.
+  const Y_TOP = 14, Y_BOT = -11;
+  const hNorm = (y) => Math.max(0, Math.min(1, (y - Y_BOT) / (Y_TOP - Y_BOT)));
+  const funnel = (y) => 1.5 + 18.5 * Math.pow(hNorm(y), 1.65);
+  const omega = (y) => 0.06 + 0.9 * Math.pow(1 - hNorm(y), 2.4);       // debris spin, rad/s
+  const twist = (y, T) => 0.12 * T + 0.55 * Math.sin(T * 0.21) * Math.pow(1 - hNorm(y), 2); // node phase
+
   function layout(g) {
     const cols = [...g.nodes.values()].filter((n) => n.type === "collection")
       .sort((a, b) => FAM_ORDER.indexOf(a.family) - FAM_ORDER.indexOf(b.family));
     const gap = 0.9, slots = cols.length + FAM_ORDER.length * gap;
     cols.forEach((c, i) => {
       c.ang = (Math.PI * 2 * (i + FAM_ORDER.indexOf(c.family) * gap)) / slots;
-      c.r = 24; c.y = 11 + Math.sin(c.ang * 3) * 1.2;
+      c.y = 12.2 + Math.sin(c.ang * 3) * 0.9;
     });
-    const ring = { live: [12, 1.5], tracking: [16, 0.5], retired: [20, -1.5] };
+    // Live models sit deepest in the funnel, closest to Baco; retired studies high on the wall.
+    const level = { live: 1.2, tracking: 4.4, retired: 7.4 };
     const models = [...g.nodes.values()].filter((n) => n.type === "model");
     for (const m of models) {
-      // "Price history" feeds nearly every study, so it pulls on the angle only lightly.
       m.ang = circMean(m.in.map((l) => { const s = g.nodes.get(l.from); return [s.ang, s.id === "prices" || s.id === "quotes" ? 0.25 : 1]; }));
-      [m.r, m.y] = ring[m.status] || ring.retired;
+      m.y = level[m.status] ?? level.retired;
     }
-    for (const st of Object.keys(ring)) spread(models.filter((m) => m.status === st), st === "retired" ? 0.3 : 0.36);
+    for (const st of Object.keys(level)) {
+      const list = models.filter((m) => m.status === st);
+      spread(list, st === "live" ? 0.62 : st === "tracking" ? 0.7 : 0.4);
+      // Retired studies alternate a little up and down so their labels don't collide.
+      if (st === "retired") list.forEach((m, i) => { m.y += (i % 2 ? 0.9 : -0.3); });
+    }
     const outs = [...g.nodes.values()].filter((n) => n.type === "output");
-    for (const o of outs) { o.ang = circMean(o.in.map((l) => [g.nodes.get(l.from).ang, 1])); o.r = 7; o.y = -8; }
-    spread(outs, 0.62);
-    const core = g.nodes.get("core"); core.ang = 0; core.r = 0; core.y = -8.6;
-    for (const n of g.nodes.values()) n.pos = [Math.cos(n.ang) * n.r, n.y, Math.sin(n.ang) * n.r];
+    for (const o of outs) { o.ang = circMean(o.in.map((l) => [g.nodes.get(l.from).ang, 1])); o.y = -3.4; }
+    spread(outs, 0.7);
+    const core = g.nodes.get("core"); core.ang = 0; core.y = -9.2;
+    for (const n of g.nodes.values()) n.rk = n.type === "core" ? 0 : 1;   // share of the funnel radius
+  }
+
+  // Node position at vortex time T (cylindrical: angle, y, radius).
+  function nodeCyl(n, T, out) {
+    out.a = n.ang + twist(n.y, T); out.y = n.y; out.r = funnel(n.y) * n.rk;
+    return out;
+  }
+  const cA = {}, cB = {};
+  // Point t along a link: height and radius run straight down the wall, the angle winds round.
+  function linkPoint(l, t, T, v) {
+    const a = nodeCyl(ctx.g.nodes.get(l.from), T, cA), b = nodeCyl(ctx.g.nodes.get(l.to), T, cB);
+    let d = b.a - a.a; d = Math.atan2(Math.sin(d), Math.cos(d));
+    const e = t * t * (3 - 2 * t);
+    const ang = a.a + (d + l.wind) * e;
+    const y = a.y + (b.y - a.y) * e;
+    const r = Math.min(a.r + (b.r - a.r) * t, funnel(y) * 1.02);
+    return v.set(Math.cos(ang) * r, y, Math.sin(ang) * r);
   }
 
   // ---------- scene ----------
@@ -105,104 +137,84 @@
     if (n.type === "model") return n.status === "live" ? css("--accent") : n.status === "tracking" ? css("--warn") : css("--text-3");
     return css("--accent");
   }
+  const darkTheme = () => {
+    const c = new T.Color(css("--bg") || "#000"); return c.r * 0.3 + c.g * 0.59 + c.b * 0.11 < 0.5;
+  };
+
+  const POINT_VS = `attribute float size; attribute float alpha; attribute vec3 color; varying vec3 vC; varying float vA; uniform float uScale;
+    void main() { vC = color; vA = alpha; vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_PointSize = size * uScale / -mv.z; gl_Position = projectionMatrix * mv; }`;
+  const POINT_FS = `varying vec3 vC; varying float vA;
+    void main() { float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard; gl_FragColor = vec4(vC, vA * pow(smoothstep(0.5, 0.0, d), 1.6)); }`;
+  function pointLayer(max, blending) {
+    const geo = new T.BufferGeometry();
+    const pos = new Float32Array(max * 3), col = new Float32Array(max * 3), size = new Float32Array(max), alpha = new Float32Array(max);
+    geo.setAttribute("position", new T.BufferAttribute(pos, 3));
+    geo.setAttribute("color", new T.BufferAttribute(col, 3));
+    geo.setAttribute("size", new T.BufferAttribute(size, 1));
+    geo.setAttribute("alpha", new T.BufferAttribute(alpha, 1));
+    const mat = new T.ShaderMaterial({ uniforms: { uScale: { value: 1 } }, vertexShader: POINT_VS, fragmentShader: POINT_FS,
+      transparent: true, depthWrite: false, blending });
+    const pts = new T.Points(geo, mat); pts.frustumCulled = false;
+    return { pts, mat, pos, col, size, alpha, max, geo,
+      put(i, v, c, s, a) { pos[i * 3] = v.x; pos[i * 3 + 1] = v.y; pos[i * 3 + 2] = v.z; col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; size[i] = s; alpha[i] = a; },
+      flush(n) { alpha.fill(0, n); for (const k of ["position", "color", "size", "alpha"]) geo.attributes[k].needsUpdate = true; } };
+  }
 
   function build() {
     const g = graph(DM); layout(g);
+    const dark = darkTheme(), blend = dark ? T.AdditiveBlending : T.NormalBlending;
     const scene = new T.Scene();
     const group = new T.Group(); scene.add(group);
-    scene.add(new T.HemisphereLight(0xffffff, 0x404040, 1.4));
-    const key = new T.DirectionalLight(0xffffff, 1.6); key.position.set(18, 30, 14); scene.add(key);
-    const rim = new T.DirectionalLight(0xffffff, 0.5); rim.position.set(-20, -10, -16); scene.add(rim);
 
-    const floor = new T.PolarGridHelper(26, 12, 6, 96);
-    floor.position.y = -11; floor.material.transparent = true; floor.material.opacity = 0.16; floor.material.depthWrite = false;
-    group.add(floor);
-
-    const pick = [];
-    for (const n of g.nodes.values()) {
-      let geo, mat, size;
-      const col = new T.Color(colour(n));
-      if (n.type === "collection") {
-        size = n.kind === "live" || !n.rows ? 0.85 : Math.min(2, 0.55 + 0.26 * Math.log10(n.rows + 1));
-        geo = new T.SphereGeometry(size, 40, 24);
-        mat = new T.MeshStandardMaterial({ color: col, roughness: 0.42, metalness: 0.08, emissive: col, emissiveIntensity: 0.12 });
-      } else if (n.type === "model") {
-        size = n.status === "retired" ? 0.48 : 0.78;
-        geo = new T.OctahedronGeometry(size, 0);
-        mat = new T.MeshStandardMaterial({ color: col, roughness: 0.35, metalness: 0.15, flatShading: true,
-          transparent: n.status === "retired", opacity: n.status === "retired" ? 0.6 : 1, emissive: col, emissiveIntensity: n.status === "live" ? 0.18 : 0.05 });
-      } else if (n.type === "output") {
-        size = 0.75; geo = new T.CylinderGeometry(size, size, 0.32, 40);
-        mat = new T.MeshStandardMaterial({ color: col, roughness: 0.3, metalness: 0.25, emissive: col, emissiveIntensity: 0.1 });
-      } else {
-        size = 1.9; geo = new T.IcosahedronGeometry(size, 1);
-        mat = new T.MeshStandardMaterial({ color: col, roughness: 0.25, metalness: 0.35, flatShading: true, emissive: col, emissiveIntensity: 0.15 });
-      }
-      const mesh = new T.Mesh(geo, mat);
-      mesh.position.set(...n.pos); mesh.userData.node = n; n.mesh = mesh; n.size = size; n.pulse = 0;
-      group.add(mesh); pick.push(mesh);
-      if (n.type === "collection" || n.type === "core") {
-        // Freshness ring: solid when the collection updated today, fading as it goes stale.
-        const ring = new T.Mesh(new T.TorusGeometry(size + 0.38, n.type === "core" ? 0.05 : 0.035, 8, 72),
-          new T.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.6, depthWrite: false }));
-        ring.position.copy(mesh.position); group.add(ring); n.ring = ring;
-        const d = freshDays(n);
-        n.fresh = n.type === "core" ? 1 : d <= 1 ? 1 : d <= 3 ? 0.65 : d <= 10 ? 0.35 : isFinite(d) ? 0.15 : 0.3;
-      }
-      if (n.type === "model" && n.status === "tracking") {
-        const wire = new T.Mesh(new T.OctahedronGeometry(size * 1.35, 0), new T.MeshBasicMaterial({ color: col, wireframe: true, transparent: true, opacity: 0.35 }));
-        mesh.add(wire); n.wire = wire;
-      }
-      if (n.type === "core") {
-        const shell = new T.Mesh(new T.IcosahedronGeometry(size * 1.55, 1), new T.MeshBasicMaterial({ color: col, wireframe: true, transparent: true, opacity: 0.14 }));
-        mesh.add(shell); n.shell = shell;
-      }
+    // Faint rings marking each level of the funnel.
+    for (const y of [12.2, 7.4, 4.4, 1.2, -3.4]) {
+      const r = funnel(y), pts = [];
+      for (let i = 0; i <= 128; i++) { const a = (i / 128) * Math.PI * 2; pts.push(new T.Vector3(Math.cos(a) * r, y, Math.sin(a) * r)); }
+      const line = new T.Line(new T.BufferGeometry().setFromPoints(pts), new T.LineBasicMaterial({ color: new T.Color(css("--text-3")), transparent: true, opacity: dark ? 0.1 : 0.16, depthWrite: false }));
+      group.add(line);
     }
 
-    // Links: S-curves that fall from each level to the next.
     for (const l of g.links) {
       const a = g.nodes.get(l.from), b = g.nodes.get(l.to);
-      const p0 = new T.Vector3(...a.pos), p3 = new T.Vector3(...b.pos), dy = p0.y - p3.y;
-      const p1 = p0.clone().lerp(p3, 0.12); p1.y = p0.y - dy * 0.65;
-      const p2 = p3.clone().lerp(p0, 0.12); p2.y = p3.y + dy * 0.65;
-      l.curve = new T.CubicBezierCurve3(p0, p1, p2, p3);
       l.status = a.type === "model" ? a.status : b.type === "model" ? b.status : "live";
       l.hex = a.type === "collection" ? famHex(a.family) : css("--accent");
-      const geo = new T.BufferGeometry().setFromPoints(l.curve.getPoints(48));
-      l.base = l.status === "live" ? 0.36 : l.status === "tracking" ? 0.24 : 0.1;
-      l.line = new T.Line(geo, new T.LineBasicMaterial({ color: new T.Color(l.hex), transparent: true, opacity: l.base, depthWrite: false }));
+      l.col = new T.Color(l.hex);
+      // Each link winds part of a turn round the funnel on its way down.
+      l.wind = a.type === "collection" ? 1.4 : a.type === "model" ? 0.8 : 0.5;
+      l.base = l.status === "live" ? (dark ? 0.3 : 0.4) : l.status === "tracking" ? 0.2 : 0.07;
+      const geo = new T.BufferGeometry(); geo.setAttribute("position", new T.BufferAttribute(new Float32Array(41 * 3), 3));
+      l.line = new T.Line(geo, new T.LineBasicMaterial({ color: l.col, transparent: true, opacity: l.base, depthWrite: false, blending: blend }));
+      l.line.frustumCulled = false;
       group.add(l.line);
-      // Particles per second on intake links: more for collections that took in more this week.
       const src = a.type === "collection" ? a : null;
-      const act = src ? (src.kind === "live" ? 1.2 : 0.35 + Math.min(1, Math.log10(1 + recent(src)) / 2.5)) : 0;
-      l.rate = src ? (l.status === "live" ? 1.1 : l.status === "tracking" ? 0.55 : 0.06) * act : 0;
+      const act = src ? (src.kind === "live" ? 1.3 : 0.35 + Math.min(1, Math.log10(1 + recent(src)) / 2.5)) : 0;
+      l.rate = src ? (l.status === "live" ? 1.6 : l.status === "tracking" ? 0.8 : 0.1) * act : 0;
       l.acc = Math.random();
     }
+    for (const n of g.nodes.values()) {
+      n.col = new T.Color(colour(n)); n.pulse = 0;
+      n.size = n.type === "core" ? 7 : n.type === "collection" ? (n.kind === "live" || !n.rows ? 2.6 : Math.min(5, 1.8 + 0.7 * Math.log10(n.rows + 1)))
+        : n.type === "output" ? 2.8 : n.status === "retired" ? 1.5 : 2.6;
+      const d = freshDays(n);
+      n.fresh = n.type !== "collection" ? 1 : d <= 1 ? 1 : d <= 3 ? 0.7 : d <= 10 ? 0.45 : isFinite(d) ? 0.25 : 0.5;
+    }
 
-    // Particles: one buffer, round soft points sized by distance.
-    const MAX = 1400;
-    const pPos = new Float32Array(MAX * 3), pCol = new Float32Array(MAX * 3), pSize = new Float32Array(MAX), pAlpha = new Float32Array(MAX);
-    const pgeo = new T.BufferGeometry();
-    pgeo.setAttribute("position", new T.BufferAttribute(pPos, 3));
-    pgeo.setAttribute("color", new T.BufferAttribute(pCol, 3));
-    pgeo.setAttribute("size", new T.BufferAttribute(pSize, 1));
-    pgeo.setAttribute("alpha", new T.BufferAttribute(pAlpha, 1));
-    const pmat = new T.ShaderMaterial({
-      uniforms: { uScale: { value: 1 } }, transparent: true, depthWrite: false,
-      vertexShader: `attribute float size; attribute float alpha; attribute vec3 color; varying vec3 vC; varying float vA; uniform float uScale;
-        void main() { vC = color; vA = alpha; vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_PointSize = size * uScale / -mv.z; gl_Position = projectionMatrix * mv; }`,
-      fragmentShader: `varying vec3 vC; varying float vA;
-        void main() { float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard; gl_FragColor = vec4(vC, vA * smoothstep(0.5, 0.15, d)); }`,
-    });
-    const points = new T.Points(pgeo, pmat); points.frustumCulled = false; group.add(points);
+    // Debris: the body of the vortex. Most of it swirls down the wall; some rises up the eye.
+    const DEBRIS = innerWidth < 700 ? 2600 : 5200;
+    const debris = [];
+    for (let i = 0; i < DEBRIS; i++) {
+      const up = Math.random() < 0.14;
+      debris.push({ h: Math.random(), a: Math.random() * Math.PI * 2, j: Math.random(), up, s: 0.5 + Math.random() });
+    }
+    const dLayer = pointLayer(DEBRIS, blend), nLayer = pointLayer(g.nodes.size * 2, blend), pLayer = pointLayer(1600, blend);
+    group.add(dLayer.pts, pLayer.pts, nLayer.pts);
 
-    const camera = new T.PerspectiveCamera(40, 1, 0.1, 400);
+    const camera = new T.PerspectiveCamera(38, 1, 0.1, 400);
     const renderer = new T.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
     renderer.outputColorSpace = T.SRGBColorSpace;
     stage.prepend(renderer.domElement);
 
-    // HTML labels, positioned from the 3D points each frame.
     labelsEl.innerHTML = "";
     for (const n of g.nodes.values()) {
       const el = document.createElement("span");
@@ -211,9 +223,10 @@
       labelsEl.appendChild(el); n.label = el;
     }
 
-    return { g, scene, group, camera, renderer, pick, points, pmat, pPos, pCol, pSize, pAlpha, MAX, parts: [],
-      orbit: { theta: 0.6, phi: 0.98, radius: 72, vt: 0, vp: 0, target: new T.Vector3(0, 0.5, 0) },
-      ray: new T.Raycaster(), mouse: new T.Vector2(-9, -9), lastMove: 0, w: 0, h: 0, raf: 0, t0: 0, idleSince: 0 };
+    return { g, scene, group, camera, renderer, dark, debris, dLayer, nLayer, pLayer, parts: [], vt: 0,
+      debrisCol: new T.Color(css("--text-3")), eyeCol: new T.Color(css("--accent")),
+      orbit: { theta: 0.5, phi: 1.4, radius: 58, vt: 0, vp: 0, target: new T.Vector3(0, 0.5, 0) },
+      w: 0, h: 0, raf: 0, t0: 0, idleSince: 0, screen: new Map() };
   }
 
   function dispose() {
@@ -227,46 +240,81 @@
   // ---------- particles ----------
   const tmp = { v: null, c: null };
   function emit(l, opts = {}) {
-    if (!ctx || ctx.parts.length >= ctx.MAX) return;
-    ctx.parts.push({ l, t: 0, speed: (opts.speed || 0.32) * (0.8 + Math.random() * 0.4), size: opts.size || 26, hex: opts.hex || l.hex, chain: opts.chain ?? 0.55, tick: !!opts.tick });
+    if (!ctx || ctx.parts.length >= ctx.pLayer.max) return;
+    ctx.parts.push({ l, t: 0, speed: (opts.speed || 0.22) * (0.75 + Math.random() * 0.5), size: opts.size || 1.1, col: opts.col || l.col, chain: opts.chain ?? 0.6, tick: !!opts.tick, off: (Math.random() - 0.5) * 0.5 });
   }
   function arrive(p) {
     const n = ctx.g.nodes.get(p.l.to);
-    n.pulse = Math.min(1, n.pulse + (p.tick ? 0.8 : 0.35));
-    // Data that reaches a live model carries on through to what it produces.
+    n.pulse = Math.min(1, n.pulse + (p.tick ? 0.7 : 0.3));
+    // Data that reaches a live model carries on through to what it produces, then into Baco.
     if (n.out.length && (p.tick || Math.random() < p.chain) && (n.type !== "model" || n.status === "live")) {
       const next = n.out[Math.floor(Math.random() * n.out.length)];
-      emit(next, { speed: p.speed / 0.9, size: p.size, hex: p.tick ? p.hex : css("--accent"), chain: n.type === "output" ? 1 : 0.9, tick: p.tick });
+      emit(next, { speed: p.speed * 1.15, size: p.size, col: p.tick ? p.col : null, chain: n.type === "output" ? 1 : 0.9, tick: p.tick });
     }
   }
   function stepParticles(dt) {
-    const { pPos, pCol, pSize, pAlpha, parts } = ctx;
+    ctx.vt += dt;
     for (const l of ctx.g.links) {
       if (!l.rate || !visibleLink(l)) continue;
       l.acc += l.rate * dt;
       while (l.acc >= 1) { l.acc -= 1; emit(l); }
     }
     let w = 0;
-    for (let i = 0; i < parts.length; i++) {
-      const p = parts[i];
+    for (const p of ctx.parts) {
       p.t += p.speed * dt * (p.l.status === "retired" ? 0.5 : 1);
       if (p.t >= 1) { arrive(p); continue; }
-      parts[w++] = p;
+      ctx.parts[w++] = p;
     }
-    parts.length = w;
-    const dimOthers = focusSet();
-    for (let i = 0; i < ctx.MAX; i++) {
+    ctx.parts.length = w;
+    // Debris: swirl, sink and respawn at the rim; the updraft rises through the eye.
+    for (const d of ctx.debris) {
+      const y = Y_BOT + d.h * (Y_TOP - Y_BOT);
+      d.a += omega(y) * dt * (0.7 + d.j * 0.8) * (d.up ? 0.6 : 1);
+      d.h += (d.up ? 0.035 : -0.018 * (0.6 + d.j)) * dt;
+      if (d.h < 0) { d.h = 1; d.a = Math.random() * Math.PI * 2; }
+      if (d.h > 1) { d.h = 0; }
+    }
+  }
+  function fillBuffers() {
+    const f = focusSet(), T0 = ctx.vt, v = tmp.v;
+    // Debris
+    const { debris, dLayer, debrisCol, eyeCol } = ctx;
+    const dimAll = f ? 0.35 : 1, base = ctx.dark ? 0.34 : 0.3;
+    for (let i = 0; i < debris.length; i++) {
+      const d = debris[i], y = Y_BOT + d.h * (Y_TOP - Y_BOT), R = funnel(y);
+      const r = d.up ? R * 0.22 * d.j : R * (0.86 + 0.28 * d.j);
+      v.set(Math.cos(d.a) * r, y + (d.j - 0.5) * 0.6, Math.sin(d.a) * r);
+      const fade = Math.min(1, d.h * 6, (1 - d.h) * 6);
+      dLayer.put(i, v, d.up ? eyeCol : debrisCol, d.s * (d.up ? 0.8 : 0.75), fade * base * dimAll * (d.up ? 0.9 : 1));
+    }
+    dLayer.flush(debris.length);
+    // Data particles
+    const { pLayer, parts } = ctx;
+    for (let i = 0; i < parts.length; i++) {
       const p = parts[i];
-      if (!p) { pAlpha[i] = 0; continue; }
-      p.l.curve.getPoint(p.t, tmp.v);
-      pPos[i * 3] = tmp.v.x; pPos[i * 3 + 1] = tmp.v.y; pPos[i * 3 + 2] = tmp.v.z;
-      tmp.c.set(p.hex); pCol[i * 3] = tmp.c.r; pCol[i * 3 + 1] = tmp.c.g; pCol[i * 3 + 2] = tmp.c.b;
-      pSize[i] = p.tick ? p.size * 1.5 : p.size;
+      linkPoint(p.l, p.t, T0, v);
+      v.y += p.off * Math.sin(p.t * Math.PI);
       const edge = Math.min(1, p.t * 8, (1 - p.t) * 8);
-      pAlpha[i] = edge * (dimOthers && !dimOthers.links.has(p.l.i) ? 0.12 : p.tick ? 1 : 0.85);
+      pLayer.put(i, v, p.col, p.tick ? p.size * 1.8 : p.size, edge * (f && !f.links.has(p.l.i) ? 0.08 : p.tick ? 1 : 0.9));
     }
-    const geo = ctx.points.geometry;
-    for (const k of ["position", "color", "size", "alpha"]) geo.attributes[k].needsUpdate = true;
+    pLayer.flush(parts.length);
+    // Nodes: a bright point with a halo whose strength shows freshness.
+    const { nLayer } = ctx; let k = 0;
+    for (const n of ctx.g.nodes.values()) {
+      const c = nodeCyl(n, T0, cA);
+      v.set(Math.cos(c.a) * c.r, c.y, Math.sin(c.a) * c.r); n.at = n.at || new T.Vector3(); n.at.copy(v);
+      const on = !n.dim, hot = n === hovered || n === selected;
+      const a = on ? (n.type === "model" && n.status === "retired" ? 0.55 : 1) : 0.08;
+      nLayer.put(k++, v, n.col, n.size * (1 + n.pulse * 0.6 + (hot ? 0.3 : 0)), a);
+      nLayer.put(k++, v, n.col, n.size * (3.4 + n.pulse * 1.5), a * (0.06 + 0.16 * n.fresh) * (ctx.dark ? 1 : 0.7));
+    }
+    nLayer.flush(k);
+    // Links follow the turning funnel.
+    for (const l of ctx.g.links) {
+      const arr = l.line.geometry.attributes.position;
+      for (let i = 0; i <= 40; i++) { linkPoint(l, i / 40, T0, v); arr.setXYZ(i, v.x, v.y, v.z); }
+      arr.needsUpdate = true;
+    }
   }
 
   // Live price ticks from Baco's own streams: each changed price sends a particle.
@@ -283,7 +331,7 @@
     }
     if (n) {
       ticks += n;
-      for (let i = 0; i < Math.min(n, 6); i++) emit(link, { tick: true, speed: 0.55, hex: css("--up"), size: 30 });
+      if (link) for (let i = 0; i < Math.min(n, 6); i++) emit(link, { tick: true, speed: 0.4, col: new T.Color(css("--up")), size: 1.3 });
       const el = $("#dm-ticks"); if (el) el.textContent = fmt(ticks, 0);
     }
   }
@@ -298,45 +346,46 @@
   let focusCache = null, focusKey = "";
   function focusSet() {
     const n = hovered || selected;
-    if (!n) return null;
+    if (!n || !ctx) return null;
     if (focusKey === n.id) return focusCache;
-    // Everything upstream and downstream of the node.
     const nodes = new Set([n.id]), links = new Set();
     const walk = (x, dir) => { for (const l of dir ? x.out : x.in) { if (links.has(l.i)) continue; links.add(l.i); const y = ctx.g.nodes.get(dir ? l.to : l.from); nodes.add(y.id); if (y.type !== "core") walk(y, dir); } };
-    walk(n, true); walk(n, false);
+    const start = ctx.g.nodes.get(n.id) || n;
+    walk(start, true); walk(start, false);
     focusKey = n.id; focusCache = { nodes, links };
     return focusCache;
   }
   function applyStyles() {
     const f = focusSet();
-    for (const n of ctx.g.nodes.values()) {
-      const vis = visibleNode(n), on = !f || f.nodes.has(n.id);
-      const base = n.type === "model" && n.status === "retired" ? 0.6 : 1;
-      n.mesh.material.transparent = true;
-      n.mesh.material.opacity = !vis ? 0.06 : on ? base : 0.14;
-      if (n.ring) n.ring.material.opacity = (!vis || !on ? 0.05 : 0.15 + 0.55 * n.fresh);
-      n.dim = !vis || !on;
-    }
+    for (const n of ctx.g.nodes.values()) n.dim = !visibleNode(n) || (f && !f.nodes.has(n.id));
     for (const l of ctx.g.links) {
       const on = !f || f.links.has(l.i);
-      l.line.material.opacity = !visibleLink(l) ? 0.02 : f ? (on ? Math.max(0.55, l.base) : 0.03) : l.base;
+      l.line.material.opacity = !visibleLink(l) ? 0.015 : f ? (on ? Math.max(0.6, l.base) : 0.025) : l.base;
     }
   }
 
   // ---------- camera and input ----------
+  function pickAt(x, y) {
+    let best = null, bd = 18 * 18;
+    for (const n of ctx.g.nodes.values()) {
+      const s = ctx.screen.get(n.id); if (!s || n.dim && filter !== "all") continue;
+      const d = (s[0] - x) ** 2 + (s[1] - y) ** 2;
+      if (d < bd) { bd = d; best = n; }
+    }
+    return best;
+  }
   function bindInput() {
     const el = ctx.renderer.domElement, o = ctx.orbit, ptrs = new Map();
     let drag = null, pinch = 0, moved = 0;
     el.addEventListener("pointerdown", (e) => { el.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]); drag = [e.clientX, e.clientY]; moved = 0; ctx.idleSince = performance.now(); });
     el.addEventListener("pointermove", (e) => {
       const r = el.getBoundingClientRect();
-      ctx.mouse.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
       ctx.mx = e.clientX - r.left; ctx.my = e.clientY - r.top;
       if (!ptrs.has(e.pointerId)) return;
       ptrs.set(e.pointerId, [e.clientX, e.clientY]);
       if (ptrs.size === 2) {
         const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (pinch) o.radius = Math.max(28, Math.min(o.fit * 1.35, o.radius * pinch / d)); o.zoomed = true;
+        if (pinch) { o.radius = Math.max(28, Math.min(o.fit * 1.35, o.radius * pinch / d)); o.zoomed = true; }
         pinch = d; return;
       }
       if (!drag) return;
@@ -345,13 +394,13 @@
     });
     const up = (e) => {
       ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = 0;
-      if (drag && moved < 6 && e.type === "pointerup") select(hovered);
+      if (drag && moved < 6 && e.type === "pointerup") select(pickAt(ctx.mx, ctx.my));
       if (!ptrs.size) drag = null;
     };
     el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
-    el.addEventListener("pointerleave", () => { ctx.mouse.set(-9, -9); });
+    el.addEventListener("pointerleave", () => { ctx.mx = null; });
     el.addEventListener("wheel", (e) => { e.preventDefault(); o.radius = Math.max(28, Math.min(o.fit * 1.35, o.radius * Math.exp(e.deltaY * 0.001))); o.zoomed = true; ctx.idleSince = performance.now(); }, { passive: false });
-    el.addEventListener("dblclick", () => { o.radius = o.fit; o.zoomed = false; o.phi = 0.98; select(null); });
+    el.addEventListener("dblclick", () => { o.radius = o.fit; o.zoomed = false; o.phi = 1.4; select(null); });
   }
 
   function resize() {
@@ -361,10 +410,10 @@
     ctx.w = r.width; ctx.h = r.height;
     ctx.renderer.setSize(r.width, r.height, false);
     ctx.camera.aspect = r.width / Math.max(1, r.height); ctx.camera.updateProjectionMatrix();
-    // Pull back on tall, narrow screens so the whole ring fits.
-    const o = ctx.orbit; o.fit = 72 * Math.max(1, 1.5 / ctx.camera.aspect);
+    const s = r.height * ctx.renderer.getPixelRatio();
+    ctx.dLayer.mat.uniforms.uScale.value = ctx.pLayer.mat.uniforms.uScale.value = ctx.nLayer.mat.uniforms.uScale.value = s * 0.5;
+    const o = ctx.orbit; o.fit = 58 * Math.max(1, 1.5 / ctx.camera.aspect);
     if (!o.zoomed) o.radius = o.fit;
-    ctx.pmat.uniforms.uScale.value = r.height * ctx.renderer.getPixelRatio() * 0.02;
   }
 
   // ---------- frame ----------
@@ -374,36 +423,27 @@
     if (view.hidden || document.hidden || mode !== "3d") return;
     const dt = Math.min(0.05, ctx.t0 ? (t - ctx.t0) / 1000 : 0.016); ctx.t0 = t;
     resize();
-    const o = ctx.orbit, idle = t - ctx.idleSince > 5000;
-    if (spinning && idle) o.vt += (0.0016 - o.vt) * 0.05;
-    o.theta += o.vt; o.phi = Math.max(0.35, Math.min(1.5, o.phi + o.vp));
-    o.vt *= spinning && idle ? 1 : 0.9; o.vp *= 0.88;
+    const o = ctx.orbit;
+    o.theta += o.vt; o.phi = Math.max(0.5, Math.min(1.55, o.phi + o.vp));
+    o.vt *= 0.9; o.vp *= 0.88;
     const cam = ctx.camera;
     cam.position.set(o.target.x + o.radius * Math.sin(o.phi) * Math.cos(o.theta), o.target.y + o.radius * Math.cos(o.phi), o.target.z + o.radius * Math.sin(o.phi) * Math.sin(o.theta));
     cam.lookAt(o.target);
 
     if (t - lastPoll > 150) { lastPoll = t; pollTicks(); }
-    stepParticles(reduceMotion ? dt * 0.4 : dt);
+    // Pause freezes the vortex; live ticks still arrive.
+    stepParticles(spinning ? (reduceMotion ? dt * 0.3 : dt) : 0);
+    fillBuffers();
 
-    // Hover picking.
-    ctx.ray.setFromCamera(ctx.mouse, cam);
-    const hit = ctx.ray.intersectObjects(ctx.pick, false).find((h) => visibleNode(h.object.userData.node));
-    const h = hit ? hit.object.userData.node : null;
+    ctx.screen.clear();
+    for (const n of ctx.g.nodes.values()) {
+      tmp.v.copy(n.at).project(cam);
+      if (tmp.v.z < 1) ctx.screen.set(n.id, [(tmp.v.x * 0.5 + 0.5) * ctx.w, (-tmp.v.y * 0.5 + 0.5) * ctx.h]);
+    }
+    const h = ctx.mx != null ? pickAt(ctx.mx, ctx.my) : null;
     if (h !== hovered) { hovered = h; focusKey = ""; applyStyles(); stage.style.cursor = h ? "pointer" : "grab"; }
 
-    const time = t / 1000;
-    for (const n of ctx.g.nodes.values()) {
-      n.pulse *= Math.pow(0.04, dt);
-      const breathe = n.type === "collection" && n.kind === "live" ? 0.06 * Math.sin(time * 3) : 0;
-      const s = 1 + n.pulse * 0.28 + breathe + (n === hovered || n === selected ? 0.12 : 0);
-      n.mesh.scale.setScalar(s);
-      n.mesh.material.emissiveIntensity = (n.type === "model" && n.status !== "live" ? 0.05 : 0.12) + n.pulse * 0.5;
-      if (n.ring) { n.ring.lookAt(cam.position); n.ring.scale.setScalar(1 + n.pulse * 0.15); }
-      if (n.type === "model") n.mesh.rotation.y += dt * (n.status === "live" ? 0.6 : 0.15);
-      if (n.wire) n.wire.rotation.x += dt * 0.4;
-      if (n.shell) { n.shell.rotation.y -= dt * 0.12; n.mesh.rotation.y += dt * 0.08; }
-      placeLabel(n, cam);
-    }
+    for (const n of ctx.g.nodes.values()) { n.pulse *= Math.pow(0.05, dt); placeLabel(n, cam); }
     if (hovered && ctx.mx != null) {
       tipEl.hidden = false; tipEl.innerHTML = tip(hovered);
       const x = Math.min(ctx.w - tipEl.offsetWidth - 8, ctx.mx + 14), y = Math.min(ctx.h - tipEl.offsetHeight - 8, ctx.my + 14);
@@ -413,15 +453,12 @@
   }
 
   function placeLabel(n, cam) {
-    const el = n.label;
-    tmp.v.set(n.pos[0], n.pos[1] - n.size - 0.7, n.pos[2]).project(cam);
-    const behind = tmp.v.z > 1;
-    const dist = cam.position.distanceTo(n.mesh.position);
+    const el = n.label, s = ctx.screen.get(n.id);
     const f = focusSet();
-    const show = !behind && !n.dim && (n.type !== "model" || (f ? f.nodes.has(n.id) : filter === n.status) || n === hovered);
-    const op = show ? Math.max(0.35, Math.min(1, 1.6 - (dist - 40) / 40)) : 0;
-    const x = (tmp.v.x * 0.5 + 0.5) * ctx.w, y = (-tmp.v.y * 0.5 + 0.5) * ctx.h;
-    el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, 0)`;
+    const show = s && !n.dim && (n.type !== "model" || (f ? f.nodes.has(n.id) : filter === n.status) || n === hovered);
+    const dist = cam.position.distanceTo(n.at);
+    const op = show ? Math.max(0.4, Math.min(1, 1.7 - (dist - 40) / 40)) : 0;
+    if (s) el.style.transform = `translate(${s[0].toFixed(1)}px, ${(s[1] + 10).toFixed(1)}px) translate(-50%, 0)`;
     el.style.opacity = op.toFixed(2);
     el.classList.toggle("on", n === selected || n === hovered);
   }
@@ -491,7 +528,7 @@
         </div>
         <h3 class="dm-h">Families</h3>
         <div class="dm-legend">${FAM_ORDER.filter((f) => cols.some((c) => c.family === f)).map((f) => `<span><i style="background:${famHex(f)}"></i>${esc(FAMILIES[f].name)}</span>`).join("")}</div>
-        <p class="dm-note">Ring around a collection: solid when it updated today, fading as it goes stale. Larger spheres hold more rows.</p>`;
+        <p class="dm-note">The glow round a collection is brightest when it updated today and fades as the data goes stale. Bigger points hold more rows.</p>`;
     } else if (n.type === "collection") {
       const feeds = n.out.map((l) => g.nodes.get(l.to));
       html = `<p class="eyebrow"><i class="dm-fam" style="background:${famHex(n.family)}"></i>${esc(FAMILIES[n.family]?.name || n.family)}</p>
@@ -559,7 +596,7 @@
       tmp.v = new T.Vector3(); tmp.c = new T.Color();
       bindInput(); applyStyles();
       // A head start, so the links are already carrying data when the tab opens.
-      for (let i = 0; i < 90; i++) stepParticles(0.1);
+      for (let i = 0; i < 120; i++) stepParticles(0.1);
       msgEl.hidden = true;
       ctx.raf = requestAnimationFrame(frame);
     } catch (e) {
@@ -599,7 +636,7 @@
   });
   $("#dm-mode").addEventListener("click", () => setMode(mode === "3d" ? "list" : "3d"));
   const spinBtn = $("#dm-spin");
-  const paintSpin = () => { spinBtn.textContent = spinning ? "Pause" : "Rotate"; spinBtn.setAttribute("aria-pressed", spinning); };
+  const paintSpin = () => { spinBtn.textContent = spinning ? "Pause" : "Play"; spinBtn.setAttribute("aria-pressed", spinning); };
   spinBtn.addEventListener("click", () => { spinning = !spinning; store.set("dmSpin", spinning); paintSpin(); if (ctx && !spinning) ctx.orbit.vt = 0; });
   paintSpin();
 
