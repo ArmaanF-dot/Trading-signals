@@ -21,6 +21,9 @@ def study_runner(what: str, argv: list[str]):
     if what == "oil-tanks-multi":
         from edge import oil_tanks_multi
         return oil_tanks_multi.main
+    if what == "attention-study":
+        from edge import attention
+        return attention.main
     if what == "call-study":
         from edge import calls
         return calls.main
