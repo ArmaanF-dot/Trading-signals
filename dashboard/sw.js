@@ -1,6 +1,6 @@
 /* Baco service worker: keeps the app shell available offline and shows the last
    data.json when the network is down. Live websockets are never touched. */
-const CACHE = "baco-v6";
+const CACHE = "baco-v7";
 const SHELL = ["./", "index.html", "style.css", "app.js", "book.js", "world.js", "events.js", "datamap.js", "trade.js", "home.js", "paint.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
