@@ -41,6 +41,7 @@
       <button type="button" role="tab" data-go="world">World</button>
       <button type="button" role="tab" data-go="fight">Fight night</button>
       <button type="button" role="tab" data-go="signals">Signals</button>
+      <button type="button" role="tab" data-go="trade">Live trading</button>
       <button type="button" role="tab" data-go="data">Data</button>
       <button type="button" role="tab" data-go="tools">Tools</button>
     </div>
@@ -269,12 +270,55 @@
   </section>
 </div>
 
+<div class="view" id="v-trade" data-view="trade" hidden>
+  <section class="page-head tr-head rise">
+    <div>
+      <p class="eyebrow">Live trading</p>
+      <h1>What the signals say right now</h1>
+      <p class="sub">Each row is a stock that at least one of your signals has flagged. Each column is a source of evidence. Particles carry each piece of evidence along its row into the advice on the right, weighted by how well that signal held up in your studies. Live prices and analyst ratings update as they arrive.</p>
+    </div>
+    <div class="tr-regime" id="tr-regime"></div>
+  </section>
+  <div class="grid">
+    <section class="card span-8 tr-mx-card rise" style="--i:1">
+      <div class="card-head"><h2>Evidence matrix</h2>
+        <div class="dm-tools"><div class="seg" id="tr-filter" role="group" aria-label="Show">
+          <button type="button" data-f="all" class="on">All</button><button type="button" data-f="consider">Consider</button><button type="button" data-f="watch">Watch</button><button type="button" data-f="avoid">Avoid</button>
+        </div></div>
+      </div>
+      <div class="tr-mx" id="tr-mx"><canvas id="tr-canvas" aria-label="Matrix of signals per stock flowing into advice" role="img"></canvas><div class="dm-tip" id="tr-tip" hidden></div></div>
+      <p class="card-foot" id="tr-foot"></p>
+    </section>
+    <aside class="card span-4 tr-side rise" style="--i:2" id="tr-side" aria-live="polite"></aside>
+  </div>
+  <section class="card block br-card rise" style="--i:3">
+    <div class="card-head"><h2>Model brain</h2><div class="dm-tools"><span class="badge" id="br-count"></span><button class="btn" type="button" id="br-pause">Pause</button></div></div>
+    <p class="hint">Everything the model knows, as one network: your data on the left, decisions on the right. The highlighted chain is what it is thinking about now, from raw data through each piece of evidence to a verdict. Hover any node to see its links, select a stock to make it think about that one.</p>
+    <div class="br">
+      <div class="br-stage" id="br-stage"><div class="dm-labels" id="br-labels" aria-hidden="true"></div><div class="dm-tip" id="br-tip" hidden></div><p class="dm-msg" id="br-msg" hidden></p></div>
+      <div class="br-side"><h3 class="dm-h">Thinking now</h3><ol class="br-stream" id="br-stream" aria-live="polite"></ol></div>
+    </div>
+  </section>
+  <div class="grid">
+    <section class="card span-7 rise" style="--i:4">
+      <div class="card-head"><h2>Core building blocks</h2><span class="badge">For a Stocks and Shares ISA</span></div>
+      <p class="hint">Where most of the money should go. Trend shown for context only: timing these has not paid in your studies.</p>
+      <div class="scroll"><table class="tbl" id="tr-blocks"><thead><tr><th>Fund</th><th class="r">Fee</th><th class="r">3 months</th><th>Trend</th><th class="r">Volatility</th><th>Use</th></tr></thead><tbody></tbody></table></div>
+    </section>
+    <section class="card span-5 rise" style="--i:4">
+      <div class="card-head"><h2>How the advice is scored</h2></div>
+      <p class="hint">Score = sum of (evidence × weight). Weights follow your research: nothing here beat the market alone, so they are small and confidence never goes above medium.</p>
+      <div class="tr-weights" id="tr-weights"></div>
+    </section>
+  </div>
+</div>
+
 <div class="view" id="v-data" data-view="data" hidden>
   <section class="page-head dm-head rise">
     <div>
       <p class="eyebrow">Data</p>
       <h1>How your data flows</h1>
-      <p class="sub">Every collection you run, the models it feeds and what they put on Baco. Data moves along the links as it arrives; live price ticks travel in real time. Drag to turn, scroll to zoom, select anything for detail.</p>
+      <p class="sub">Your data as a vortex: collections ride the rim, models sit on the funnel wall (live ones deepest), and everything drains into Baco. Data spirals down as it arrives, and live price ticks travel in real time. Drag to turn, scroll to zoom, select anything for detail.</p>
     </div>
     <div class="dm-tools">
       <div class="seg" id="dm-filter" role="group" aria-label="Show">
@@ -522,6 +566,8 @@
 <script src="world.js"></script>
 <script src="events.js"></script>
 <script src="datamap.js"></script>
+<script src="trade.js"></script>
+<script src="brain.js"></script>
 <script src="home.js"></script>
 <script src="paint.js"></script>
 </body>
