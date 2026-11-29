@@ -1,12 +1,252 @@
 {
- "generated_at": "2026-11-29T03:18:16+00:00",
+ "generated_at": "2026-11-29T15:51:43+00:00",
  "window_days": 7,
  "counts": {
-  "gdelt": 21,
+  "gdelt": 36,
   "ofsi": 10,
   "usgs": 2
  },
  "items": [
+  {
+   "id": "gdelt:73fefebade0bd1c1",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T14:45:00+00:00",
+   "title": "UK hit by cyberattack -- welfare systems pulled offline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://nypost.com/2026/11/29/world-news/uk-hit-by-cyberattack-welfare-systems-pulled-offline/",
+   "tickers": [],
+   "zones": [
+    "nypost.com"
+   ]
+  },
+  {
+   "id": "gdelt:050c6789944f60a0",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T14:45:00+00:00",
+   "title": "World News : united kingdom pensions department says cyberattack hit services , payments unaffected",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.gdnonline.com:443/Details/1414313",
+   "tickers": [],
+   "zones": [
+    "gdnonline.com"
+   ]
+  },
+  {
+   "id": "gdelt:455220223374a0be",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T13:15:00+00:00",
+   "title": "T\u00fcrkiye G\u00fcler heads to US over defense collaboration deadlock",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Turkey",
+   "url": "https://www.dailysabah.com/politics/diplomacy/turkiyes-guler-heads-to-us-over-defense-collaboration-deadlock",
+   "tickers": [],
+   "zones": [
+    "dailysabah.com"
+   ]
+  },
+  {
+   "id": "gdelt:591e4e4e8eeb5708",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T10:15:00+00:00",
+   "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
+   "tickers": [],
+   "zones": [
+    "moneycontrol.com"
+   ]
+  },
+  {
+   "id": "gdelt:97767eefa4557f8a",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T10:15:00+00:00",
+   "title": "UK pensions dept says cyberattack hit services",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://tribune.com.pk/story/2642912/uk-pensions-dept-says-cyberattack-hit-services",
+   "tickers": [],
+   "zones": [
+    "tribune.com.pk"
+   ]
+  },
+  {
+   "id": "gdelt:c48a285a0bc78834",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T10:15:00+00:00",
+   "title": "Pezeshkian says Iran facing  economic war , pledges wartime regulatory relief",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://news.webindia123.com/news/Articles/World/20261129/4526001.html",
+   "tickers": [],
+   "zones": [
+    "news.webindia123.com"
+   ]
+  },
+  {
+   "id": "gdelt:0c3711cd4371fb80",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T07:15:00+00:00",
+   "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+   "tickers": [],
+   "zones": [
+    "thehindubusinessline.com"
+   ]
+  },
+  {
+   "id": "gdelt:7e79cd4c1d8ea40b",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T07:15:00+00:00",
+   "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
+   "tickers": [],
+   "zones": [
+    "arynews.tv"
+   ]
+  },
+  {
+   "id": "gdelt:1fbd72ee915d3726",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T06:30:00+00:00",
+   "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Singapore",
+   "url": "https://www.asiaone.com/digital/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+   "tickers": [],
+   "zones": [
+    "asiaone.com"
+   ]
+  },
+  {
+   "id": "gdelt:ab05a47b99f5e7e4",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T06:30:00+00:00",
+   "title": "India Russian oil imports slide as Middle East\u00a0 supplies recover , refiners diversify crude sourcing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
+   "tickers": [],
+   "zones": [
+    "dailyexcelsior.com"
+   ]
+  },
+  {
+   "id": "gdelt:ab61dc3b9f567858",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T05:45:00+00:00",
+   "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
+   "tickers": [],
+   "zones": [
+    "business-standard.com"
+   ]
+  },
+  {
+   "id": "gdelt:1ef24756367fd31f",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T05:45:00+00:00",
+   "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Singapore",
+   "url": "https://www.asiaone.com:443/digital/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+   "tickers": [],
+   "zones": [
+    "asiaone.com"
+   ]
+  },
+  {
+   "id": "gdelt:d126a56f19f0f968",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-11-29T05:45:00+00:00",
+   "title": "Four dead in house fire in Delhi Vishwas Nagar",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.orissapost.com/four-dead-in-house-fire-in-delhis-vishwas-nagar/",
+   "tickers": [],
+   "zones": [
+    "orissapost.com"
+   ]
+  },
+  {
+   "id": "gdelt:850583c7f1f08a18",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T04:15:00+00:00",
+   "title": "International Business : Iran currency plunges to record low",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
+   "tickers": [],
+   "zones": [
+    "gdnonline.com"
+   ]
+  },
+  {
+   "id": "gdelt:df6a610fab0bf733",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T04:15:00+00:00",
+   "title": "World News : Cyberattack hits British pensions department",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.gdnonline.com:443/Details/1414275/Cyberattack-hits-British-pensions-department",
+   "tickers": [],
+   "zones": [
+    "gdnonline.com"
+   ]
+  },
   {
    "id": "gdelt:b34acae5c15b9a58",
    "source": "gdelt",
@@ -40,22 +280,6 @@
    ]
   },
   {
-   "id": "gdelt:efe9017f4161ae51",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-28T19:45:00+00:00",
-   "title": "UK pensions department says cyberattack hit services , payments unaffected",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Pakistan",
-   "url": "https://arynews.tv/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected",
-   "tickers": [],
-   "zones": [
-    "arynews.tv"
-   ]
-  },
-  {
    "id": "gdelt:fca5ce7f19c66921",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -69,6 +293,22 @@
    "tickers": [],
    "zones": [
     "business-standard.com"
+   ]
+  },
+  {
+   "id": "gdelt:efe9017f4161ae51",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T19:45:00+00:00",
+   "title": "UK pensions department says cyberattack hit services , payments unaffected",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://arynews.tv/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected",
+   "tickers": [],
+   "zones": [
+    "arynews.tv"
    ]
   },
   {
@@ -88,22 +328,6 @@
    ]
   },
   {
-   "id": "gdelt:e8d2a75492cf00d2",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-28T17:45:00+00:00",
-   "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Syria",
-   "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
-   "tickers": [],
-   "zones": [
-    "english.aawsat.com"
-   ]
-  },
-  {
    "id": "gdelt:84d78fea1c57dd68",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -120,19 +344,19 @@
    ]
   },
   {
-   "id": "gdelt:a1e48e8f06aaefcc",
+   "id": "gdelt:e8d2a75492cf00d2",
    "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-28T17:30:00+00:00",
-   "title": "UK pensions department says it was targeted in cyberattack",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T17:45:00+00:00",
+   "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.aol.com/articles/uk-pensions-department-says-targeted-163632000.html",
+   "region": "Syria",
+   "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
    "tickers": [],
    "zones": [
-    "aol.com"
+    "english.aawsat.com"
    ]
   },
   {
@@ -149,6 +373,22 @@
    "tickers": [],
    "zones": [
     "jpost.com"
+   ]
+  },
+  {
+   "id": "gdelt:a1e48e8f06aaefcc",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T17:30:00+00:00",
+   "title": "UK pensions department says it was targeted in cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.aol.com/articles/uk-pensions-department-says-targeted-163632000.html",
+   "tickers": [],
+   "zones": [
+    "aol.com"
    ]
   },
   {
@@ -292,22 +532,6 @@
    ]
   },
   {
-   "id": "gdelt:1ee90ffcc6aa73c0",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-28T08:30:00+00:00",
-   "title": "US disables ship trying to breach blockade in Iran",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.theadvocate.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
-   "tickers": [],
-   "zones": [
-    "theadvocate.com.au"
-   ]
-  },
-  {
    "id": "gdelt:1704742f3ac4ebf3",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -321,6 +545,22 @@
    "tickers": [],
    "zones": [
     "canberratimes.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:1ee90ffcc6aa73c0",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T08:30:00+00:00",
+   "title": "US disables ship trying to breach blockade in Iran",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.theadvocate.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
+   "tickers": [],
+   "zones": [
+    "theadvocate.com.au"
    ]
   },
   {
@@ -372,11 +612,39 @@
    ]
   },
   {
+   "id": "ofsi:GHR0216",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates AL KHAIWANI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
    "id": "ofsi:GHR0217",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-11-24T00:00:00+00:00",
    "title": "UK designates  AL-HOUTHI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0214",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates MUFADDAL  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -414,67 +682,11 @@
    "zones": []
   },
   {
-   "id": "ofsi:GHR0216",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "title": "UK designates AL KHAIWANI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:GHR0214",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "title": "UK designates MUFADDAL  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:GHR0218",
+   "id": "ofsi:MYA0090",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates HLAING (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:MYA0086",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates Oo (Individual, The Myanmar)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Myanmar",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:MYA0088",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates TUN (Individual, The Myanmar)",
+   "title": "UK designates OO (Individual, The Myanmar)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -498,15 +710,43 @@
    "zones": []
   },
   {
-   "id": "ofsi:MYA0090",
+   "id": "ofsi:MYA0088",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates OO (Individual, The Myanmar)",
+   "title": "UK designates TUN (Individual, The Myanmar)",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:MYA0086",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates Oo (Individual, The Myanmar)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Myanmar",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:GHR0218",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-11-23T00:00:00+00:00",
+   "title": "UK designates HLAING (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
    "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
    "tickers": [],
    "zones": []
