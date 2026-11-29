@@ -51,24 +51,27 @@
     const its = priorities(T, K), lead = its[0], rest = its.slice(1), note = first("#brief p");
     setHTML($("#h-now"), head("Right now", `<i class="dot live"></i><time>${clock()}</time>`)
       + (lead ? `<button type="button" class="lead${lead.urgent ? " urgent" : ""}" data-go="${lead.go}"><span class="fig${lead.fig.length > 6 ? " long" : ""}">${esc(lead.fig)}</span><span class="txt"><span class="cap">${esc(lead.unit)}</span><b>${esc(cut(lead.title, 70))}</b><span>${esc(cut(lead.detail, 110))}</span></span></button>` : '<p class="empty">Nothing needs you right now.</p>')
-      + `<ol class="queue">${rest.slice(0, 5).map((it) => `<li><button type="button" data-go="${it.go}"><span class="cat">${esc(it.cat)}</span><span class="tt"><b>${esc(cut(it.title, 60))}</b><small>${esc(cut(it.detail, 80))}</small></span><span class="when ${it.tone || ""}">${esc(it.when || "")}</span></button></li>`).join("")}</ol>`
+      + `<ol class="queue">${rest.slice(0, 5).map((it) => `<li><button type="button" data-go="${it.go}"><span class="cat">${esc(it.cat)}</span><span class="tt"><b>${esc(cut(it.title, 60))}</b><small>${esc(cut(it.detail, 80))}</small></span><span class="when pill ${it.tone || ""}">${esc(it.when || "")}</span></button></li>`).join("")}</ol>`
       + (note && !/^Loading/.test(note) ? `<p class="note"><span>Market note</span>${esc(cut(note.split(/(?<=[.!?])\s/)[0], 170))}</p>` : ""));
   }
 
   // ---------- Level 2 ----------
+  const seen = {};
   function renderMarkets() {
     const want = ["SPY", "QQQ", "^FTSE", "^FTMC", "IWM", "BTC", "ETH", "GC=F", "GBPUSD=X", "^VIX"], t = B.tiles(), rows = want.map((k) => t.find((x) => x.key === k)).filter(Boolean);
+    const hot = rows.filter((r) => B.num(r.change) && r.key !== "^VIX").sort((a, b) => Math.abs(b.change) - Math.abs(a.change))[0]?.key;
     setHTML($("#h-mkt"), head("Markets", `<span class="mood">${esc(first("#mood-word") || "–")}</span><i class="go" aria-hidden="true">›</i>`)
       + `<ul class="mrows">${rows.map((r) => { const c = B.num(r.change) ? r.change : null, tn = c == null ? "" : (r.invert ? -c : c) >= 0 ? "up" : "down";
-        return `<li><span class="nm">${esc(r.name)}</span>${spark(r.line, tn)}<span class="px">${B.num(r.price) ? (r.crypto ? "$" : "") + B.px(r.price) : "–"}</span><span class="ch ${tn}">${c == null ? "" : signed(c, 2)}</span></li>`; }).join("")}</ul>`);
+        const was = seen[r.key], fl = B.num(was) && B.num(r.price) && was !== r.price ? ` flash ${r.price > was ? "f-up" : "f-down"}` : ""; seen[r.key] = r.price;
+        return `<li class="${r.key === hot ? "hot" : ""}${fl}"><span class="nm">${esc(r.name)}${r.key === hot ? '<em class="tag">Top mover</em>' : ""}</span>${spark(r.line, tn)}<span class="px">${B.num(r.price) ? (r.crypto ? "$" : "") + B.px(r.price) : "–"}</span><span class="ch ${tn}"><i>${c == null ? "" : signed(c, 2)}</i></span></li>`; }).join("")}</ul>`);
   }
   function renderAgenda(T) {
     const S = B.data.signals || {}, sig = (S.watchlist || []).slice(0, 4);
     const dep = [...T.busNext().filter((x) => x.catchable).slice(0, 3).map((x) => ({ t: x.dep, k: `Bus ${x.line}`, lb: x.lb })), ...T.tubeNext().filter((x) => x.catchable).slice(0, 2).map((x) => ({ t: x.at, k: "Tube", lb: x.lb }))].sort((a, b) => a.t - b.t).slice(0, 4);
     const up = T.nextUp().slice(0, 9);
-    const row = (a, b, c) => `<li><span class="t">${esc(a)}</span><span class="n">${esc(b)}</span><span class="r">${esc(c)}</span></li>`;
+    const row = (a, b, c, hot) => `<li class="${hot ? "hot" : ""}"><span class="t">${esc(a)}</span><span class="n">${esc(b)}</span><span class="r">${esc(c)}</span></li>`;
     setHTML($("#h-agenda"), head("Agenda", '<i class="go" aria-hidden="true">›</i>')
-      + `<h3>Departures</h3><ul>${dep.length ? dep.map((d) => row(T.hm(new Date(d.t)), d.k, d.lb.left <= 0 ? "leave now" : `leave in ${T.inMins(d.lb.left)}`)).join("") : '<li class="empty"><span class="n">None soon</span></li>'}</ul>`
+      + `<h3>Departures</h3><ul>${dep.length ? dep.map((d) => row(T.hm(new Date(d.t)), d.k, d.lb.left <= 0 ? "Leave now" : `leave in ${T.inMins(d.lb.left)}`, d.lb.left <= 15)).join("") : '<li class="empty"><span class="n">None soon</span></li>'}</ul>`
       + `<h3>Coming up</h3><ul>${up.length ? up.map((n) => row(cut(n.when, 14), cut(n.title, 30), "")).join("") : '<li class="empty"><span class="n">Nothing on the calendar</span></li>'}</ul>`
       + (sig.length ? `<h3>Insiders buying</h3><ul>${sig.map((r) => row(r.ticker, cut(r.issuer || "", 26), `${fmt(r.n_insiders, 0)} buyers`)).join("")}</ul>` : ""));
   }
@@ -80,8 +83,9 @@
       stat($("#h-ufc"), "Fight night", e.days_to_go != null ? `${e.days_to_go} days` : esc(e.name), `${esc(e.name)}${top ? ` · ${esc(top.pick)} ${fmt(top.confidence * 100, 0)}%` : ""}` + (top ? `<i class="bar"><u style="width:${(top.confidence * 100).toFixed(0)}%"></u></i>` : "")); }
     else stat($("#h-ufc"), "Fight night", "No card", "Load the model's picks");
     const bus = T.busNext().find((x) => x.catchable), tube = T.tubeNext().find((x) => x.catchable);
-    stat($("#h-travel"), "Next bus", bus ? T.hm(new Date(bus.dep)) : "–", bus ? `${esc(bus.line)} · leave ${bus.lb.left <= 0 ? "now" : T.hm(bus.lb.at)}` : "No bus soon");
-    stat($("#h-tube"), "Next tube", tube ? T.hm(new Date(tube.at)) : "–", tube ? `Northwood · leave ${tube.lb.left <= 0 ? "now" : T.hm(tube.lb.at)}` : "No train soon");
+    const lbar = (x) => x ? `<i class="bar${x.lb.left <= 15 ? " hot" : ""}" title="Time until you need to leave, out of two hours"><u style="width:${Math.max(4, 100 - Math.min(100, (x.lb.left / 120) * 100)).toFixed(0)}%"></u></i>` : "";
+    stat($("#h-travel"), "Next bus", bus ? T.hm(new Date(bus.dep)) : "–", (bus ? `${esc(bus.line)} · leave ${bus.lb.left <= 0 ? "now" : T.hm(bus.lb.at)}` : "No bus soon") + lbar(bus));
+    stat($("#h-tube"), "Next tube", tube ? T.hm(new Date(tube.at)) : "–", (tube ? `Northwood · leave ${tube.lb.left <= 0 ? "now" : T.hm(tube.lb.at)}` : "No train soon") + lbar(tube));
     const n = T.nextUp().find((x) => x.ico !== "fight");
     stat($("#h-soon"), "Coming up", n ? esc(cut(n.when.replace(/ \d\d:\d\d$/, ""), 14)) : "–", n ? esc(cut(n.title, 36)) : "Nothing soon");
     const ev = (B.data.world_events || {}).items || [], hit = ev.filter((x) => (x.tickers || []).length && x.kind !== "sanction" && !String(x.kind).startsWith("news"));
@@ -110,45 +114,6 @@
     renderNow(T, K); renderMarkets(); renderAgenda(T); renderTiles(T, K); renderStrip(); renderSay(T);
     trim($("#h-now"), ".queue li, .note"); trim($("#h-agenda"), "li"); trim($("#h-mkt"), ".mrows li");
   }
-  // ---------- Dual-layer reveal (prototype): the same map drawn twice; the mouse lights up the coloured copy ----------
-  (() => {
-    const box = $("#h-rv"), host = $("#v-overview"), btn = $("#h-reveal"); if (!box || !host || !btn) return;
-    const W = 1600, H = 900, wave = (k, x) => 80 + k * 34 + 22 * Math.sin(x / 190 + k * .7) + 14 * Math.sin(x / 83 - k * 1.3) + 9 * Math.cos(x / 41 + k);
-    const lines = (col, op) => { let d = ""; for (let k = 0; k < 28; k++) { let p = `M0 ${wave(k, 0).toFixed(1)}`; for (let x = 20; x <= W; x += 20) p += ` L${x} ${wave(k, x).toFixed(1)}`; d += `<path d="${p}" stroke="${col}" stroke-opacity="${op * (0.45 + 0.55 * ((k % 5) === 0))}" fill="none"/>`; }
-      let rings = ""; for (let r = 60; r <= 420; r += 60) rings += `<circle cx="1180" cy="330" r="${r}" stroke="${col}" stroke-opacity="${op * .8}" fill="none"/>`;
-      let ticks = ""; for (let x = 40; x < W; x += 80) for (let y = 40; y < H; y += 80) ticks += `<path d="M${x - 3} ${y}h6M${x} ${y - 3}v6" stroke="${col}" stroke-opacity="${op}"/>`;
-      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><g stroke-width="1.2">${d}${rings}${ticks}</g></svg>`; };
-    const uri = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
-    const cs = getComputedStyle(document.documentElement), col = (v, d) => (cs.getPropertyValue(v).trim() || d);
-    let img = B.store.get("revealImg", null);
-    const paint = () => {
-      box.classList.toggle("img", !!img);
-      if (img) { box.style.setProperty("--ia", `url("${img}")`); box.style.setProperty("--ib", `url("${img}")`); }
-      else { box.style.setProperty("--ia", uri(lines(col("--text", "#f4efe8"), .07))); box.style.setProperty("--ib", uri(lines(col("--accent", "#e3b341"), .9))); }
-      const ib = $("#h-reveal-img"); if (ib) { ib.textContent = img ? "Remove image" : "Image"; ib.title = img ? "Remove your picture and go back to the map" : "Choose a picture for the reveal layer. It stays on this device."; }
-    };
-    paint(); new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    const file = $("#h-reveal-file"), pick = $("#h-reveal-img");
-    pick.addEventListener("click", () => { if (img) { img = null; B.store.set("revealImg", null); paint(); } else file.click(); });
-    file.addEventListener("change", () => {
-      const f = file.files && file.files[0]; if (!f) return;
-      const url = URL.createObjectURL(f), im = new Image();
-      im.onload = () => {
-        const k = Math.min(1, 1600 / im.width), c = document.createElement("canvas"); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
-        c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
-        img = c.toDataURL("image/jpeg", 0.82);
-        try { B.store.set("revealImg", img); } catch { /* too big to remember: it still works until reload */ }
-        paint(); file.value = "";
-      };
-      im.src = url;
-    });
-    let on = B.store.get("reveal", true), raf = 0, mx = -999, my = -999;
-    const apply = () => { host.classList.toggle("rv-on", on); btn.setAttribute("aria-pressed", String(on)); btn.textContent = on ? "Reveal: on" : "Reveal: off"; };
-    btn.addEventListener("click", () => { on = !on; B.store.set("reveal", on); apply(); });
-    host.addEventListener("pointermove", (e) => { if (!on || e.pointerType === "touch") return; const r = host.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; if (!raf) raf = requestAnimationFrame(() => { raf = 0; box.style.setProperty("--mx", mx + "px"); box.style.setProperty("--my", my + "px"); box.classList.add("lit"); }); });
-    host.addEventListener("pointerleave", () => box.classList.remove("lit"));
-    apply();
-  })();
   B.onRender.push(render); B.onData.push(render); render();
   setInterval(render, 30000);
   (() => { const fit = () => document.documentElement.style.setProperty("--hd", (document.querySelector("header.topbar")?.offsetHeight || 150) + "px"); fit(); addEventListener("resize", () => { fit(); render(); }); setTimeout(fit, 400); })();
