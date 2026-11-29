@@ -47,31 +47,36 @@ def load_hub(name):
     return df.sort_values("dt").reset_index(drop=True)
 
 
-def fill_index(df, prefix="x"):
-    """Minus the mean deseasonalised z-score of tank backscatter, per pass. No stock data used."""
+def fill_index(df, prefix="x", fit_end=None):
+    """Minus the mean deseasonalised z-score of tank backscatter, per pass. No stock data used.
+
+    fit_end: if given, seasonal patterns, scaling and tank weights are estimated only on passes
+    before this date and then applied to all passes (no look-ahead for forecasting tests)."""
     cols = [c for c in df.columns if c.startswith(prefix) and c[len(prefix):].isdigit()]
     doy = 2 * np.pi * df["dt"].dt.dayofyear.to_numpy() / 365.25
     X = np.column_stack([np.ones(len(df)), np.sin(doy), np.cos(doy)])
+    fit = np.ones(len(df), bool) if fit_end is None else (df["dt"] < pd.Timestamp(fit_end)).to_numpy()
     Z = np.full((len(cols), len(df)), np.nan)
     for orbit, idx in df.groupby("orbit").indices.items():
-        if len(idx) < MIN_PASSES:
+        if fit[idx].sum() < MIN_PASSES:
             continue
         Xo = X[idx]
         for k, c in enumerate(cols):
             y = df[c].to_numpy(float)[idx]
             ok = np.isfinite(y)
-            if ok.sum() < MIN_PASSES:
+            okf = ok & fit[idx]
+            if okf.sum() < MIN_PASSES:
                 continue
-            b = np.linalg.lstsq(Xo[ok], y[ok], rcond=None)[0]
+            b = np.linalg.lstsq(Xo[okf], y[okf], rcond=None)[0]
             r = y - Xo @ b
-            sd = np.nanstd(r)
+            mu, sd = np.nanmean(r[okf]), np.nanstd(r[okf])
             if sd > 0:
-                Z[k, idx] = (r - np.nanmean(r)) / sd
+                Z[k, idx] = (r - mu) / sd
     # Weight tanks by how strongly they share the hub's common movement (first principal component),
     # so stray objects the tank finder picked up (roofs, rocks) count for little. Sign: the component is
     # turned to point the same way as average backscatter, then flipped (more bounce = emptier).
-    rows = np.isfinite(Z).sum(1) >= MIN_PASSES
-    Zr = Z[rows]
+    rows = np.isfinite(Z[:, fit]).sum(1) >= MIN_PASSES
+    Zr = Z[rows][:, fit]
     w = np.zeros(len(Z))
     if rows.sum() >= 5:
         u = np.linalg.svd(np.nan_to_num(Zr), full_matrices=False)[0][:, 0]
