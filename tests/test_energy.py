@@ -162,3 +162,17 @@ def test_daily_revision_matches_study_definition():
     # is the 2C colder shift (3.6F) summed over the six overlapping days
     assert abs(rev["rev_hdd"].iloc[1] - 6 * 3.6) < 1e-6 and np.isnan(rev["rev_hdd"].iloc[0])
     assert rev["rev_gated"].iloc[1] == rev["rev_hdd"].iloc[1]    # January -> heating season
+
+
+def test_followup_pnl_helpers_run():
+    from edge.energy import followup
+    rng = np.random.default_rng(3)
+    idx = pd.date_range("2022-01-01", periods=600, freq="D")
+    px = pd.Series(100 * np.exp(np.cumsum(rng.normal(0, 0.02, 600))), index=idx)
+    sig = pd.Series(rng.normal(size=600), index=idx)
+    rows = followup.pnl_table(sig, px)
+    assert len(rows) == 4 and rows[0][1] > rows[-1][1]            # higher cost, lower return
+    ann, sh, t = followup.lev_pnl(sig, px, px, 5, 0.001)
+    assert np.isfinite(ann)
+    dec = followup.decompose(sig.where(np.isin(sig.index.month, [1, 2, 6, 7, 11, 12]), np.nan).fillna(0), px)
+    assert set(dec["ac"]) == {1, 2, 3, 5}
