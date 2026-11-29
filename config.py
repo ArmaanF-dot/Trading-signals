@@ -87,6 +87,24 @@ QV_MAX_INSTANT_AGE_DAYS = 200  # balance sheet date to formation (quarterly file
 QV_MIN_MCAP, QV_MAX_MCAP = 1e8, 1e13  # outside this the share count or price is wrong
 QV_MIN_RANKED = 100  # skip a month if fewer members have the signal
 
+# --- composite multi-factor long/short study (momentum, reversal, low vol, value, quality; reuses QV facts) ---
+SEC_COMPANYFACTS_ZIP_URL = "https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip"
+MF_FIRST_FORMATION_US = "2010-06"  # XBRL filings start in 2009
+MF_FIRST_FORMATION_UK = "2005-01"  # price-only factors; Yahoo .L history from the late 1990s
+MF_SPLIT = "2018-07"  # sub-period split for the report; the equal-weight composite has nothing fitted
+MF_SMID_MCAP = (3e8, 1e10)  # US small/mid: $300m to $10bn at formation, and not an S&P 500 member that month
+MF_MIN_PRICE_US = 3.0  # raw (unsplit) price at formation
+MF_MIN_DOLLAR_VOLUME_US = 2e7  # median monthly dollar volume over the last 3 months (~$1m a day)
+MF_MIN_GBP_VOLUME_UK = 1e7  # same for UK, in pounds
+MF_IC_LOOKBACK = 36  # months of past rank ICs used by the walk-forward IC-weighted composite
+MF_MIN_RANKED = 150
+# cost scenarios: (round trip per trade, annual cost of carrying the short book)
+MF_COSTS = {
+    "us_large": {"low": (0.002, 0.005), "retail_2": (0.02, 0.025), "retail_3": (0.03, 0.025)},
+    "us_smid": {"low": (0.006, 0.015), "retail_2": (0.02, 0.025), "retail_3": (0.03, 0.025)},
+    "uk": {"low": (0.008, 0.01), "retail_2": (0.02, 0.025), "retail_3": (0.03, 0.025)},  # low includes 0.5% stamp duty
+}
+
 
 def ntfy_topic() -> str | None:
     """Read at call time so tests can change the environment."""
