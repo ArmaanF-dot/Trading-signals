@@ -70,3 +70,13 @@ def test_placebo_same_season_runs():
     p = pd.Series(100 * (1.0005 ** pd.Series(range(400))).values, index=idx)
     out = H.placebo_same_season("x", ["2010-03-01", "2010-08-02"], p, None, 5, n_perm=50)
     assert out["n"] == 2 and 0 <= out["p"] <= 1
+
+
+def test_late_filer_letter_flag_only_uses_prior_letters():
+    import pandas as pd
+    from edge.wacky import ideas5
+    d = pd.to_datetime
+    e = pd.DataFrame({"ticker": ["A", "A", "B", "B"], "form": ["UPLOAD", "NT 10-K", "NT 10-Q", "UPLOAD"],
+                      "date": d(["2020-01-10", "2020-06-01", "2020-06-01", "2020-07-01"])})
+    out = ideas5.late_filers(e).set_index("ticker")["letter"]
+    assert bool(out["A"]) and not bool(out["B"])  # B's letter came after the late notice
