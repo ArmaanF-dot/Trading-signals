@@ -1,0 +1,25 @@
+## Verdict
+
+**None of the 17 tests (four UK and German data sources) works.** UK and European public data gave no tradeable edge. Read-outs:
+
+* **Government contracts (Contracts Finder, about 16,000 award notices to 35 listed suppliers, 2016-26)**: a big
+  award is not news. Against the FTSE 100 there is nothing at 5 or 20 days (hold-out t 0.9 / 0.1 for awards of
+  GBP 10m+; larger awards and MoD awards no better; first big award in a year has only 10 hold-out events).
+  Against a basket of the other listed suppliers the t-stats look huge (hold-out 3.6 / 5.5) but the same-season
+  random-date placebo gives p 0.22 / 0.48, so it is an artefact of event clustering, not a signal. A flurry of 3+
+  notices in 30 days is negative in-sample (t -3.2) and flat out of sample.
+* **Land Registry home sales** (known 75 days after month end): rising sales do not lift housebuilders. The only
+  strong result is the wrong way round (hold-out 60-day t -4.5: housebuilders lag after sales rise), not fixed in
+  advance and flat in-sample (t -0.8), so treat it as a hypothesis for a later batch, not a finding. Prime share of
+  sales and the combined sales + new-build signal: nothing.
+* **German Dunkelflaute / power price spikes** (SMARD): RWE and E.ON do slightly better after weak-renewable
+  weeks in the hold-out (t 1.8 / 1.5) but in-sample is flat (0.3 / 1.1) and the placebo p is 0.23 / 0.27; the
+  combined signal is the same. Monthly German wind output vs Orsted/Vestas: hold-out t 1.9 at 20 days
+  (placebo p 0.00) but in-sample negative (t -1.2), so it fails the in-sample bar.
+* **UK storms vs insurers** (5 airports, 133 storm days since 1990): shorting insurers after a storm day works in
+  the hold-out (t 2.3 / 2.0, 56 events) but not in-sample (t 0.2 / -0.8, 248 events): no edge. Back-to-back and
+  severe storms have too few hold-out events to test.
+* **Not testable for free**: The Gazette (insolvency notices) blocks automated access (HTTP 403 from its CDN) and
+  the Companies House API needs a key, so late accounts and insolvency counts were not tested.
+* Costs: nothing reaches the pass bar, so cost columns only matter for the near-misses: they are 2-4% round trip
+  at retail spreads on these mid-caps, which wipes out any 0.3-1% effect.
