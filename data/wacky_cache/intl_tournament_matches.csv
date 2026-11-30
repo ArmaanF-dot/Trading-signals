@@ -1,0 +1,1358 @@
+date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
+1990-06-08,Argentina,Cameroon,0,1,FIFA World Cup,Milan,Italy,True
+1990-06-09,Italy,Austria,1,0,FIFA World Cup,Rome,Italy,False
+1990-06-09,Russia,Romania,0,2,FIFA World Cup,Bari,Italy,True
+1990-06-09,United Arab Emirates,Colombia,0,2,FIFA World Cup,Bologna,Italy,True
+1990-06-10,Brazil,Sweden,2,1,FIFA World Cup,Turin,Italy,True
+1990-06-10,Germany,Yugoslavia,4,1,FIFA World Cup,Milan,Italy,True
+1990-06-10,United States,Czechoslovakia,1,5,FIFA World Cup,Florence,Italy,True
+1990-06-11,Costa Rica,Scotland,1,0,FIFA World Cup,Genoa,Italy,True
+1990-06-11,England,Republic of Ireland,1,1,FIFA World Cup,Cagliari,Italy,True
+1990-06-12,Belgium,South Korea,2,0,FIFA World Cup,Verona,Italy,True
+1990-06-12,Netherlands,Egypt,1,1,FIFA World Cup,Palermo,Italy,True
+1990-06-13,Argentina,Russia,2,0,FIFA World Cup,Naples,Italy,True
+1990-06-13,Uruguay,Spain,0,0,FIFA World Cup,Udine,Italy,True
+1990-06-14,Cameroon,Romania,2,1,FIFA World Cup,Bari,Italy,True
+1990-06-14,Italy,United States,1,0,FIFA World Cup,Rome,Italy,False
+1990-06-14,Yugoslavia,Colombia,1,0,FIFA World Cup,Bologna,Italy,True
+1990-06-15,Austria,Czechoslovakia,0,1,FIFA World Cup,Florence,Italy,True
+1990-06-15,Germany,United Arab Emirates,5,1,FIFA World Cup,Milan,Italy,True
+1990-06-16,Brazil,Costa Rica,1,0,FIFA World Cup,Turin,Italy,True
+1990-06-16,England,Netherlands,0,0,FIFA World Cup,Cagliari,Italy,True
+1990-06-16,Sweden,Scotland,1,2,FIFA World Cup,Genoa,Italy,True
+1990-06-17,Belgium,Uruguay,3,1,FIFA World Cup,Verona,Italy,True
+1990-06-17,Republic of Ireland,Egypt,0,0,FIFA World Cup,Palermo,Italy,True
+1990-06-17,South Korea,Spain,1,3,FIFA World Cup,Udine,Italy,True
+1990-06-18,Argentina,Romania,1,1,FIFA World Cup,Naples,Italy,True
+1990-06-18,Cameroon,Russia,0,4,FIFA World Cup,Bari,Italy,True
+1990-06-19,Austria,United States,2,1,FIFA World Cup,Florence,Italy,True
+1990-06-19,Germany,Colombia,1,1,FIFA World Cup,Milan,Italy,True
+1990-06-19,Italy,Czechoslovakia,2,0,FIFA World Cup,Rome,Italy,False
+1990-06-19,Yugoslavia,United Arab Emirates,4,1,FIFA World Cup,Bologna,Italy,True
+1990-06-20,Brazil,Scotland,1,0,FIFA World Cup,Turin,Italy,True
+1990-06-20,Sweden,Costa Rica,1,2,FIFA World Cup,Genoa,Italy,True
+1990-06-21,Belgium,Spain,1,2,FIFA World Cup,Verona,Italy,True
+1990-06-21,England,Egypt,1,0,FIFA World Cup,Cagliari,Italy,True
+1990-06-21,Republic of Ireland,Netherlands,1,1,FIFA World Cup,Palermo,Italy,True
+1990-06-21,South Korea,Uruguay,0,1,FIFA World Cup,Udine,Italy,True
+1990-06-23,Cameroon,Colombia,2,1,FIFA World Cup,Naples,Italy,True
+1990-06-23,Czechoslovakia,Costa Rica,4,1,FIFA World Cup,Bari,Italy,True
+1990-06-24,Brazil,Argentina,0,1,FIFA World Cup,Turin,Italy,True
+1990-06-24,Germany,Netherlands,2,1,FIFA World Cup,Milan,Italy,True
+1990-06-25,Republic of Ireland,Romania,0,0,FIFA World Cup,Genoa,Italy,True
+1990-06-25,Italy,Uruguay,2,0,FIFA World Cup,Rome,Italy,False
+1990-06-26,England,Belgium,1,0,FIFA World Cup,Bologna,Italy,True
+1990-06-26,Spain,Yugoslavia,1,2,FIFA World Cup,Verona,Italy,True
+1990-06-30,Italy,Republic of Ireland,1,0,FIFA World Cup,Rome,Italy,False
+1990-06-30,Yugoslavia,Argentina,0,0,FIFA World Cup,Florence,Italy,True
+1990-07-01,Cameroon,England,2,3,FIFA World Cup,Naples,Italy,True
+1990-07-01,Germany,Czechoslovakia,1,0,FIFA World Cup,Milan,Italy,True
+1990-07-03,Italy,Argentina,1,1,FIFA World Cup,Naples,Italy,False
+1990-07-04,Germany,England,1,1,FIFA World Cup,Turin,Italy,True
+1990-07-07,Italy,England,2,1,FIFA World Cup,Bari,Italy,False
+1990-07-08,Germany,Argentina,1,0,FIFA World Cup,Rome,Italy,True
+1991-07-06,Chile,Venezuela,2,0,Copa América,Santiago,Chile,False
+1991-07-06,Paraguay,Peru,1,0,Copa América,Santiago,Chile,True
+1991-07-07,Bolivia,Uruguay,1,1,Copa América,Valparaíso,Chile,True
+1991-07-07,Colombia,Ecuador,1,0,Copa América,Valparaíso,Chile,True
+1991-07-08,Argentina,Venezuela,3,0,Copa América,Santiago,Chile,True
+1991-07-08,Chile,Peru,4,2,Copa América,Concepción,Chile,False
+1991-07-09,Bolivia,Brazil,1,2,Copa América,Viña del Mar,Chile,True
+1991-07-09,Ecuador,Uruguay,1,1,Copa América,Viña del Mar,Chile,True
+1991-07-10,Chile,Argentina,0,1,Copa América,Santiago,Chile,False
+1991-07-10,Paraguay,Venezuela,5,0,Copa América,Santiago,Chile,True
+1991-07-11,Bolivia,Colombia,0,0,Copa América,Viña del Mar,Chile,True
+1991-07-11,Brazil,Uruguay,1,1,Copa América,Viña del Mar,Chile,True
+1991-07-12,Argentina,Paraguay,4,1,Copa América,Concepción,Chile,True
+1991-07-12,Peru,Venezuela,5,1,Copa América,Santiago,Chile,True
+1991-07-13,Bolivia,Ecuador,0,4,Copa América,Viña del Mar,Chile,True
+1991-07-13,Brazil,Colombia,0,2,Copa América,Viña del Mar,Chile,True
+1991-07-14,Argentina,Peru,3,2,Copa América,Santiago,Chile,True
+1991-07-14,Chile,Paraguay,4,0,Copa América,Santiago,Chile,False
+1991-07-15,Brazil,Ecuador,3,1,Copa América,Viña del Mar,Chile,True
+1991-07-15,Colombia,Uruguay,0,1,Copa América,Viña del Mar,Chile,True
+1991-07-17,Argentina,Brazil,3,2,Copa América,Santiago,Chile,True
+1991-07-17,Chile,Colombia,1,1,Copa América,Santiago,Chile,False
+1991-07-19,Brazil,Colombia,2,0,Copa América,Santiago,Chile,True
+1991-07-19,Chile,Argentina,0,0,Copa América,Santiago,Chile,False
+1991-07-21,Argentina,Colombia,2,1,Copa América,Santiago,Chile,True
+1991-07-21,Chile,Brazil,0,2,Copa América,Santiago,Chile,False
+1992-06-10,Sweden,France,1,1,UEFA Euro,Solna,Sweden,False
+1992-06-11,Denmark,England,0,0,UEFA Euro,Malmö,Sweden,True
+1992-06-12,Netherlands,Scotland,1,0,UEFA Euro,Gothenburg,Sweden,True
+1992-06-12,Russia,Germany,1,1,UEFA Euro,Norrköping,Sweden,True
+1992-06-14,France,England,0,0,UEFA Euro,Malmö,Sweden,True
+1992-06-14,Sweden,Denmark,1,0,UEFA Euro,Solna,Sweden,False
+1992-06-15,Netherlands,Russia,0,0,UEFA Euro,Gothenburg,Sweden,True
+1992-06-15,Scotland,Germany,0,2,UEFA Euro,Norrköping,Sweden,True
+1992-06-17,France,Denmark,1,2,UEFA Euro,Malmö,Sweden,True
+1992-06-17,Sweden,England,2,1,UEFA Euro,Solna,Sweden,False
+1992-06-18,Netherlands,Germany,3,1,UEFA Euro,Gothenburg,Sweden,True
+1992-06-18,Scotland,Russia,3,0,UEFA Euro,Norrköping,Sweden,True
+1992-06-21,Sweden,Germany,2,3,UEFA Euro,Solna,Sweden,False
+1992-06-22,Netherlands,Denmark,2,2,UEFA Euro,Gothenburg,Sweden,True
+1992-06-26,Denmark,Germany,2,0,UEFA Euro,Gothenburg,Sweden,True
+1993-06-15,Ecuador,Venezuela,6,1,Copa América,Quito,Ecuador,False
+1993-06-16,Colombia,Mexico,2,1,Copa América,Machala,Ecuador,True
+1993-06-16,Uruguay,United States,1,0,Copa América,Ambato,Ecuador,True
+1993-06-17,Argentina,Bolivia,1,0,Copa América,Guayaquil,Ecuador,True
+1993-06-18,Brazil,Peru,0,0,Copa América,Cuenca,Ecuador,True
+1993-06-18,Paraguay,Chile,1,0,Copa América,Cuenca,Ecuador,True
+1993-06-19,Ecuador,United States,2,0,Copa América,Quito,Ecuador,False
+1993-06-19,Uruguay,Venezuela,2,2,Copa América,Ambato,Ecuador,True
+1993-06-20,Argentina,Mexico,1,1,Copa América,Guayaquil,Ecuador,True
+1993-06-20,Colombia,Bolivia,1,1,Copa América,Machala,Ecuador,True
+1993-06-21,Brazil,Chile,2,3,Copa América,Cuenca,Ecuador,True
+1993-06-21,Paraguay,Peru,1,1,Copa América,Cuenca,Ecuador,True
+1993-06-22,Ecuador,Uruguay,2,1,Copa América,Quito,Ecuador,False
+1993-06-22,United States,Venezuela,3,3,Copa América,Quito,Ecuador,True
+1993-06-23,Argentina,Colombia,1,1,Copa América,Guayaquil,Ecuador,True
+1993-06-23,Mexico,Bolivia,0,0,Copa América,Portoviejo,Ecuador,True
+1993-06-24,Brazil,Paraguay,3,0,Copa América,Cuenca,Ecuador,True
+1993-06-24,Chile,Peru,0,1,Copa América,Cuenca,Ecuador,True
+1993-06-26,Colombia,Uruguay,1,1,Copa América,Guayaquil,Ecuador,True
+1993-06-26,Ecuador,Paraguay,3,0,Copa América,Quito,Ecuador,False
+1993-06-27,Brazil,Argentina,1,1,Copa América,Guayaquil,Ecuador,True
+1993-06-27,Peru,Mexico,2,4,Copa América,Quito,Ecuador,True
+1993-06-30,Ecuador,Mexico,0,2,Copa América,Quito,Ecuador,False
+1993-07-01,Colombia,Argentina,0,0,Copa América,Guayaquil,Ecuador,True
+1993-07-03,Ecuador,Colombia,0,1,Copa América,Portoviejo,Ecuador,False
+1993-07-04,Argentina,Mexico,2,1,Copa América,Guayaquil,Ecuador,True
+1994-06-17,Germany,Bolivia,1,0,FIFA World Cup,Chicago,United States,True
+1994-06-17,Spain,South Korea,2,2,FIFA World Cup,Dallas,United States,True
+1994-06-18,Colombia,Romania,1,3,FIFA World Cup,Pasadena,United States,True
+1994-06-18,Italy,Republic of Ireland,0,1,FIFA World Cup,East Rutherford,United States,True
+1994-06-18,United States,Switzerland,1,1,FIFA World Cup,Pontiac,United States,False
+1994-06-19,Belgium,Morocco,1,0,FIFA World Cup,Orlando,United States,True
+1994-06-19,Cameroon,Sweden,2,2,FIFA World Cup,Pasadena,United States,True
+1994-06-19,Norway,Mexico,1,0,FIFA World Cup,"Washington, D.C.",United States,True
+1994-06-20,Brazil,Russia,2,0,FIFA World Cup,Palo Alto,United States,True
+1994-06-20,Netherlands,Saudi Arabia,2,1,FIFA World Cup,"Washington, D.C.",United States,True
+1994-06-21,Argentina,Greece,4,0,FIFA World Cup,Foxborough,United States,True
+1994-06-21,Germany,Spain,1,1,FIFA World Cup,Chicago,United States,True
+1994-06-21,Nigeria,Bulgaria,3,0,FIFA World Cup,Dallas,United States,True
+1994-06-22,Romania,Switzerland,1,4,FIFA World Cup,Pontiac,United States,True
+1994-06-22,United States,Colombia,2,1,FIFA World Cup,Pasadena,United States,False
+1994-06-23,Italy,Norway,1,0,FIFA World Cup,East Rutherford,United States,True
+1994-06-23,South Korea,Bolivia,0,0,FIFA World Cup,Foxborough,United States,True
+1994-06-24,Brazil,Cameroon,3,0,FIFA World Cup,Palo Alto,United States,True
+1994-06-24,Mexico,Republic of Ireland,2,1,FIFA World Cup,Orlando,United States,True
+1994-06-24,Sweden,Russia,3,1,FIFA World Cup,Pontiac,United States,True
+1994-06-25,Argentina,Nigeria,2,1,FIFA World Cup,Foxborough,United States,True
+1994-06-25,Belgium,Netherlands,1,0,FIFA World Cup,Orlando,United States,True
+1994-06-25,Saudi Arabia,Morocco,2,1,FIFA World Cup,East Rutherford,United States,True
+1994-06-26,Bulgaria,Greece,4,0,FIFA World Cup,Chicago,United States,True
+1994-06-26,Switzerland,Colombia,0,2,FIFA World Cup,Palo Alto,United States,True
+1994-06-26,United States,Romania,0,1,FIFA World Cup,Pasadena,United States,False
+1994-06-27,Bolivia,Spain,1,3,FIFA World Cup,Chicago,United States,True
+1994-06-27,Germany,South Korea,3,2,FIFA World Cup,Dallas,United States,True
+1994-06-28,Brazil,Sweden,1,1,FIFA World Cup,Pontiac,United States,True
+1994-06-28,Republic of Ireland,Norway,0,0,FIFA World Cup,East Rutherford,United States,True
+1994-06-28,Italy,Mexico,1,1,FIFA World Cup,"Washington, D.C.",United States,True
+1994-06-28,Russia,Cameroon,6,1,FIFA World Cup,Palo Alto,United States,True
+1994-06-29,Belgium,Saudi Arabia,0,1,FIFA World Cup,"Washington, D.C.",United States,True
+1994-06-29,Morocco,Netherlands,1,2,FIFA World Cup,Orlando,United States,True
+1994-06-30,Argentina,Bulgaria,0,2,FIFA World Cup,Dallas,United States,True
+1994-06-30,Greece,Nigeria,0,2,FIFA World Cup,Foxborough,United States,True
+1994-07-02,Germany,Belgium,3,2,FIFA World Cup,Chicago,United States,True
+1994-07-02,Spain,Switzerland,3,0,FIFA World Cup,"Washington, D.C.",United States,True
+1994-07-03,Romania,Argentina,3,2,FIFA World Cup,Pasadena,United States,True
+1994-07-03,Saudi Arabia,Sweden,1,3,FIFA World Cup,Dallas,United States,True
+1994-07-04,Netherlands,Republic of Ireland,2,0,FIFA World Cup,Orlando,United States,True
+1994-07-04,United States,Brazil,0,1,FIFA World Cup,Palo Alto,United States,False
+1994-07-05,Mexico,Bulgaria,1,1,FIFA World Cup,East Rutherford,United States,True
+1994-07-05,Nigeria,Italy,1,2,FIFA World Cup,Foxborough,United States,True
+1994-07-09,Italy,Spain,2,1,FIFA World Cup,Foxborough,United States,True
+1994-07-09,Netherlands,Brazil,2,3,FIFA World Cup,Dallas,United States,True
+1994-07-10,Bulgaria,Germany,2,1,FIFA World Cup,East Rutherford,United States,True
+1994-07-10,Romania,Sweden,2,2,FIFA World Cup,Palo Alto,United States,True
+1994-07-13,Bulgaria,Italy,1,2,FIFA World Cup,East Rutherford,United States,True
+1994-07-13,Sweden,Brazil,0,1,FIFA World Cup,Pasadena,United States,True
+1994-07-16,Sweden,Bulgaria,4,0,FIFA World Cup,Pasadena,United States,True
+1994-07-17,Brazil,Italy,0,0,FIFA World Cup,Pasadena,United States,True
+1995-07-05,Uruguay,Venezuela,4,1,Copa América,Montevideo,Uruguay,False
+1995-07-06,Mexico,Paraguay,1,2,Copa América,Maldonado,Uruguay,True
+1995-07-07,Brazil,Ecuador,1,0,Copa América,Rivera,Uruguay,True
+1995-07-07,Colombia,Peru,1,1,Copa América,Rivera,Uruguay,True
+1995-07-08,Argentina,Bolivia,2,1,Copa América,Paysandú,Uruguay,True
+1995-07-08,United States,Chile,2,1,Copa América,Paysandú,Uruguay,True
+1995-07-09,Mexico,Venezuela,3,1,Copa América,Maldonado,Uruguay,True
+1995-07-09,Uruguay,Paraguay,1,0,Copa América,Montevideo,Uruguay,False
+1995-07-10,Brazil,Peru,2,0,Copa América,Rivera,Uruguay,True
+1995-07-10,Colombia,Ecuador,1,0,Copa América,Rivera,Uruguay,True
+1995-07-11,Argentina,Chile,4,0,Copa América,Paysandú,Uruguay,True
+1995-07-11,United States,Bolivia,0,1,Copa América,Paysandú,Uruguay,True
+1995-07-12,Paraguay,Venezuela,3,2,Copa América,Maldonado,Uruguay,True
+1995-07-13,Brazil,Colombia,3,0,Copa América,Rivera,Uruguay,True
+1995-07-13,Peru,Ecuador,1,2,Copa América,Rivera,Uruguay,True
+1995-07-13,Uruguay,Mexico,1,1,Copa América,Montevideo,Uruguay,False
+1995-07-14,Argentina,United States,0,3,Copa América,Paysandú,Uruguay,True
+1995-07-14,Chile,Bolivia,2,2,Copa América,Paysandú,Uruguay,True
+1995-07-16,Paraguay,Colombia,1,1,Copa América,Montevideo,Uruguay,True
+1995-07-16,Uruguay,Bolivia,2,1,Copa América,Montevideo,Uruguay,False
+1995-07-17,Brazil,Argentina,2,2,Copa América,Rivera,Uruguay,True
+1995-07-17,United States,Mexico,0,0,Copa América,Paysandú,Uruguay,True
+1995-07-19,Uruguay,Colombia,2,0,Copa América,Montevideo,Uruguay,False
+1995-07-20,United States,Brazil,0,1,Copa América,Maldonado,Uruguay,True
+1995-07-22,Colombia,United States,4,1,Copa América,Maldonado,Uruguay,True
+1995-07-23,Uruguay,Brazil,1,1,Copa América,Montevideo,Uruguay,False
+1996-06-08,England,Switzerland,1,1,UEFA Euro,London,England,False
+1996-06-09,Denmark,Portugal,1,1,UEFA Euro,Sheffield,England,True
+1996-06-09,Germany,Czech Republic,2,0,UEFA Euro,Manchester,England,True
+1996-06-09,Spain,Bulgaria,1,1,UEFA Euro,Leeds,England,True
+1996-06-10,Netherlands,Scotland,0,0,UEFA Euro,Birmingham,England,True
+1996-06-10,Romania,France,0,1,UEFA Euro,Newcastle,England,True
+1996-06-11,Italy,Russia,2,1,UEFA Euro,Liverpool,England,True
+1996-06-11,Turkey,Croatia,0,1,UEFA Euro,Nottingham,England,True
+1996-06-13,Bulgaria,Romania,1,0,UEFA Euro,Newcastle,England,True
+1996-06-13,Switzerland,Netherlands,0,2,UEFA Euro,Birmingham,England,True
+1996-06-14,Czech Republic,Italy,2,1,UEFA Euro,Liverpool,England,True
+1996-06-14,Portugal,Turkey,1,0,UEFA Euro,Nottingham,England,True
+1996-06-15,England,Scotland,2,0,UEFA Euro,London,England,False
+1996-06-15,France,Spain,1,1,UEFA Euro,Leeds,England,True
+1996-06-16,Croatia,Denmark,3,0,UEFA Euro,Sheffield,England,True
+1996-06-16,Russia,Germany,0,3,UEFA Euro,Manchester,England,True
+1996-06-18,England,Netherlands,4,1,UEFA Euro,London,England,False
+1996-06-18,France,Bulgaria,3,1,UEFA Euro,Newcastle,England,True
+1996-06-18,Romania,Spain,1,2,UEFA Euro,Leeds,England,True
+1996-06-18,Scotland,Switzerland,1,0,UEFA Euro,Birmingham,England,True
+1996-06-19,Croatia,Portugal,0,3,UEFA Euro,Nottingham,England,True
+1996-06-19,Italy,Germany,0,0,UEFA Euro,Manchester,England,True
+1996-06-19,Russia,Czech Republic,3,3,UEFA Euro,Liverpool,England,True
+1996-06-19,Turkey,Denmark,0,3,UEFA Euro,Sheffield,England,True
+1996-06-22,England,Spain,0,0,UEFA Euro,London,England,False
+1996-06-22,France,Netherlands,0,0,UEFA Euro,Liverpool,England,True
+1996-06-23,Czech Republic,Portugal,1,0,UEFA Euro,Birmingham,England,True
+1996-06-23,Germany,Croatia,2,1,UEFA Euro,Manchester,England,True
+1996-06-26,England,Germany,1,1,UEFA Euro,London,England,False
+1996-06-26,France,Czech Republic,0,0,UEFA Euro,Manchester,England,True
+1996-06-30,Czech Republic,Germany,1,2,UEFA Euro,London,England,True
+1997-06-11,Argentina,Ecuador,0,0,Copa América,Cochabamba,Bolivia,True
+1997-06-11,Chile,Paraguay,0,1,Copa América,Cochabamba,Bolivia,True
+1997-06-12,Bolivia,Venezuela,1,0,Copa América,La Paz,Bolivia,False
+1997-06-12,Peru,Uruguay,1,0,Copa América,Sucre,Bolivia,True
+1997-06-13,Brazil,Costa Rica,5,0,Copa América,Santa Cruz,Bolivia,True
+1997-06-13,Mexico,Colombia,2,1,Copa América,Santa Cruz,Bolivia,True
+1997-06-14,Argentina,Chile,2,0,Copa América,Cochabamba,Bolivia,True
+1997-06-14,Paraguay,Ecuador,0,2,Copa América,Cochabamba,Bolivia,True
+1997-06-15,Bolivia,Peru,2,0,Copa América,La Paz,Bolivia,False
+1997-06-15,Uruguay,Venezuela,2,0,Copa América,Sucre,Bolivia,True
+1997-06-16,Brazil,Mexico,3,2,Copa América,Santa Cruz,Bolivia,True
+1997-06-16,Colombia,Costa Rica,4,1,Copa América,Santa Cruz,Bolivia,True
+1997-06-17,Argentina,Paraguay,1,1,Copa América,Cochabamba,Bolivia,True
+1997-06-17,Chile,Ecuador,1,2,Copa América,Cochabamba,Bolivia,True
+1997-06-18,Bolivia,Uruguay,1,0,Copa América,La Paz,Bolivia,False
+1997-06-18,Peru,Venezuela,2,0,Copa América,Sucre,Bolivia,True
+1997-06-19,Brazil,Colombia,2,0,Copa América,Santa Cruz,Bolivia,True
+1997-06-19,Mexico,Costa Rica,1,1,Copa América,Santa Cruz,Bolivia,True
+1997-06-21,Bolivia,Colombia,2,1,Copa América,La Paz,Bolivia,False
+1997-06-21,Peru,Argentina,2,1,Copa América,Sucre,Bolivia,True
+1997-06-22,Brazil,Paraguay,2,0,Copa América,Santa Cruz,Bolivia,True
+1997-06-22,Ecuador,Mexico,1,1,Copa América,Cochabamba,Bolivia,True
+1997-06-25,Bolivia,Mexico,3,1,Copa América,La Paz,Bolivia,False
+1997-06-26,Brazil,Peru,7,0,Copa América,Santa Cruz,Bolivia,True
+1997-06-28,Mexico,Peru,1,0,Copa América,Oruro,Bolivia,True
+1997-06-29,Bolivia,Brazil,1,3,Copa América,La Paz,Bolivia,False
+1998-06-10,Brazil,Scotland,2,1,FIFA World Cup,Saint-Denis,France,True
+1998-06-10,Morocco,Norway,2,2,FIFA World Cup,Montpellier,France,True
+1998-06-11,Cameroon,Austria,1,1,FIFA World Cup,Toulouse,France,True
+1998-06-11,Italy,Chile,2,2,FIFA World Cup,Bordeaux,France,True
+1998-06-12,France,South Africa,3,0,FIFA World Cup,Marseille,France,False
+1998-06-12,Paraguay,Bulgaria,0,0,FIFA World Cup,Montpellier,France,True
+1998-06-12,Saudi Arabia,Denmark,0,1,FIFA World Cup,Lens,France,True
+1998-06-13,South Korea,Mexico,1,3,FIFA World Cup,Lyon,France,True
+1998-06-13,Netherlands,Belgium,0,0,FIFA World Cup,Saint-Denis,France,True
+1998-06-13,Spain,Nigeria,2,3,FIFA World Cup,Nantes,France,True
+1998-06-14,Argentina,Japan,1,0,FIFA World Cup,Toulouse,France,True
+1998-06-14,Jamaica,Croatia,1,3,FIFA World Cup,Lens,France,True
+1998-06-14,Serbia,Iran,1,0,FIFA World Cup,Saint-Étienne,France,True
+1998-06-15,England,Tunisia,2,0,FIFA World Cup,Marseille,France,True
+1998-06-15,Germany,United States,2,0,FIFA World Cup,Paris,France,True
+1998-06-15,Romania,Colombia,1,0,FIFA World Cup,Lyon,France,True
+1998-06-16,Brazil,Morocco,3,0,FIFA World Cup,Nantes,France,True
+1998-06-16,Scotland,Norway,1,1,FIFA World Cup,Bordeaux,France,True
+1998-06-17,Chile,Austria,1,1,FIFA World Cup,Saint-Étienne,France,True
+1998-06-17,Italy,Cameroon,3,0,FIFA World Cup,Montpellier,France,True
+1998-06-18,France,Saudi Arabia,4,0,FIFA World Cup,Saint-Denis,France,False
+1998-06-18,South Africa,Denmark,1,1,FIFA World Cup,Toulouse,France,True
+1998-06-19,Nigeria,Bulgaria,1,0,FIFA World Cup,Paris,France,True
+1998-06-19,Spain,Paraguay,0,0,FIFA World Cup,Saint-Étienne,France,True
+1998-06-20,Belgium,Mexico,2,2,FIFA World Cup,Bordeaux,France,True
+1998-06-20,Japan,Croatia,0,1,FIFA World Cup,Nantes,France,True
+1998-06-20,Netherlands,South Korea,5,0,FIFA World Cup,Marseille,France,True
+1998-06-21,Argentina,Jamaica,5,0,FIFA World Cup,Paris,France,True
+1998-06-21,Germany,Serbia,2,2,FIFA World Cup,Lens,France,True
+1998-06-21,United States,Iran,1,2,FIFA World Cup,Lyon,France,True
+1998-06-22,Colombia,Tunisia,1,0,FIFA World Cup,Montpellier,France,True
+1998-06-22,Romania,England,2,1,FIFA World Cup,Toulouse,France,True
+1998-06-23,Brazil,Norway,1,2,FIFA World Cup,Marseille,France,True
+1998-06-23,Chile,Cameroon,1,1,FIFA World Cup,Nantes,France,True
+1998-06-23,Italy,Austria,2,1,FIFA World Cup,Saint-Denis,France,True
+1998-06-23,Scotland,Morocco,0,3,FIFA World Cup,Saint-Étienne,France,True
+1998-06-24,France,Denmark,2,1,FIFA World Cup,Lyon,France,False
+1998-06-24,Nigeria,Paraguay,1,3,FIFA World Cup,Toulouse,France,True
+1998-06-24,South Africa,Saudi Arabia,2,2,FIFA World Cup,Bordeaux,France,True
+1998-06-24,Spain,Bulgaria,6,1,FIFA World Cup,Lens,France,True
+1998-06-25,Belgium,South Korea,1,1,FIFA World Cup,Paris,France,True
+1998-06-25,Germany,Iran,2,0,FIFA World Cup,Montpellier,France,True
+1998-06-25,Netherlands,Mexico,2,2,FIFA World Cup,Saint-Étienne,France,True
+1998-06-25,United States,Serbia,0,1,FIFA World Cup,Nantes,France,True
+1998-06-26,Argentina,Croatia,1,0,FIFA World Cup,Bordeaux,France,True
+1998-06-26,Colombia,England,0,2,FIFA World Cup,Lens,France,True
+1998-06-26,Japan,Jamaica,1,2,FIFA World Cup,Lyon,France,True
+1998-06-26,Romania,Tunisia,1,1,FIFA World Cup,Saint-Denis,France,True
+1998-06-27,Brazil,Chile,4,1,FIFA World Cup,Paris,France,True
+1998-06-27,Italy,Norway,1,0,FIFA World Cup,Marseille,France,True
+1998-06-28,France,Paraguay,1,0,FIFA World Cup,Lens,France,False
+1998-06-28,Nigeria,Denmark,1,4,FIFA World Cup,Saint-Denis,France,True
+1998-06-29,Germany,Mexico,2,1,FIFA World Cup,Montpellier,France,True
+1998-06-29,Netherlands,Serbia,2,1,FIFA World Cup,Toulouse,France,True
+1998-06-30,Argentina,England,2,2,FIFA World Cup,Saint-Étienne,France,True
+1998-06-30,Romania,Croatia,0,1,FIFA World Cup,Bordeaux,France,True
+1998-07-03,Brazil,Denmark,3,2,FIFA World Cup,Nantes,France,True
+1998-07-03,France,Italy,0,0,FIFA World Cup,Saint-Denis,France,False
+1998-07-04,Germany,Croatia,0,3,FIFA World Cup,Lyon,France,True
+1998-07-04,Netherlands,Argentina,2,1,FIFA World Cup,Marseille,France,True
+1998-07-07,Brazil,Netherlands,1,1,FIFA World Cup,Marseille,France,True
+1998-07-08,France,Croatia,2,1,FIFA World Cup,Saint-Denis,France,False
+1998-07-11,Netherlands,Croatia,1,2,FIFA World Cup,Paris,France,True
+1998-07-12,France,Brazil,3,0,FIFA World Cup,Saint-Denis,France,False
+1999-06-29,Paraguay,Bolivia,0,0,Copa América,Asunción,Paraguay,False
+1999-06-29,Peru,Japan,3,2,Copa América,Asunción,Paraguay,True
+1999-06-30,Brazil,Venezuela,7,0,Copa América,Ciudad del Este,Paraguay,True
+1999-06-30,Chile,Mexico,0,1,Copa América,Ciudad del Este,Paraguay,True
+1999-07-01,Argentina,Ecuador,3,1,Copa América,Luque,Paraguay,True
+1999-07-01,Uruguay,Colombia,0,1,Copa América,Asunción,Paraguay,True
+1999-07-02,Paraguay,Japan,4,0,Copa América,Asunción,Paraguay,False
+1999-07-02,Peru,Bolivia,1,0,Copa América,Asunción,Paraguay,True
+1999-07-03,Brazil,Mexico,2,1,Copa América,Ciudad del Este,Paraguay,True
+1999-07-03,Chile,Venezuela,3,0,Copa América,Ciudad del Este,Paraguay,True
+1999-07-04,Argentina,Colombia,0,3,Copa América,Luque,Paraguay,True
+1999-07-04,Uruguay,Ecuador,2,1,Copa América,Luque,Paraguay,True
+1999-07-05,Bolivia,Japan,1,1,Copa América,Pedro Juan Caballero,Paraguay,True
+1999-07-05,Paraguay,Peru,1,0,Copa América,Pedro Juan Caballero,Paraguay,False
+1999-07-06,Brazil,Chile,1,0,Copa América,Ciudad del Este,Paraguay,True
+1999-07-06,Mexico,Venezuela,3,1,Copa América,Ciudad del Este,Paraguay,True
+1999-07-07,Colombia,Ecuador,2,1,Copa América,Luque,Paraguay,True
+1999-07-07,Uruguay,Argentina,0,2,Copa América,Luque,Paraguay,True
+1999-07-10,Mexico,Peru,3,3,Copa América,Asunción,Paraguay,True
+1999-07-10,Paraguay,Uruguay,1,1,Copa América,Asunción,Paraguay,False
+1999-07-11,Brazil,Argentina,2,1,Copa América,Ciudad del Este,Paraguay,True
+1999-07-11,Chile,Colombia,3,2,Copa América,Luque,Paraguay,True
+1999-07-13,Uruguay,Chile,1,1,Copa América,Asunción,Paraguay,True
+1999-07-14,Mexico,Brazil,0,2,Copa América,Ciudad del Este,Paraguay,True
+1999-07-17,Chile,Mexico,1,2,Copa América,Asunción,Paraguay,True
+1999-07-18,Brazil,Uruguay,3,0,Copa América,Asunción,Paraguay,True
+2000-06-10,Belgium,Sweden,2,1,UEFA Euro,Brussels,Belgium,False
+2000-06-11,France,Denmark,3,0,UEFA Euro,Bruges,Belgium,True
+2000-06-11,Netherlands,Czech Republic,1,0,UEFA Euro,Amsterdam,Netherlands,False
+2000-06-11,Turkey,Italy,1,2,UEFA Euro,Arnhem,Netherlands,True
+2000-06-12,Germany,Romania,1,1,UEFA Euro,Liège,Belgium,True
+2000-06-12,Portugal,England,3,2,UEFA Euro,Eindhoven,Netherlands,True
+2000-06-13,Serbia,Slovenia,3,3,UEFA Euro,Charleroi,Belgium,True
+2000-06-13,Spain,Norway,0,1,UEFA Euro,Rotterdam,Netherlands,True
+2000-06-14,Belgium,Italy,0,2,UEFA Euro,Brussels,Belgium,False
+2000-06-15,Sweden,Turkey,0,0,UEFA Euro,Eindhoven,Netherlands,True
+2000-06-16,Czech Republic,France,1,2,UEFA Euro,Bruges,Belgium,True
+2000-06-16,Netherlands,Denmark,3,0,UEFA Euro,Rotterdam,Netherlands,False
+2000-06-17,England,Germany,1,0,UEFA Euro,Charleroi,Belgium,True
+2000-06-17,Romania,Portugal,0,1,UEFA Euro,Arnhem,Netherlands,True
+2000-06-18,Norway,Serbia,0,1,UEFA Euro,Liège,Belgium,True
+2000-06-18,Slovenia,Spain,1,2,UEFA Euro,Amsterdam,Netherlands,True
+2000-06-19,Belgium,Turkey,0,2,UEFA Euro,Brussels,Belgium,False
+2000-06-19,Italy,Sweden,2,1,UEFA Euro,Eindhoven,Netherlands,True
+2000-06-20,England,Romania,2,3,UEFA Euro,Charleroi,Belgium,True
+2000-06-20,Portugal,Germany,3,0,UEFA Euro,Rotterdam,Netherlands,True
+2000-06-21,Denmark,Czech Republic,0,2,UEFA Euro,Liège,Belgium,True
+2000-06-21,Netherlands,France,3,2,UEFA Euro,Amsterdam,Netherlands,False
+2000-06-21,Serbia,Spain,3,4,UEFA Euro,Bruges,Belgium,True
+2000-06-21,Slovenia,Norway,0,0,UEFA Euro,Arnhem,Netherlands,True
+2000-06-24,Italy,Romania,2,0,UEFA Euro,Brussels,Belgium,True
+2000-06-24,Turkey,Portugal,0,2,UEFA Euro,Amsterdam,Netherlands,True
+2000-06-25,Netherlands,Serbia,6,1,UEFA Euro,Rotterdam,Netherlands,False
+2000-06-25,Spain,France,1,2,UEFA Euro,Bruges,Belgium,True
+2000-06-28,France,Portugal,2,1,UEFA Euro,Brussels,Belgium,True
+2000-06-29,Netherlands,Italy,0,0,UEFA Euro,Amsterdam,Netherlands,False
+2000-07-02,France,Italy,2,1,UEFA Euro,Rotterdam,Netherlands,True
+2001-07-11,Colombia,Venezuela,2,0,Copa América,Barranquilla,Colombia,False
+2001-07-11,Ecuador,Chile,1,4,Copa América,Barranquilla,Colombia,True
+2001-07-12,Brazil,Mexico,0,1,Copa América,Cali,Colombia,True
+2001-07-12,Peru,Paraguay,3,3,Copa América,Cali,Colombia,True
+2001-07-13,Bolivia,Uruguay,0,1,Copa América,Medellín,Colombia,True
+2001-07-13,Honduras,Costa Rica,0,1,Copa América,Medellín,Colombia,True
+2001-07-14,Chile,Venezuela,1,0,Copa América,Barranquilla,Colombia,True
+2001-07-14,Colombia,Ecuador,1,0,Copa América,Barranquilla,Colombia,False
+2001-07-15,Brazil,Peru,2,0,Copa América,Cali,Colombia,True
+2001-07-15,Paraguay,Mexico,0,0,Copa América,Cali,Colombia,True
+2001-07-16,Honduras,Bolivia,2,0,Copa América,Medellín,Colombia,True
+2001-07-16,Uruguay,Costa Rica,1,1,Copa América,Medellín,Colombia,True
+2001-07-17,Colombia,Chile,2,0,Copa América,Barranquilla,Colombia,False
+2001-07-17,Ecuador,Venezuela,4,0,Copa América,Barranquilla,Colombia,True
+2001-07-18,Brazil,Paraguay,3,1,Copa América,Cali,Colombia,True
+2001-07-18,Peru,Mexico,1,0,Copa América,Cali,Colombia,True
+2001-07-19,Bolivia,Costa Rica,0,4,Copa América,Medellín,Colombia,True
+2001-07-19,Honduras,Uruguay,1,0,Copa América,Medellín,Colombia,True
+2001-07-22,Chile,Mexico,0,2,Copa América,Pereira,Colombia,True
+2001-07-22,Uruguay,Costa Rica,2,1,Copa América,Armenia,Colombia,True
+2001-07-23,Brazil,Honduras,0,2,Copa América,Manizales,Colombia,True
+2001-07-23,Colombia,Peru,3,0,Copa América,Armenia,Colombia,False
+2001-07-25,Mexico,Uruguay,2,1,Copa América,Pereira,Colombia,True
+2001-07-26,Colombia,Honduras,2,0,Copa América,Manizales,Colombia,False
+2001-07-29,Uruguay,Honduras,2,2,Copa América,Bogotá,Colombia,True
+2001-07-29,Colombia,Mexico,1,0,Copa América,Bogotá,Colombia,False
+2002-05-31,France,Senegal,0,1,FIFA World Cup,Seoul,South Korea,True
+2002-06-01,Germany,Saudi Arabia,8,0,FIFA World Cup,Sapporo,Japan,True
+2002-06-01,Republic of Ireland,Cameroon,1,1,FIFA World Cup,Niigata,Japan,True
+2002-06-01,Uruguay,Denmark,1,2,FIFA World Cup,Ulsan,South Korea,True
+2002-06-02,Argentina,Nigeria,1,0,FIFA World Cup,Kashima,Japan,True
+2002-06-02,England,Sweden,1,1,FIFA World Cup,Saitama,Japan,True
+2002-06-02,Paraguay,South Africa,2,2,FIFA World Cup,Busan,South Korea,True
+2002-06-02,Spain,Slovenia,3,1,FIFA World Cup,Gwangju,South Korea,True
+2002-06-03,Brazil,Turkey,2,1,FIFA World Cup,Ulsan,South Korea,True
+2002-06-03,Croatia,Mexico,0,1,FIFA World Cup,Niigata,Japan,True
+2002-06-03,Italy,Ecuador,2,0,FIFA World Cup,Sapporo,Japan,True
+2002-06-04,China,Costa Rica,0,2,FIFA World Cup,Gwangju,South Korea,True
+2002-06-04,Japan,Belgium,2,2,FIFA World Cup,Saitama,Japan,False
+2002-06-04,South Korea,Poland,2,0,FIFA World Cup,Busan,South Korea,False
+2002-06-05,Germany,Republic of Ireland,1,1,FIFA World Cup,Kashima,Japan,True
+2002-06-05,Russia,Tunisia,2,0,FIFA World Cup,Kobe,Japan,True
+2002-06-05,United States,Portugal,3,2,FIFA World Cup,Suwon,South Korea,True
+2002-06-06,Cameroon,Saudi Arabia,1,0,FIFA World Cup,Saitama,Japan,True
+2002-06-06,Denmark,Senegal,1,1,FIFA World Cup,Daegu,South Korea,True
+2002-06-06,France,Uruguay,0,0,FIFA World Cup,Busan,South Korea,True
+2002-06-07,Argentina,England,0,1,FIFA World Cup,Sapporo,Japan,True
+2002-06-07,Spain,Paraguay,3,1,FIFA World Cup,Jeonju,South Korea,True
+2002-06-07,Sweden,Nigeria,2,1,FIFA World Cup,Kobe,Japan,True
+2002-06-08,Brazil,China,4,0,FIFA World Cup,Seogwipo,South Korea,True
+2002-06-08,Italy,Croatia,1,2,FIFA World Cup,Kashima,Japan,True
+2002-06-08,South Africa,Slovenia,1,0,FIFA World Cup,Daegu,South Korea,True
+2002-06-09,Costa Rica,Turkey,1,1,FIFA World Cup,Incheon,South Korea,True
+2002-06-09,Japan,Russia,1,0,FIFA World Cup,Yokohama,Japan,False
+2002-06-09,Mexico,Ecuador,2,1,FIFA World Cup,Rifu,Japan,True
+2002-06-10,South Korea,United States,1,1,FIFA World Cup,Daegu,South Korea,False
+2002-06-10,Portugal,Poland,4,0,FIFA World Cup,Jeonju,South Korea,True
+2002-06-10,Tunisia,Belgium,1,1,FIFA World Cup,Ōita,Japan,True
+2002-06-11,Cameroon,Germany,0,2,FIFA World Cup,Fukuroi,Japan,True
+2002-06-11,Denmark,France,2,0,FIFA World Cup,Incheon,South Korea,True
+2002-06-11,Saudi Arabia,Republic of Ireland,0,3,FIFA World Cup,Yokohama,Japan,True
+2002-06-11,Senegal,Uruguay,3,3,FIFA World Cup,Suwon,South Korea,True
+2002-06-12,Nigeria,England,0,0,FIFA World Cup,Osaka,Japan,True
+2002-06-12,Slovenia,Paraguay,1,3,FIFA World Cup,Seogwipo,South Korea,True
+2002-06-12,South Africa,Spain,2,3,FIFA World Cup,Daejeon,South Korea,True
+2002-06-12,Sweden,Argentina,1,1,FIFA World Cup,Rifu,Japan,True
+2002-06-13,Costa Rica,Brazil,2,5,FIFA World Cup,Suwon,South Korea,True
+2002-06-13,Ecuador,Croatia,1,0,FIFA World Cup,Yokohama,Japan,True
+2002-06-13,Mexico,Italy,1,1,FIFA World Cup,Ōita,Japan,True
+2002-06-13,Turkey,China,3,0,FIFA World Cup,Seoul,South Korea,True
+2002-06-14,Belgium,Russia,3,2,FIFA World Cup,Fukuroi,Japan,True
+2002-06-14,Japan,Tunisia,2,0,FIFA World Cup,Osaka,Japan,False
+2002-06-14,South Korea,Portugal,1,0,FIFA World Cup,Incheon,South Korea,False
+2002-06-14,Poland,United States,3,1,FIFA World Cup,Daejeon,South Korea,True
+2002-06-15,Denmark,England,0,3,FIFA World Cup,Niigata,Japan,True
+2002-06-15,Germany,Paraguay,1,0,FIFA World Cup,Seogwipo,South Korea,True
+2002-06-16,Spain,Republic of Ireland,1,1,FIFA World Cup,Suwon,South Korea,True
+2002-06-16,Sweden,Senegal,1,2,FIFA World Cup,Ōita,Japan,True
+2002-06-17,Brazil,Belgium,2,0,FIFA World Cup,Kobe,Japan,True
+2002-06-17,Mexico,United States,0,2,FIFA World Cup,Jeonju,South Korea,True
+2002-06-18,Japan,Turkey,0,1,FIFA World Cup,Rifu,Japan,False
+2002-06-18,South Korea,Italy,2,1,FIFA World Cup,Daejeon,South Korea,False
+2002-06-21,England,Brazil,1,2,FIFA World Cup,Fukuroi,Japan,True
+2002-06-21,Germany,United States,1,0,FIFA World Cup,Ulsan,South Korea,True
+2002-06-22,South Korea,Spain,0,0,FIFA World Cup,Gwangju,South Korea,False
+2002-06-22,Senegal,Turkey,0,1,FIFA World Cup,Osaka,Japan,True
+2002-06-25,South Korea,Germany,0,1,FIFA World Cup,Seoul,South Korea,False
+2002-06-26,Brazil,Turkey,1,0,FIFA World Cup,Saitama,Japan,True
+2002-06-29,South Korea,Turkey,2,3,FIFA World Cup,Daegu,South Korea,False
+2002-06-30,Germany,Brazil,0,2,FIFA World Cup,Yokohama,Japan,True
+2004-06-12,Portugal,Greece,1,2,UEFA Euro,Porto,Portugal,False
+2004-06-12,Spain,Russia,1,0,UEFA Euro,Faro,Portugal,True
+2004-06-13,France,England,2,1,UEFA Euro,Lisbon,Portugal,True
+2004-06-13,Switzerland,Croatia,0,0,UEFA Euro,Leiria,Portugal,True
+2004-06-14,Denmark,Italy,0,0,UEFA Euro,Guimarães,Portugal,True
+2004-06-14,Sweden,Bulgaria,5,0,UEFA Euro,Lisbon,Portugal,True
+2004-06-15,Czech Republic,Latvia,2,1,UEFA Euro,Aveiro,Portugal,True
+2004-06-15,Germany,Netherlands,1,1,UEFA Euro,Porto,Portugal,True
+2004-06-16,Greece,Spain,1,1,UEFA Euro,Porto,Portugal,True
+2004-06-16,Portugal,Russia,2,0,UEFA Euro,Lisbon,Portugal,False
+2004-06-17,Croatia,France,2,2,UEFA Euro,Leiria,Portugal,True
+2004-06-17,England,Switzerland,3,0,UEFA Euro,Coimbra,Portugal,True
+2004-06-18,Bulgaria,Denmark,0,2,UEFA Euro,Braga,Portugal,True
+2004-06-18,Italy,Sweden,1,1,UEFA Euro,Porto,Portugal,True
+2004-06-19,Latvia,Germany,0,0,UEFA Euro,Porto,Portugal,True
+2004-06-19,Netherlands,Czech Republic,2,3,UEFA Euro,Aveiro,Portugal,True
+2004-06-20,Portugal,Spain,1,0,UEFA Euro,Lisbon,Portugal,False
+2004-06-20,Russia,Greece,2,1,UEFA Euro,Faro,Portugal,True
+2004-06-21,Croatia,England,2,4,UEFA Euro,Lisbon,Portugal,True
+2004-06-21,Switzerland,France,1,3,UEFA Euro,Coimbra,Portugal,True
+2004-06-22,Denmark,Sweden,2,2,UEFA Euro,Porto,Portugal,True
+2004-06-22,Italy,Bulgaria,2,1,UEFA Euro,Guimarães,Portugal,True
+2004-06-23,Germany,Czech Republic,1,2,UEFA Euro,Lisbon,Portugal,True
+2004-06-23,Netherlands,Latvia,3,0,UEFA Euro,Braga,Portugal,True
+2004-06-24,Portugal,England,2,2,UEFA Euro,Lisbon,Portugal,False
+2004-06-25,France,Greece,0,1,UEFA Euro,Lisbon,Portugal,True
+2004-06-26,Sweden,Netherlands,0,0,UEFA Euro,Faro,Portugal,True
+2004-06-27,Czech Republic,Denmark,3,0,UEFA Euro,Porto,Portugal,True
+2004-06-30,Portugal,Netherlands,2,1,UEFA Euro,Lisbon,Portugal,False
+2004-07-01,Greece,Czech Republic,1,0,UEFA Euro,Porto,Portugal,True
+2004-07-04,Portugal,Greece,0,1,UEFA Euro,Lisbon,Portugal,False
+2004-07-06,Peru,Bolivia,2,2,Copa América,Lima,Peru,False
+2004-07-06,Venezuela,Colombia,0,1,Copa América,Lima,Peru,True
+2004-07-07,Argentina,Ecuador,6,1,Copa América,Chiclayo,Peru,True
+2004-07-07,Mexico,Uruguay,2,2,Copa América,Chiclayo,Peru,True
+2004-07-08,Brazil,Chile,1,0,Copa América,Arequipa,Peru,True
+2004-07-08,Costa Rica,Paraguay,0,1,Copa América,Arequipa,Peru,True
+2004-07-09,Colombia,Bolivia,1,0,Copa América,Lima,Peru,True
+2004-07-09,Peru,Venezuela,3,1,Copa América,Lima,Peru,False
+2004-07-10,Argentina,Mexico,0,1,Copa América,Chiclayo,Peru,True
+2004-07-10,Uruguay,Ecuador,2,1,Copa América,Chiclayo,Peru,True
+2004-07-11,Brazil,Costa Rica,4,1,Copa América,Arequipa,Peru,True
+2004-07-11,Paraguay,Chile,1,1,Copa América,Arequipa,Peru,True
+2004-07-12,Peru,Colombia,2,2,Copa América,Trujillo,Peru,False
+2004-07-12,Venezuela,Bolivia,1,1,Copa América,Trujillo,Peru,True
+2004-07-13,Argentina,Uruguay,4,2,Copa América,Piura,Peru,True
+2004-07-13,Mexico,Ecuador,2,1,Copa América,Piura,Peru,True
+2004-07-14,Brazil,Paraguay,1,2,Copa América,Arequipa,Peru,True
+2004-07-14,Costa Rica,Chile,2,1,Copa América,Tacna,Peru,True
+2004-07-17,Colombia,Costa Rica,2,0,Copa América,Trujillo,Peru,True
+2004-07-17,Peru,Argentina,0,1,Copa América,Chiclayo,Peru,False
+2004-07-18,Mexico,Brazil,0,4,Copa América,Piura,Peru,True
+2004-07-18,Paraguay,Uruguay,1,3,Copa América,Tacna,Peru,True
+2004-07-20,Argentina,Colombia,3,0,Copa América,Lima,Peru,True
+2004-07-21,Uruguay,Brazil,1,1,Copa América,Lima,Peru,True
+2004-07-24,Colombia,Uruguay,1,2,Copa América,Cusco,Peru,True
+2004-07-25,Argentina,Brazil,2,2,Copa América,Lima,Peru,True
+2006-06-09,Germany,Costa Rica,4,2,FIFA World Cup,Munich,Germany,False
+2006-06-09,Poland,Ecuador,0,2,FIFA World Cup,Gelsenkirchen,Germany,True
+2006-06-10,Argentina,Ivory Coast,2,1,FIFA World Cup,Hamburg,Germany,True
+2006-06-10,England,Paraguay,1,0,FIFA World Cup,Frankfurt,Germany,True
+2006-06-10,Trinidad and Tobago,Sweden,0,0,FIFA World Cup,Dortmund,Germany,True
+2006-06-11,Angola,Portugal,0,1,FIFA World Cup,Cologne,Germany,True
+2006-06-11,Mexico,Iran,3,1,FIFA World Cup,Nuremberg,Germany,True
+2006-06-11,Serbia,Netherlands,0,1,FIFA World Cup,Leipzig,Germany,True
+2006-06-12,Australia,Japan,3,1,FIFA World Cup,Kaiserslautern,Germany,True
+2006-06-12,Italy,Ghana,2,0,FIFA World Cup,Hanover,Germany,True
+2006-06-12,United States,Czech Republic,0,3,FIFA World Cup,Gelsenkirchen,Germany,True
+2006-06-13,Brazil,Croatia,1,0,FIFA World Cup,Berlin,Germany,True
+2006-06-13,France,Switzerland,0,0,FIFA World Cup,Stuttgart,Germany,True
+2006-06-13,South Korea,Togo,2,1,FIFA World Cup,Frankfurt,Germany,True
+2006-06-14,Germany,Poland,1,0,FIFA World Cup,Dortmund,Germany,False
+2006-06-14,Spain,Ukraine,4,0,FIFA World Cup,Leipzig,Germany,True
+2006-06-14,Tunisia,Saudi Arabia,2,2,FIFA World Cup,Munich,Germany,True
+2006-06-15,Ecuador,Costa Rica,3,0,FIFA World Cup,Hamburg,Germany,True
+2006-06-15,England,Trinidad and Tobago,2,0,FIFA World Cup,Nuremberg,Germany,True
+2006-06-15,Sweden,Paraguay,1,0,FIFA World Cup,Berlin,Germany,True
+2006-06-16,Argentina,Serbia,6,0,FIFA World Cup,Gelsenkirchen,Germany,True
+2006-06-16,Mexico,Angola,0,0,FIFA World Cup,Hanover,Germany,True
+2006-06-16,Netherlands,Ivory Coast,2,1,FIFA World Cup,Stuttgart,Germany,True
+2006-06-17,Czech Republic,Ghana,0,2,FIFA World Cup,Cologne,Germany,True
+2006-06-17,Italy,United States,1,1,FIFA World Cup,Kaiserslautern,Germany,True
+2006-06-17,Portugal,Iran,2,0,FIFA World Cup,Frankfurt,Germany,True
+2006-06-18,Brazil,Australia,2,0,FIFA World Cup,Munich,Germany,True
+2006-06-18,France,South Korea,1,1,FIFA World Cup,Leipzig,Germany,True
+2006-06-18,Japan,Croatia,0,0,FIFA World Cup,Nuremberg,Germany,True
+2006-06-19,Saudi Arabia,Ukraine,0,4,FIFA World Cup,Hamburg,Germany,True
+2006-06-19,Spain,Tunisia,3,1,FIFA World Cup,Stuttgart,Germany,True
+2006-06-19,Togo,Switzerland,0,2,FIFA World Cup,Dortmund,Germany,True
+2006-06-20,Costa Rica,Poland,1,2,FIFA World Cup,Hanover,Germany,True
+2006-06-20,Germany,Ecuador,3,0,FIFA World Cup,Berlin,Germany,False
+2006-06-20,Paraguay,Trinidad and Tobago,2,0,FIFA World Cup,Kaiserslautern,Germany,True
+2006-06-20,Sweden,England,2,2,FIFA World Cup,Cologne,Germany,True
+2006-06-21,Iran,Angola,1,1,FIFA World Cup,Leipzig,Germany,True
+2006-06-21,Ivory Coast,Serbia,3,2,FIFA World Cup,Munich,Germany,True
+2006-06-21,Netherlands,Argentina,0,0,FIFA World Cup,Frankfurt,Germany,True
+2006-06-21,Portugal,Mexico,2,1,FIFA World Cup,Gelsenkirchen,Germany,True
+2006-06-22,Croatia,Australia,2,2,FIFA World Cup,Stuttgart,Germany,True
+2006-06-22,Czech Republic,Italy,0,2,FIFA World Cup,Hamburg,Germany,True
+2006-06-22,Ghana,United States,2,1,FIFA World Cup,Nuremberg,Germany,True
+2006-06-22,Japan,Brazil,1,4,FIFA World Cup,Dortmund,Germany,True
+2006-06-23,Saudi Arabia,Spain,0,1,FIFA World Cup,Kaiserslautern,Germany,True
+2006-06-23,Switzerland,South Korea,2,0,FIFA World Cup,Hanover,Germany,True
+2006-06-23,Togo,France,0,2,FIFA World Cup,Cologne,Germany,True
+2006-06-23,Ukraine,Tunisia,1,0,FIFA World Cup,Berlin,Germany,True
+2006-06-24,Argentina,Mexico,2,1,FIFA World Cup,Leipzig,Germany,True
+2006-06-24,Germany,Sweden,2,0,FIFA World Cup,Munich,Germany,False
+2006-06-25,England,Ecuador,1,0,FIFA World Cup,Stuttgart,Germany,True
+2006-06-25,Portugal,Netherlands,1,0,FIFA World Cup,Nuremberg,Germany,True
+2006-06-26,Italy,Australia,1,0,FIFA World Cup,Kaiserslautern,Germany,True
+2006-06-26,Switzerland,Ukraine,0,0,FIFA World Cup,Cologne,Germany,True
+2006-06-27,Brazil,Ghana,3,0,FIFA World Cup,Dortmund,Germany,True
+2006-06-27,Spain,France,1,3,FIFA World Cup,Hanover,Germany,True
+2006-06-30,Germany,Argentina,1,1,FIFA World Cup,Berlin,Germany,False
+2006-06-30,Italy,Ukraine,3,0,FIFA World Cup,Hamburg,Germany,True
+2006-07-01,Brazil,France,0,1,FIFA World Cup,Frankfurt,Germany,True
+2006-07-01,England,Portugal,0,0,FIFA World Cup,Gelsenkirchen,Germany,True
+2006-07-04,Germany,Italy,0,2,FIFA World Cup,Dortmund,Germany,False
+2006-07-05,Portugal,France,0,1,FIFA World Cup,Munich,Germany,True
+2006-07-08,Germany,Portugal,3,1,FIFA World Cup,Stuttgart,Germany,False
+2006-07-09,Italy,France,1,1,FIFA World Cup,Berlin,Germany,True
+2007-06-26,Uruguay,Peru,0,3,Copa América,Mérida,Venezuela,True
+2007-06-26,Venezuela,Bolivia,2,2,Copa América,San Cristóbal,Venezuela,False
+2007-06-27,Brazil,Mexico,0,2,Copa América,Puerto Ordaz,Venezuela,True
+2007-06-27,Ecuador,Chile,2,3,Copa América,Puerto Ordaz,Venezuela,True
+2007-06-28,Argentina,United States,4,1,Copa América,Maracaibo,Venezuela,True
+2007-06-28,Paraguay,Colombia,5,0,Copa América,Barinas,Venezuela,True
+2007-06-30,Bolivia,Uruguay,0,1,Copa América,San Cristóbal,Venezuela,True
+2007-06-30,Venezuela,Peru,2,0,Copa América,San Cristóbal,Venezuela,False
+2007-07-01,Brazil,Chile,3,0,Copa América,Maturín,Venezuela,True
+2007-07-01,Mexico,Ecuador,2,1,Copa América,Maturín,Venezuela,True
+2007-07-02,Argentina,Colombia,4,2,Copa América,Maracaibo,Venezuela,True
+2007-07-02,United States,Paraguay,1,3,Copa América,Barinas,Venezuela,True
+2007-07-03,Peru,Bolivia,2,2,Copa América,Mérida,Venezuela,True
+2007-07-03,Venezuela,Uruguay,0,0,Copa América,Mérida,Venezuela,False
+2007-07-04,Brazil,Ecuador,1,0,Copa América,Puerto la Cruz,Venezuela,True
+2007-07-04,Mexico,Chile,0,0,Copa América,Puerto la Cruz,Venezuela,True
+2007-07-05,Argentina,Paraguay,1,0,Copa América,Barquisimeto,Venezuela,True
+2007-07-05,Colombia,United States,1,0,Copa América,Barquisimeto,Venezuela,True
+2007-07-07,Chile,Brazil,1,6,Copa América,Puerto la Cruz,Venezuela,True
+2007-07-07,Venezuela,Uruguay,1,4,Copa América,San Cristóbal,Venezuela,False
+2007-07-08,Argentina,Peru,4,0,Copa América,Barquisimeto,Venezuela,True
+2007-07-08,Mexico,Paraguay,6,0,Copa América,Maturín,Venezuela,True
+2007-07-10,Uruguay,Brazil,2,2,Copa América,Maracaibo,Venezuela,True
+2007-07-11,Mexico,Argentina,0,3,Copa América,Puerto Ordaz,Venezuela,True
+2007-07-14,Mexico,Uruguay,3,1,Copa América,Caracas,Venezuela,True
+2007-07-15,Brazil,Argentina,3,0,Copa América,Maracaibo,Venezuela,True
+2008-06-07,Portugal,Turkey,2,0,UEFA Euro,Geneva,Switzerland,True
+2008-06-07,Switzerland,Czech Republic,0,1,UEFA Euro,Basel,Switzerland,False
+2008-06-08,Austria,Croatia,0,1,UEFA Euro,Vienna,Austria,False
+2008-06-08,Germany,Poland,2,0,UEFA Euro,Klagenfurt,Austria,True
+2008-06-09,Netherlands,Italy,3,0,UEFA Euro,Bern,Switzerland,True
+2008-06-09,Romania,France,0,0,UEFA Euro,Zürich,Switzerland,True
+2008-06-10,Greece,Sweden,0,2,UEFA Euro,Salzburg,Austria,True
+2008-06-10,Spain,Russia,4,1,UEFA Euro,Innsbruck,Austria,True
+2008-06-11,Czech Republic,Portugal,1,3,UEFA Euro,Geneva,Switzerland,True
+2008-06-11,Switzerland,Turkey,1,2,UEFA Euro,Basel,Switzerland,False
+2008-06-12,Austria,Poland,1,1,UEFA Euro,Vienna,Austria,False
+2008-06-12,Croatia,Germany,2,1,UEFA Euro,Klagenfurt,Austria,True
+2008-06-13,Italy,Romania,1,1,UEFA Euro,Zürich,Switzerland,True
+2008-06-13,Netherlands,France,4,1,UEFA Euro,Bern,Switzerland,True
+2008-06-14,Greece,Russia,0,1,UEFA Euro,Salzburg,Austria,True
+2008-06-14,Sweden,Spain,1,2,UEFA Euro,Innsbruck,Austria,True
+2008-06-15,Switzerland,Portugal,2,0,UEFA Euro,Basel,Switzerland,False
+2008-06-15,Turkey,Czech Republic,3,2,UEFA Euro,Geneva,Switzerland,True
+2008-06-16,Austria,Germany,0,1,UEFA Euro,Vienna,Austria,False
+2008-06-16,Poland,Croatia,0,1,UEFA Euro,Klagenfurt,Austria,True
+2008-06-17,France,Italy,0,2,UEFA Euro,Zürich,Switzerland,True
+2008-06-17,Netherlands,Romania,2,0,UEFA Euro,Bern,Switzerland,True
+2008-06-18,Greece,Spain,1,2,UEFA Euro,Salzburg,Austria,True
+2008-06-18,Russia,Sweden,2,0,UEFA Euro,Innsbruck,Austria,True
+2008-06-19,Portugal,Germany,2,3,UEFA Euro,Basel,Switzerland,True
+2008-06-20,Croatia,Turkey,1,1,UEFA Euro,Vienna,Austria,True
+2008-06-21,Netherlands,Russia,1,3,UEFA Euro,Basel,Switzerland,True
+2008-06-22,Spain,Italy,0,0,UEFA Euro,Vienna,Austria,True
+2008-06-25,Germany,Turkey,3,2,UEFA Euro,Basel,Switzerland,True
+2008-06-26,Russia,Spain,0,3,UEFA Euro,Vienna,Austria,True
+2008-06-29,Germany,Spain,0,1,UEFA Euro,Vienna,Austria,True
+2010-06-11,South Africa,Mexico,1,1,FIFA World Cup,Johannesburg,South Africa,False
+2010-06-11,Uruguay,France,0,0,FIFA World Cup,Cape Town,South Africa,True
+2010-06-12,Argentina,Nigeria,1,0,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-12,England,United States,1,1,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-12,South Korea,Greece,2,0,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-13,Algeria,Slovenia,0,1,FIFA World Cup,Polokwane,South Africa,True
+2010-06-13,Germany,Australia,4,0,FIFA World Cup,Durban,South Africa,True
+2010-06-13,Serbia,Ghana,0,1,FIFA World Cup,Pretoria,South Africa,True
+2010-06-14,Italy,Paraguay,1,1,FIFA World Cup,Cape Town,South Africa,True
+2010-06-14,Japan,Cameroon,1,0,FIFA World Cup,Bloemfontein,South Africa,True
+2010-06-14,Netherlands,Denmark,2,0,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-15,Brazil,North Korea,2,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-15,Ivory Coast,Portugal,0,0,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-15,New Zealand,Slovakia,1,1,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-16,Honduras,Chile,0,1,FIFA World Cup,Nelspruit,South Africa,True
+2010-06-16,South Africa,Uruguay,0,3,FIFA World Cup,Pretoria,South Africa,False
+2010-06-16,Spain,Switzerland,0,1,FIFA World Cup,Durban,South Africa,True
+2010-06-17,Argentina,South Korea,4,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-17,France,Mexico,0,2,FIFA World Cup,Polokwane,South Africa,True
+2010-06-17,Greece,Nigeria,2,1,FIFA World Cup,Bloemfontein,South Africa,True
+2010-06-18,England,Algeria,0,0,FIFA World Cup,Cape Town,South Africa,True
+2010-06-18,Germany,Serbia,0,1,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-18,Slovenia,United States,2,2,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-19,Cameroon,Denmark,1,2,FIFA World Cup,Pretoria,South Africa,True
+2010-06-19,Ghana,Australia,1,1,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-19,Netherlands,Japan,1,0,FIFA World Cup,Durban,South Africa,True
+2010-06-20,Brazil,Ivory Coast,3,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-20,Italy,New Zealand,1,1,FIFA World Cup,Nelspruit,South Africa,True
+2010-06-20,Slovakia,Paraguay,0,2,FIFA World Cup,Bloemfontein,South Africa,True
+2010-06-21,Chile,Switzerland,1,0,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-21,Portugal,North Korea,7,0,FIFA World Cup,Cape Town,South Africa,True
+2010-06-21,Spain,Honduras,2,0,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-22,Greece,Argentina,0,2,FIFA World Cup,Polokwane,South Africa,True
+2010-06-22,Mexico,Uruguay,0,1,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-22,Nigeria,South Korea,2,2,FIFA World Cup,Durban,South Africa,True
+2010-06-22,South Africa,France,2,1,FIFA World Cup,Bloemfontein,South Africa,False
+2010-06-23,Australia,Serbia,2,1,FIFA World Cup,Nelspruit,South Africa,True
+2010-06-23,Ghana,Germany,0,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-23,Slovenia,England,0,1,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-23,United States,Algeria,1,0,FIFA World Cup,Pretoria,South Africa,True
+2010-06-24,Cameroon,Netherlands,1,2,FIFA World Cup,Cape Town,South Africa,True
+2010-06-24,Denmark,Japan,1,3,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-24,Paraguay,New Zealand,0,0,FIFA World Cup,Polokwane,South Africa,True
+2010-06-24,Slovakia,Italy,3,2,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-25,Chile,Spain,1,2,FIFA World Cup,Pretoria,South Africa,True
+2010-06-25,North Korea,Ivory Coast,0,3,FIFA World Cup,Nelspruit,South Africa,True
+2010-06-25,Portugal,Brazil,0,0,FIFA World Cup,Durban,South Africa,True
+2010-06-25,Switzerland,Honduras,0,0,FIFA World Cup,Bloemfontein,South Africa,True
+2010-06-26,Uruguay,South Korea,2,1,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-06-26,United States,Ghana,1,2,FIFA World Cup,Rustenburg,South Africa,True
+2010-06-27,Argentina,Mexico,3,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-27,Germany,England,4,1,FIFA World Cup,Bloemfontein,South Africa,True
+2010-06-28,Brazil,Chile,3,0,FIFA World Cup,Johannesburg,South Africa,True
+2010-06-28,Netherlands,Slovakia,2,1,FIFA World Cup,Durban,South Africa,True
+2010-06-29,Paraguay,Japan,0,0,FIFA World Cup,Pretoria,South Africa,True
+2010-06-29,Spain,Portugal,1,0,FIFA World Cup,Cape Town,South Africa,True
+2010-07-02,Netherlands,Brazil,2,1,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-07-02,Uruguay,Ghana,1,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-07-03,Argentina,Germany,0,4,FIFA World Cup,Cape Town,South Africa,True
+2010-07-03,Paraguay,Spain,0,1,FIFA World Cup,Johannesburg,South Africa,True
+2010-07-06,Uruguay,Netherlands,2,3,FIFA World Cup,Cape Town,South Africa,True
+2010-07-07,Germany,Spain,0,1,FIFA World Cup,Durban,South Africa,True
+2010-07-10,Uruguay,Germany,2,3,FIFA World Cup,Port Elizabeth,South Africa,True
+2010-07-11,Netherlands,Spain,0,1,FIFA World Cup,Johannesburg,South Africa,True
+2011-07-01,Argentina,Bolivia,1,1,Copa América,La Plata,Argentina,False
+2011-07-02,Colombia,Costa Rica,1,0,Copa América,San Salvador de Jujuy,Argentina,True
+2011-07-03,Brazil,Venezuela,0,0,Copa América,La Plata,Argentina,True
+2011-07-03,Paraguay,Ecuador,0,0,Copa América,Santa Fe,Argentina,True
+2011-07-04,Chile,Mexico,2,1,Copa América,San Juan,Argentina,True
+2011-07-04,Uruguay,Peru,1,1,Copa América,San Juan,Argentina,True
+2011-07-06,Argentina,Colombia,0,0,Copa América,Santa Fe,Argentina,False
+2011-07-07,Bolivia,Costa Rica,0,2,Copa América,San Salvador de Jujuy,Argentina,True
+2011-07-08,Peru,Mexico,1,0,Copa América,Mendoza,Argentina,True
+2011-07-08,Uruguay,Chile,1,1,Copa América,Mendoza,Argentina,True
+2011-07-09,Brazil,Paraguay,2,2,Copa América,Córdoba,Argentina,True
+2011-07-09,Venezuela,Ecuador,1,0,Copa América,Salta,Argentina,True
+2011-07-10,Colombia,Bolivia,2,0,Copa América,Santa Fe,Argentina,True
+2011-07-11,Argentina,Costa Rica,3,0,Copa América,Córdoba,Argentina,False
+2011-07-12,Chile,Peru,1,0,Copa América,Mendoza,Argentina,True
+2011-07-12,Uruguay,Mexico,1,0,Copa América,La Plata,Argentina,True
+2011-07-13,Brazil,Ecuador,4,2,Copa América,Córdoba,Argentina,True
+2011-07-13,Paraguay,Venezuela,3,3,Copa América,Salta,Argentina,True
+2011-07-16,Argentina,Uruguay,1,1,Copa América,Santa Fe,Argentina,False
+2011-07-16,Colombia,Peru,0,2,Copa América,Córdoba,Argentina,True
+2011-07-17,Brazil,Paraguay,0,0,Copa América,La Plata,Argentina,True
+2011-07-17,Chile,Venezuela,1,2,Copa América,San Juan,Argentina,True
+2011-07-19,Peru,Uruguay,0,2,Copa América,La Plata,Argentina,True
+2011-07-20,Paraguay,Venezuela,0,0,Copa América,Mendoza,Argentina,True
+2011-07-23,Peru,Venezuela,4,1,Copa América,La Plata,Argentina,True
+2011-07-24,Uruguay,Paraguay,3,0,Copa América,Buenos Aires,Argentina,True
+2012-06-08,Poland,Greece,1,1,UEFA Euro,Warsaw,Poland,False
+2012-06-08,Russia,Czech Republic,4,1,UEFA Euro,Wrocław,Poland,True
+2012-06-09,Germany,Portugal,1,0,UEFA Euro,Lviv,Ukraine,True
+2012-06-09,Netherlands,Denmark,0,1,UEFA Euro,Kharkiv,Ukraine,True
+2012-06-10,Republic of Ireland,Croatia,1,3,UEFA Euro,Poznań,Poland,True
+2012-06-10,Spain,Italy,1,1,UEFA Euro,Gdańsk,Poland,True
+2012-06-11,France,England,1,1,UEFA Euro,Donetsk,Ukraine,True
+2012-06-11,Ukraine,Sweden,2,1,UEFA Euro,Kyiv,Ukraine,False
+2012-06-12,Greece,Czech Republic,1,2,UEFA Euro,Wrocław,Poland,True
+2012-06-12,Poland,Russia,1,1,UEFA Euro,Warsaw,Poland,False
+2012-06-13,Denmark,Portugal,2,3,UEFA Euro,Lviv,Ukraine,True
+2012-06-13,Netherlands,Germany,1,2,UEFA Euro,Kharkiv,Ukraine,True
+2012-06-14,Italy,Croatia,1,1,UEFA Euro,Poznań,Poland,True
+2012-06-14,Spain,Republic of Ireland,4,0,UEFA Euro,Gdańsk,Poland,True
+2012-06-15,Sweden,England,2,3,UEFA Euro,Kyiv,Ukraine,True
+2012-06-15,Ukraine,France,0,2,UEFA Euro,Donetsk,Ukraine,False
+2012-06-16,Greece,Russia,1,0,UEFA Euro,Warsaw,Poland,True
+2012-06-16,Poland,Czech Republic,0,1,UEFA Euro,Wrocław,Poland,False
+2012-06-17,Denmark,Germany,1,2,UEFA Euro,Lviv,Ukraine,True
+2012-06-17,Portugal,Netherlands,2,1,UEFA Euro,Kharkiv,Ukraine,True
+2012-06-18,Croatia,Spain,0,1,UEFA Euro,Gdańsk,Poland,True
+2012-06-18,Italy,Republic of Ireland,2,0,UEFA Euro,Poznań,Poland,True
+2012-06-19,Sweden,France,2,0,UEFA Euro,Kyiv,Ukraine,True
+2012-06-19,Ukraine,England,0,1,UEFA Euro,Donetsk,Ukraine,False
+2012-06-21,Czech Republic,Portugal,0,1,UEFA Euro,Warsaw,Poland,True
+2012-06-22,Germany,Greece,4,2,UEFA Euro,Gdańsk,Poland,True
+2012-06-23,Spain,France,2,0,UEFA Euro,Donetsk,Ukraine,True
+2012-06-24,England,Italy,0,0,UEFA Euro,Kyiv,Ukraine,True
+2012-06-27,Portugal,Spain,0,0,UEFA Euro,Donetsk,Ukraine,True
+2012-06-28,Germany,Italy,1,2,UEFA Euro,Warsaw,Poland,True
+2012-07-01,Spain,Italy,4,0,UEFA Euro,Kyiv,Ukraine,True
+2014-06-12,Brazil,Croatia,3,1,FIFA World Cup,São Paulo,Brazil,False
+2014-06-13,Chile,Australia,3,1,FIFA World Cup,Cuiabá,Brazil,True
+2014-06-13,Mexico,Cameroon,1,0,FIFA World Cup,Natal,Brazil,True
+2014-06-13,Spain,Netherlands,1,5,FIFA World Cup,Salvador,Brazil,True
+2014-06-14,Colombia,Greece,3,0,FIFA World Cup,Belo Horizonte,Brazil,True
+2014-06-14,England,Italy,1,2,FIFA World Cup,Manaus,Brazil,True
+2014-06-14,Ivory Coast,Japan,2,1,FIFA World Cup,Recife,Brazil,True
+2014-06-14,Uruguay,Costa Rica,1,3,FIFA World Cup,Fortaleza,Brazil,True
+2014-06-15,Argentina,Bosnia and Herzegovina,2,1,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-06-15,France,Honduras,3,0,FIFA World Cup,Porto Alegre,Brazil,True
+2014-06-15,Switzerland,Ecuador,2,1,FIFA World Cup,Brasília,Brazil,True
+2014-06-16,Germany,Portugal,4,0,FIFA World Cup,Salvador,Brazil,True
+2014-06-16,Ghana,United States,1,2,FIFA World Cup,Natal,Brazil,True
+2014-06-16,Iran,Nigeria,0,0,FIFA World Cup,Curitiba,Brazil,True
+2014-06-17,Belgium,Algeria,2,1,FIFA World Cup,Belo Horizonte,Brazil,True
+2014-06-17,Brazil,Mexico,0,0,FIFA World Cup,Fortaleza,Brazil,False
+2014-06-17,Russia,South Korea,1,1,FIFA World Cup,Cuiabá,Brazil,True
+2014-06-18,Australia,Netherlands,2,3,FIFA World Cup,Curitiba,Brazil,True
+2014-06-18,Cameroon,Croatia,0,4,FIFA World Cup,Manaus,Brazil,True
+2014-06-18,Spain,Chile,0,2,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-06-19,Colombia,Ivory Coast,2,1,FIFA World Cup,Brasília,Brazil,True
+2014-06-19,Japan,Greece,0,0,FIFA World Cup,Natal,Brazil,True
+2014-06-19,Uruguay,England,2,1,FIFA World Cup,São Paulo,Brazil,True
+2014-06-20,Honduras,Ecuador,1,2,FIFA World Cup,Curitiba,Brazil,True
+2014-06-20,Italy,Costa Rica,0,1,FIFA World Cup,Recife,Brazil,True
+2014-06-20,Switzerland,France,2,5,FIFA World Cup,Salvador,Brazil,True
+2014-06-21,Argentina,Iran,1,0,FIFA World Cup,Belo Horizonte,Brazil,True
+2014-06-21,Germany,Ghana,2,2,FIFA World Cup,Fortaleza,Brazil,True
+2014-06-21,Nigeria,Bosnia and Herzegovina,1,0,FIFA World Cup,Cuiabá,Brazil,True
+2014-06-22,Belgium,Russia,1,0,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-06-22,South Korea,Algeria,2,4,FIFA World Cup,Porto Alegre,Brazil,True
+2014-06-22,United States,Portugal,2,2,FIFA World Cup,Manaus,Brazil,True
+2014-06-23,Australia,Spain,0,3,FIFA World Cup,Curitiba,Brazil,True
+2014-06-23,Brazil,Cameroon,4,1,FIFA World Cup,Brasília,Brazil,False
+2014-06-23,Croatia,Mexico,1,3,FIFA World Cup,Recife,Brazil,True
+2014-06-23,Netherlands,Chile,2,0,FIFA World Cup,São Paulo,Brazil,True
+2014-06-24,Costa Rica,England,0,0,FIFA World Cup,Belo Horizonte,Brazil,True
+2014-06-24,Greece,Ivory Coast,2,1,FIFA World Cup,Fortaleza,Brazil,True
+2014-06-24,Italy,Uruguay,0,1,FIFA World Cup,Natal,Brazil,True
+2014-06-24,Japan,Colombia,1,4,FIFA World Cup,Cuiabá,Brazil,True
+2014-06-25,Bosnia and Herzegovina,Iran,3,1,FIFA World Cup,Salvador,Brazil,True
+2014-06-25,Ecuador,France,0,0,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-06-25,Honduras,Switzerland,0,3,FIFA World Cup,Manaus,Brazil,True
+2014-06-25,Nigeria,Argentina,2,3,FIFA World Cup,Porto Alegre,Brazil,True
+2014-06-26,Algeria,Russia,1,1,FIFA World Cup,Curitiba,Brazil,True
+2014-06-26,South Korea,Belgium,0,1,FIFA World Cup,São Paulo,Brazil,True
+2014-06-26,Portugal,Ghana,2,1,FIFA World Cup,Brasília,Brazil,True
+2014-06-26,United States,Germany,0,1,FIFA World Cup,Recife,Brazil,True
+2014-06-28,Brazil,Chile,1,1,FIFA World Cup,Belo Horizonte,Brazil,False
+2014-06-28,Colombia,Uruguay,2,0,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-06-29,Costa Rica,Greece,1,1,FIFA World Cup,Recife,Brazil,True
+2014-06-29,Netherlands,Mexico,2,1,FIFA World Cup,Fortaleza,Brazil,True
+2014-06-30,France,Nigeria,2,0,FIFA World Cup,Brasília,Brazil,True
+2014-06-30,Germany,Algeria,2,1,FIFA World Cup,Porto Alegre,Brazil,True
+2014-07-01,Argentina,Switzerland,1,0,FIFA World Cup,São Paulo,Brazil,True
+2014-07-01,Belgium,United States,2,1,FIFA World Cup,Salvador,Brazil,True
+2014-07-04,Brazil,Colombia,2,1,FIFA World Cup,Fortaleza,Brazil,False
+2014-07-04,France,Germany,0,1,FIFA World Cup,Rio de Janeiro,Brazil,True
+2014-07-05,Argentina,Belgium,1,0,FIFA World Cup,Brasília,Brazil,True
+2014-07-05,Netherlands,Costa Rica,0,0,FIFA World Cup,Salvador,Brazil,True
+2014-07-08,Brazil,Germany,1,7,FIFA World Cup,Belo Horizonte,Brazil,False
+2014-07-09,Netherlands,Argentina,0,0,FIFA World Cup,São Paulo,Brazil,True
+2014-07-12,Brazil,Netherlands,0,3,FIFA World Cup,Brasília,Brazil,False
+2014-07-13,Germany,Argentina,1,0,FIFA World Cup,Rio de Janeiro,Brazil,True
+2015-06-11,Chile,Ecuador,2,0,Copa América,Santiago,Chile,False
+2015-06-12,Mexico,Bolivia,0,0,Copa América,Viña del Mar,Chile,True
+2015-06-13,Argentina,Paraguay,2,2,Copa América,La Serena,Chile,True
+2015-06-13,Uruguay,Jamaica,1,0,Copa América,Antofagasta,Chile,True
+2015-06-14,Brazil,Peru,2,1,Copa América,Temuco,Chile,True
+2015-06-14,Colombia,Venezuela,0,1,Copa América,Rancagua,Chile,True
+2015-06-15,Chile,Mexico,3,3,Copa América,Santiago,Chile,False
+2015-06-15,Ecuador,Bolivia,2,3,Copa América,Valparaíso,Chile,True
+2015-06-16,Argentina,Uruguay,1,0,Copa América,La Serena,Chile,True
+2015-06-16,Paraguay,Jamaica,1,0,Copa América,Antofagasta,Chile,True
+2015-06-17,Brazil,Colombia,0,1,Copa América,Santiago,Chile,True
+2015-06-18,Peru,Venezuela,1,0,Copa América,Valparaíso,Chile,True
+2015-06-19,Chile,Bolivia,5,0,Copa América,Santiago,Chile,False
+2015-06-19,Mexico,Ecuador,1,2,Copa América,Rancagua,Chile,True
+2015-06-20,Argentina,Jamaica,1,0,Copa América,Viña del Mar,Chile,True
+2015-06-20,Uruguay,Paraguay,1,1,Copa América,La Serena,Chile,True
+2015-06-21,Brazil,Venezuela,2,1,Copa América,Santiago,Chile,True
+2015-06-21,Colombia,Peru,0,0,Copa América,Temuco,Chile,True
+2015-06-24,Chile,Uruguay,1,0,Copa América,Santiago,Chile,False
+2015-06-25,Bolivia,Peru,1,3,Copa América,Temuco,Chile,True
+2015-06-26,Argentina,Colombia,0,0,Copa América,Viña del Mar,Chile,True
+2015-06-27,Brazil,Paraguay,1,1,Copa América,Concepción,Chile,True
+2015-06-29,Chile,Peru,2,1,Copa América,Santiago,Chile,False
+2015-06-30,Argentina,Paraguay,6,1,Copa América,Concepción,Chile,True
+2015-07-03,Peru,Paraguay,2,0,Copa América,Concepción,Chile,True
+2015-07-04,Chile,Argentina,0,0,Copa América,Santiago,Chile,False
+2016-06-03,United States,Colombia,0,2,Copa América,Santa Clara,United States,False
+2016-06-04,Brazil,Ecuador,0,0,Copa América,Pasadena,United States,True
+2016-06-04,Costa Rica,Paraguay,0,0,Copa América,Orlando,United States,True
+2016-06-04,Haiti,Peru,0,1,Copa América,Seattle,United States,True
+2016-06-05,Jamaica,Venezuela,0,1,Copa América,Chicago,United States,True
+2016-06-05,Mexico,Uruguay,3,1,Copa América,Glendale,United States,True
+2016-06-06,Argentina,Chile,2,1,Copa América,Santa Clara,United States,True
+2016-06-06,Panama,Bolivia,2,1,Copa América,Orlando,United States,True
+2016-06-07,Colombia,Paraguay,2,1,Copa América,Pasadena,United States,True
+2016-06-07,United States,Costa Rica,4,0,Copa América,Chicago,United States,False
+2016-06-08,Brazil,Haiti,7,1,Copa América,Orlando,United States,True
+2016-06-08,Ecuador,Peru,2,2,Copa América,Glendale,United States,True
+2016-06-09,Mexico,Jamaica,2,0,Copa América,Pasadena,United States,True
+2016-06-09,Uruguay,Venezuela,0,1,Copa América,Philadelphia,United States,True
+2016-06-10,Argentina,Panama,5,0,Copa América,Chicago,United States,True
+2016-06-10,Chile,Bolivia,2,1,Copa América,Foxborough,United States,True
+2016-06-10,France,Romania,2,1,UEFA Euro,Saint-Denis,France,False
+2016-06-11,Albania,Switzerland,0,1,UEFA Euro,Lens,France,True
+2016-06-11,Colombia,Costa Rica,2,3,Copa América,Houston,United States,True
+2016-06-11,England,Russia,1,1,UEFA Euro,Marseille,France,True
+2016-06-11,United States,Paraguay,1,0,Copa América,Philadelphia,United States,False
+2016-06-11,Wales,Slovakia,2,1,UEFA Euro,Bordeaux,France,True
+2016-06-12,Brazil,Peru,0,1,Copa América,Foxborough,United States,True
+2016-06-12,Ecuador,Haiti,4,0,Copa América,East Rutherford,United States,True
+2016-06-12,Germany,Ukraine,2,0,UEFA Euro,Villeneuve-d'Ascq,France,True
+2016-06-12,Poland,Northern Ireland,1,0,UEFA Euro,Nice,France,True
+2016-06-12,Turkey,Croatia,0,1,UEFA Euro,Paris,France,True
+2016-06-13,Belgium,Italy,0,2,UEFA Euro,Lyon,France,True
+2016-06-13,Republic of Ireland,Sweden,1,1,UEFA Euro,Saint-Denis,France,True
+2016-06-13,Mexico,Venezuela,1,1,Copa América,Houston,United States,True
+2016-06-13,Spain,Czech Republic,1,0,UEFA Euro,Toulouse,France,True
+2016-06-13,Uruguay,Jamaica,3,0,Copa América,Santa Clara,United States,True
+2016-06-14,Argentina,Bolivia,3,0,Copa América,Seattle,United States,True
+2016-06-14,Austria,Hungary,0,2,UEFA Euro,Bordeaux,France,True
+2016-06-14,Chile,Panama,4,2,Copa América,Philadelphia,United States,True
+2016-06-14,Portugal,Iceland,1,1,UEFA Euro,Saint-Étienne,France,True
+2016-06-15,France,Albania,2,0,UEFA Euro,Marseille,France,False
+2016-06-15,Romania,Switzerland,1,1,UEFA Euro,Paris,France,True
+2016-06-15,Russia,Slovakia,1,2,UEFA Euro,Villeneuve-d'Ascq,France,True
+2016-06-16,England,Wales,2,1,UEFA Euro,Lens,France,True
+2016-06-16,Germany,Poland,0,0,UEFA Euro,Saint-Denis,France,True
+2016-06-16,Ukraine,Northern Ireland,0,2,UEFA Euro,Lyon,France,True
+2016-06-16,United States,Ecuador,2,1,Copa América,Seattle,United States,False
+2016-06-17,Czech Republic,Croatia,2,2,UEFA Euro,Saint-Étienne,France,True
+2016-06-17,Italy,Sweden,1,0,UEFA Euro,Toulouse,France,True
+2016-06-17,Peru,Colombia,0,0,Copa América,East Rutherford,United States,True
+2016-06-17,Spain,Turkey,3,0,UEFA Euro,Nice,France,True
+2016-06-18,Argentina,Venezuela,4,1,Copa América,Foxborough,United States,True
+2016-06-18,Belgium,Republic of Ireland,3,0,UEFA Euro,Bordeaux,France,True
+2016-06-18,Iceland,Hungary,1,1,UEFA Euro,Marseille,France,True
+2016-06-18,Mexico,Chile,0,7,Copa América,Santa Clara,United States,True
+2016-06-18,Portugal,Austria,0,0,UEFA Euro,Lyon,France,True
+2016-06-19,France,Switzerland,0,0,UEFA Euro,Villeneuve-d'Ascq,France,False
+2016-06-19,Romania,Albania,0,1,UEFA Euro,Lyon,France,True
+2016-06-20,Russia,Wales,0,3,UEFA Euro,Toulouse,France,True
+2016-06-20,Slovakia,England,0,0,UEFA Euro,Saint-Étienne,France,True
+2016-06-21,Croatia,Spain,2,1,UEFA Euro,Bordeaux,France,True
+2016-06-21,Czech Republic,Turkey,0,2,UEFA Euro,Lens,France,True
+2016-06-21,Northern Ireland,Germany,0,1,UEFA Euro,Paris,France,True
+2016-06-21,Ukraine,Poland,0,1,UEFA Euro,Marseille,France,True
+2016-06-21,United States,Argentina,0,4,Copa América,Houston,United States,False
+2016-06-22,Colombia,Chile,0,2,Copa América,Chicago,United States,True
+2016-06-22,Hungary,Portugal,3,3,UEFA Euro,Lyon,France,True
+2016-06-22,Iceland,Austria,2,1,UEFA Euro,Saint-Denis,France,True
+2016-06-22,Italy,Republic of Ireland,0,1,UEFA Euro,Villeneuve-d'Ascq,France,True
+2016-06-22,Sweden,Belgium,0,1,UEFA Euro,Nice,France,True
+2016-06-25,Croatia,Portugal,0,1,UEFA Euro,Lens,France,True
+2016-06-25,Switzerland,Poland,1,1,UEFA Euro,Saint-Étienne,France,True
+2016-06-25,United States,Colombia,0,1,Copa América,Glendale,United States,False
+2016-06-25,Wales,Northern Ireland,1,0,UEFA Euro,Paris,France,True
+2016-06-26,Argentina,Chile,0,0,Copa América,East Rutherford,United States,True
+2016-06-26,France,Republic of Ireland,2,1,UEFA Euro,Lyon,France,False
+2016-06-26,Germany,Slovakia,3,0,UEFA Euro,Villeneuve-d'Ascq,France,True
+2016-06-26,Hungary,Belgium,0,4,UEFA Euro,Toulouse,France,True
+2016-06-27,England,Iceland,1,2,UEFA Euro,Nice,France,True
+2016-06-27,Italy,Spain,2,0,UEFA Euro,Saint-Denis,France,True
+2016-06-30,Poland,Portugal,1,1,UEFA Euro,Marseille,France,True
+2016-07-01,Wales,Belgium,3,1,UEFA Euro,Villeneuve-d'Ascq,France,True
+2016-07-02,Germany,Italy,1,1,UEFA Euro,Bordeaux,France,True
+2016-07-03,France,Iceland,5,2,UEFA Euro,Saint-Denis,France,False
+2016-07-06,Portugal,Wales,2,0,UEFA Euro,Lyon,France,True
+2016-07-07,France,Germany,2,0,UEFA Euro,Marseille,France,False
+2016-07-10,France,Portugal,0,1,UEFA Euro,Saint-Denis,France,False
+2018-06-14,Russia,Saudi Arabia,5,0,FIFA World Cup,Moscow,Russia,False
+2018-06-15,Egypt,Uruguay,0,1,FIFA World Cup,Ekaterinburg,Russia,True
+2018-06-15,Morocco,Iran,0,1,FIFA World Cup,Saint Petersburg,Russia,True
+2018-06-15,Portugal,Spain,3,3,FIFA World Cup,Sochi,Russia,True
+2018-06-16,France,Australia,2,1,FIFA World Cup,Kazan,Russia,True
+2018-06-16,Argentina,Iceland,1,1,FIFA World Cup,Moscow,Russia,True
+2018-06-16,Peru,Denmark,0,1,FIFA World Cup,Saransk,Russia,True
+2018-06-16,Croatia,Nigeria,2,0,FIFA World Cup,Kaliningrad,Russia,True
+2018-06-17,Costa Rica,Serbia,0,1,FIFA World Cup,Samara,Russia,True
+2018-06-17,Germany,Mexico,0,1,FIFA World Cup,Moscow,Russia,True
+2018-06-17,Brazil,Switzerland,1,1,FIFA World Cup,Rostov-on-Don,Russia,True
+2018-06-18,Sweden,South Korea,1,0,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-06-18,Belgium,Panama,3,0,FIFA World Cup,Sochi,Russia,True
+2018-06-18,Tunisia,England,1,2,FIFA World Cup,Volgograd,Russia,True
+2018-06-19,Colombia,Japan,1,2,FIFA World Cup,Saransk,Russia,True
+2018-06-19,Poland,Senegal,1,2,FIFA World Cup,Moscow,Russia,True
+2018-06-19,Russia,Egypt,3,1,FIFA World Cup,Saint Petersburg,Russia,False
+2018-06-20,Portugal,Morocco,1,0,FIFA World Cup,Moscow,Russia,True
+2018-06-20,Uruguay,Saudi Arabia,1,0,FIFA World Cup,Rostov-on-Don,Russia,True
+2018-06-20,Iran,Spain,0,1,FIFA World Cup,Kazan,Russia,True
+2018-06-21,Denmark,Australia,1,1,FIFA World Cup,Samara,Russia,True
+2018-06-21,France,Peru,1,0,FIFA World Cup,Ekaterinburg,Russia,True
+2018-06-21,Argentina,Croatia,0,3,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-06-22,Brazil,Costa Rica,2,0,FIFA World Cup,Saint Petersburg,Russia,True
+2018-06-22,Nigeria,Iceland,2,0,FIFA World Cup,Volgograd,Russia,True
+2018-06-22,Serbia,Switzerland,1,2,FIFA World Cup,Kaliningrad,Russia,True
+2018-06-23,Belgium,Tunisia,5,2,FIFA World Cup,Moscow,Russia,True
+2018-06-23,South Korea,Mexico,1,2,FIFA World Cup,Rostov-on-Don,Russia,True
+2018-06-23,Germany,Sweden,2,1,FIFA World Cup,Sochi,Russia,True
+2018-06-24,England,Panama,6,1,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-06-24,Japan,Senegal,2,2,FIFA World Cup,Ekaterinburg,Russia,True
+2018-06-24,Poland,Colombia,0,3,FIFA World Cup,Kazan,Russia,True
+2018-06-25,Russia,Uruguay,0,3,FIFA World Cup,Samara,Russia,False
+2018-06-25,Saudi Arabia,Egypt,2,1,FIFA World Cup,Volgograd,Russia,True
+2018-06-25,Spain,Morocco,2,2,FIFA World Cup,Kaliningrad,Russia,True
+2018-06-25,Iran,Portugal,1,1,FIFA World Cup,Saransk,Russia,True
+2018-06-26,Australia,Peru,0,2,FIFA World Cup,Sochi,Russia,True
+2018-06-26,Denmark,France,0,0,FIFA World Cup,Moscow,Russia,True
+2018-06-26,Nigeria,Argentina,1,2,FIFA World Cup,Saint Petersburg,Russia,True
+2018-06-26,Iceland,Croatia,1,2,FIFA World Cup,Rostov-on-Don,Russia,True
+2018-06-27,South Korea,Germany,2,0,FIFA World Cup,Kazan,Russia,True
+2018-06-27,Mexico,Sweden,0,3,FIFA World Cup,Ekaterinburg,Russia,True
+2018-06-27,Serbia,Brazil,0,2,FIFA World Cup,Moscow,Russia,True
+2018-06-27,Switzerland,Costa Rica,2,2,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-06-28,Japan,Poland,0,1,FIFA World Cup,Volgograd,Russia,True
+2018-06-28,Senegal,Colombia,0,1,FIFA World Cup,Samara,Russia,True
+2018-06-28,Panama,Tunisia,1,2,FIFA World Cup,Saransk,Russia,True
+2018-06-28,England,Belgium,0,1,FIFA World Cup,Kaliningrad,Russia,True
+2018-06-30,France,Argentina,4,3,FIFA World Cup,Kazan,Russia,True
+2018-06-30,Uruguay,Portugal,2,1,FIFA World Cup,Sochi,Russia,True
+2018-07-01,Russia,Spain,1,1,FIFA World Cup,Moscow,Russia,False
+2018-07-01,Croatia,Denmark,1,1,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-07-02,Brazil,Mexico,2,0,FIFA World Cup,Samara,Russia,True
+2018-07-02,Belgium,Japan,3,2,FIFA World Cup,Rostov-on-Don,Russia,True
+2018-07-03,Sweden,Switzerland,1,0,FIFA World Cup,Saint Petersburg,Russia,True
+2018-07-03,Colombia,England,1,1,FIFA World Cup,Moscow,Russia,True
+2018-07-06,Uruguay,France,0,2,FIFA World Cup,Nizhny Novgorod,Russia,True
+2018-07-06,Brazil,Belgium,1,2,FIFA World Cup,Kazan,Russia,True
+2018-07-07,Sweden,England,0,2,FIFA World Cup,Samara,Russia,True
+2018-07-07,Russia,Croatia,2,2,FIFA World Cup,Sochi,Russia,False
+2018-07-10,France,Belgium,1,0,FIFA World Cup,Saint Petersburg,Russia,True
+2018-07-11,Croatia,England,2,1,FIFA World Cup,Moscow,Russia,True
+2018-07-14,Belgium,England,2,0,FIFA World Cup,Saint Petersburg,Russia,True
+2018-07-15,France,Croatia,4,2,FIFA World Cup,Moscow,Russia,True
+2019-06-14,Brazil,Bolivia,3,0,Copa América,São Paulo,Brazil,False
+2019-06-15,Venezuela,Peru,0,0,Copa América,Porto Alegre,Brazil,True
+2019-06-15,Argentina,Colombia,0,2,Copa América,Salvador,Brazil,True
+2019-06-16,Paraguay,Qatar,2,2,Copa América,Rio de Janeiro,Brazil,True
+2019-06-16,Uruguay,Ecuador,4,0,Copa América,Belo Horizonte,Brazil,True
+2019-06-17,Japan,Chile,0,4,Copa América,São Paulo,Brazil,True
+2019-06-18,Bolivia,Peru,1,3,Copa América,Rio de Janeiro,Brazil,True
+2019-06-18,Brazil,Venezuela,0,0,Copa América,Salvador,Brazil,False
+2019-06-19,Colombia,Qatar,1,0,Copa América,São Paulo,Brazil,True
+2019-06-19,Argentina,Paraguay,1,1,Copa América,Belo Horizonte,Brazil,True
+2019-06-20,Uruguay,Japan,2,2,Copa América,Porto Alegre,Brazil,True
+2019-06-21,Ecuador,Chile,1,2,Copa América,Salvador,Brazil,True
+2019-06-22,Bolivia,Venezuela,1,3,Copa América,Belo Horizonte,Brazil,True
+2019-06-22,Brazil,Peru,5,0,Copa América,São Paulo,Brazil,False
+2019-06-23,Colombia,Paraguay,1,0,Copa América,Salvador,Brazil,True
+2019-06-23,Qatar,Argentina,0,2,Copa América,Porto Alegre,Brazil,True
+2019-06-24,Chile,Uruguay,0,1,Copa América,Rio de Janeiro,Brazil,True
+2019-06-24,Ecuador,Japan,1,1,Copa América,Belo Horizonte,Brazil,True
+2019-06-27,Brazil,Paraguay,0,0,Copa América,Porto Alegre,Brazil,False
+2019-06-28,Colombia,Chile,0,0,Copa América,São Paulo,Brazil,True
+2019-06-28,Venezuela,Argentina,0,2,Copa América,Rio de Janeiro,Brazil,True
+2019-06-29,Uruguay,Peru,0,0,Copa América,Salvador,Brazil,True
+2019-07-02,Brazil,Argentina,2,0,Copa América,Belo Horizonte,Brazil,False
+2019-07-03,Chile,Peru,0,3,Copa América,Porto Alegre,Brazil,True
+2019-07-06,Argentina,Chile,2,1,Copa América,São Paulo,Brazil,True
+2019-07-07,Brazil,Peru,3,1,Copa América,Rio de Janeiro,Brazil,False
+2021-06-11,Italy,Turkey,3,0,UEFA Euro,Rome,Italy,False
+2021-06-12,Wales,Switzerland,1,1,UEFA Euro,Cardiff,Wales,False
+2021-06-12,Denmark,Finland,0,1,UEFA Euro,Copenhagen,Denmark,False
+2021-06-12,Russia,Belgium,0,3,UEFA Euro,Saint Petersburg,Russia,False
+2021-06-13,Austria,North Macedonia,3,1,UEFA Euro,Bucharest,Romania,True
+2021-06-13,Netherlands,Ukraine,3,2,UEFA Euro,Amsterdam,Netherlands,False
+2021-06-13,England,Croatia,1,0,UEFA Euro,London,England,False
+2021-06-13,Brazil,Venezuela,3,0,Copa América,Brasília,Brazil,False
+2021-06-13,Colombia,Ecuador,1,0,Copa América,Cuiabá,Brazil,True
+2021-06-14,Scotland,Czech Republic,0,2,UEFA Euro,Glasgow,Scotland,False
+2021-06-14,Poland,Slovakia,1,2,UEFA Euro,Saint Petersburg,Russia,True
+2021-06-14,Spain,Sweden,0,0,UEFA Euro,Seville,Spain,False
+2021-06-14,Argentina,Chile,1,1,Copa América,Rio de Janeiro,Brazil,True
+2021-06-14,Paraguay,Bolivia,3,1,Copa América,Goiânia,Brazil,True
+2021-06-15,Hungary,Portugal,0,3,UEFA Euro,Budapest,Hungary,False
+2021-06-15,Germany,France,0,1,UEFA Euro,Munich,Germany,False
+2021-06-16,Turkey,Wales,0,2,UEFA Euro,Baku,Azerbaijan,True
+2021-06-16,Italy,Switzerland,3,0,UEFA Euro,Rome,Italy,False
+2021-06-16,Russia,Finland,1,0,UEFA Euro,Saint Petersburg,Russia,False
+2021-06-17,Denmark,Belgium,1,2,UEFA Euro,Copenhagen,Denmark,False
+2021-06-17,Ukraine,North Macedonia,2,1,UEFA Euro,Bucharest,Romania,True
+2021-06-17,Netherlands,Austria,2,0,UEFA Euro,Amsterdam,Netherlands,False
+2021-06-17,Colombia,Venezuela,0,0,Copa América,Goiânia,Brazil,True
+2021-06-17,Brazil,Peru,4,0,Copa América,Rio de Janeiro,Brazil,False
+2021-06-18,Croatia,Czech Republic,1,1,UEFA Euro,Glasgow,Scotland,True
+2021-06-18,England,Scotland,0,0,UEFA Euro,London,England,False
+2021-06-18,Sweden,Slovakia,1,0,UEFA Euro,Saint Petersburg,Russia,True
+2021-06-18,Chile,Bolivia,1,0,Copa América,Cuiabá,Brazil,True
+2021-06-18,Argentina,Uruguay,1,0,Copa América,Brasília,Brazil,True
+2021-06-19,Spain,Poland,1,1,UEFA Euro,Seville,Spain,False
+2021-06-19,Hungary,France,1,1,UEFA Euro,Budapest,Hungary,False
+2021-06-19,Germany,Portugal,4,2,UEFA Euro,Munich,Germany,False
+2021-06-20,Italy,Wales,1,0,UEFA Euro,Rome,Italy,False
+2021-06-20,Switzerland,Turkey,3,1,UEFA Euro,Baku,Azerbaijan,True
+2021-06-20,Venezuela,Ecuador,2,2,Copa América,Rio de Janeiro,Brazil,True
+2021-06-20,Colombia,Peru,1,2,Copa América,Goiânia,Brazil,True
+2021-06-21,Denmark,Russia,4,1,UEFA Euro,Copenhagen,Denmark,False
+2021-06-21,Finland,Belgium,0,2,UEFA Euro,Saint Petersburg,Russia,True
+2021-06-21,Netherlands,North Macedonia,3,0,UEFA Euro,Amsterdam,Netherlands,False
+2021-06-21,Ukraine,Austria,0,1,UEFA Euro,Bucharest,Romania,True
+2021-06-21,Uruguay,Chile,1,1,Copa América,Cuiabá,Brazil,True
+2021-06-21,Argentina,Paraguay,1,0,Copa América,Brasília,Brazil,True
+2021-06-22,Scotland,Croatia,1,3,UEFA Euro,Glasgow,Scotland,False
+2021-06-22,England,Czech Republic,1,0,UEFA Euro,London,England,False
+2021-06-23,Spain,Slovakia,5,0,UEFA Euro,Seville,Spain,False
+2021-06-23,Sweden,Poland,3,2,UEFA Euro,Saint Petersburg,Russia,True
+2021-06-23,Germany,Hungary,2,2,UEFA Euro,Munich,Germany,False
+2021-06-23,Portugal,France,2,2,UEFA Euro,Budapest,Hungary,True
+2021-06-23,Ecuador,Peru,2,2,Copa América,Goiânia,Brazil,True
+2021-06-23,Brazil,Colombia,2,1,Copa América,Rio de Janeiro,Brazil,False
+2021-06-24,Bolivia,Uruguay,0,2,Copa América,Cuiabá,Brazil,True
+2021-06-24,Chile,Paraguay,0,2,Copa América,Brasília,Brazil,True
+2021-06-26,Italy,Austria,2,1,UEFA Euro,London,England,True
+2021-06-26,Wales,Denmark,0,4,UEFA Euro,Amsterdam,Netherlands,True
+2021-06-27,Netherlands,Czech Republic,0,2,UEFA Euro,Budapest,Hungary,True
+2021-06-27,Belgium,Portugal,1,0,UEFA Euro,Seville,Spain,True
+2021-06-27,Brazil,Ecuador,1,1,Copa América,Goiânia,Brazil,False
+2021-06-27,Venezuela,Peru,0,1,Copa América,Brasília,Brazil,True
+2021-06-28,Croatia,Spain,3,5,UEFA Euro,Copenhagen,Denmark,True
+2021-06-28,France,Switzerland,3,3,UEFA Euro,Bucharest,Romania,True
+2021-06-28,Argentina,Bolivia,4,1,Copa América,Cuiabá,Brazil,True
+2021-06-28,Uruguay,Paraguay,1,0,Copa América,Rio de Janeiro,Brazil,True
+2021-06-29,England,Germany,2,0,UEFA Euro,London,England,False
+2021-06-29,Sweden,Ukraine,1,2,UEFA Euro,Glasgow,Scotland,True
+2021-07-02,Switzerland,Spain,1,1,UEFA Euro,Saint Petersburg,Russia,True
+2021-07-02,Belgium,Italy,1,2,UEFA Euro,Munich,Germany,True
+2021-07-02,Peru,Paraguay,3,3,Copa América,Goiânia,Brazil,True
+2021-07-02,Brazil,Chile,1,0,Copa América,Rio de Janeiro,Brazil,False
+2021-07-03,Czech Republic,Denmark,1,2,UEFA Euro,Baku,Azerbaijan,True
+2021-07-03,Ukraine,England,0,4,UEFA Euro,Rome,Italy,True
+2021-07-03,Uruguay,Colombia,0,0,Copa América,Brasília,Brazil,True
+2021-07-03,Argentina,Ecuador,3,0,Copa América,Goiânia,Brazil,True
+2021-07-05,Brazil,Peru,1,0,Copa América,Rio de Janeiro,Brazil,False
+2021-07-06,Argentina,Colombia,1,1,Copa América,Brasília,Brazil,True
+2021-07-06,Italy,Spain,1,1,UEFA Euro,London,England,True
+2021-07-07,England,Denmark,2,1,UEFA Euro,London,England,False
+2021-07-09,Peru,Colombia,2,3,Copa América,Brasília,Brazil,True
+2021-07-10,Brazil,Argentina,0,1,Copa América,Rio de Janeiro,Brazil,False
+2021-07-11,England,Italy,1,1,UEFA Euro,London,England,False
+2022-11-20,Qatar,Ecuador,0,2,FIFA World Cup,Al Khor,Qatar,False
+2022-11-21,Senegal,Netherlands,0,2,FIFA World Cup,Doha,Qatar,True
+2022-11-21,England,Iran,6,2,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-21,United States,Wales,1,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-22,Argentina,Saudi Arabia,1,2,FIFA World Cup,Lusail,Qatar,True
+2022-11-22,Mexico,Poland,0,0,FIFA World Cup,Doha,Qatar,True
+2022-11-22,Denmark,Tunisia,0,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-22,France,Australia,4,1,FIFA World Cup,Al Wakrah,Qatar,True
+2022-11-23,Germany,Japan,1,2,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-23,Spain,Costa Rica,7,0,FIFA World Cup,Doha,Qatar,True
+2022-11-23,Morocco,Croatia,0,0,FIFA World Cup,Al Khor,Qatar,True
+2022-11-23,Belgium,Canada,1,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-24,Switzerland,Cameroon,1,0,FIFA World Cup,Al Wakrah,Qatar,True
+2022-11-24,Brazil,Serbia,2,0,FIFA World Cup,Lusail,Qatar,True
+2022-11-24,Uruguay,South Korea,0,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-24,Portugal,Ghana,3,2,FIFA World Cup,Doha,Qatar,True
+2022-11-25,Qatar,Senegal,1,3,FIFA World Cup,Doha,Qatar,False
+2022-11-25,Netherlands,Ecuador,1,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-25,Wales,Iran,0,2,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-25,England,United States,0,0,FIFA World Cup,Al Khor,Qatar,True
+2022-11-26,Poland,Saudi Arabia,2,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-26,Argentina,Mexico,2,0,FIFA World Cup,Lusail,Qatar,True
+2022-11-26,Tunisia,Australia,0,1,FIFA World Cup,Al Wakrah,Qatar,True
+2022-11-26,France,Denmark,2,1,FIFA World Cup,Doha,Qatar,True
+2022-11-27,Japan,Costa Rica,0,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-27,Spain,Germany,1,1,FIFA World Cup,Al Khor,Qatar,True
+2022-11-27,Belgium,Morocco,0,2,FIFA World Cup,Doha,Qatar,True
+2022-11-27,Croatia,Canada,4,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-28,Cameroon,Serbia,3,3,FIFA World Cup,Al Wakrah,Qatar,True
+2022-11-28,Brazil,Switzerland,1,0,FIFA World Cup,Doha,Qatar,True
+2022-11-28,South Korea,Ghana,2,3,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-28,Portugal,Uruguay,2,0,FIFA World Cup,Lusail,Qatar,True
+2022-11-29,Ecuador,Senegal,1,2,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-29,Qatar,Netherlands,0,2,FIFA World Cup,Al Khor,Qatar,False
+2022-11-29,Wales,England,0,3,FIFA World Cup,Al Rayyan,Qatar,True
+2022-11-29,Iran,United States,0,1,FIFA World Cup,Doha,Qatar,True
+2022-11-30,Poland,Argentina,0,2,FIFA World Cup,Doha,Qatar,True
+2022-11-30,Saudi Arabia,Mexico,1,2,FIFA World Cup,Lusail,Qatar,True
+2022-11-30,Australia,Denmark,1,0,FIFA World Cup,Al Wakrah,Qatar,True
+2022-11-30,Tunisia,France,1,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-01,Japan,Spain,2,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-01,Costa Rica,Germany,2,4,FIFA World Cup,Al Khor,Qatar,True
+2022-12-01,Croatia,Belgium,0,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-01,Canada,Morocco,1,2,FIFA World Cup,Doha,Qatar,True
+2022-12-02,Serbia,Switzerland,2,3,FIFA World Cup,Doha,Qatar,True
+2022-12-02,Cameroon,Brazil,1,0,FIFA World Cup,Lusail,Qatar,True
+2022-12-02,Ghana,Uruguay,0,2,FIFA World Cup,Al Wakrah,Qatar,True
+2022-12-02,South Korea,Portugal,2,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-03,Netherlands,United States,3,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-03,Argentina,Australia,2,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-04,France,Poland,3,1,FIFA World Cup,Doha,Qatar,True
+2022-12-04,England,Senegal,3,0,FIFA World Cup,Al Khor,Qatar,True
+2022-12-05,Japan,Croatia,1,1,FIFA World Cup,Al Wakrah,Qatar,True
+2022-12-05,Brazil,South Korea,4,1,FIFA World Cup,Doha,Qatar,True
+2022-12-06,Morocco,Spain,0,0,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-06,Portugal,Switzerland,6,1,FIFA World Cup,Lusail,Qatar,True
+2022-12-09,Croatia,Brazil,1,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-09,Netherlands,Argentina,2,2,FIFA World Cup,Lusail,Qatar,True
+2022-12-10,Morocco,Portugal,1,0,FIFA World Cup,Doha,Qatar,True
+2022-12-10,England,France,1,2,FIFA World Cup,Al Khor,Qatar,True
+2022-12-13,Argentina,Croatia,3,0,FIFA World Cup,Lusail,Qatar,True
+2022-12-14,France,Morocco,2,0,FIFA World Cup,Al Khor,Qatar,True
+2022-12-17,Croatia,Morocco,2,1,FIFA World Cup,Al Rayyan,Qatar,True
+2022-12-18,Argentina,France,3,3,FIFA World Cup,Lusail,Qatar,True
+2024-06-14,Germany,Scotland,5,1,UEFA Euro,Munich,Germany,False
+2024-06-15,Hungary,Switzerland,1,3,UEFA Euro,Cologne,Germany,True
+2024-06-15,Spain,Croatia,3,0,UEFA Euro,Berlin,Germany,True
+2024-06-15,Italy,Albania,2,1,UEFA Euro,Dortmund,Germany,True
+2024-06-16,Slovenia,Denmark,1,1,UEFA Euro,Stuttgart,Germany,True
+2024-06-16,Serbia,England,0,1,UEFA Euro,Gelsenkirchen,Germany,True
+2024-06-16,Poland,Netherlands,1,2,UEFA Euro,Hamburg,Germany,True
+2024-06-17,Austria,France,0,1,UEFA Euro,Düsseldorf,Germany,True
+2024-06-17,Romania,Ukraine,3,0,UEFA Euro,Munich,Germany,True
+2024-06-17,Belgium,Slovakia,0,1,UEFA Euro,Frankfurt,Germany,True
+2024-06-18,Turkey,Georgia,3,1,UEFA Euro,Dortmund,Germany,True
+2024-06-18,Portugal,Czech Republic,2,1,UEFA Euro,Leipzig,Germany,True
+2024-06-19,Germany,Hungary,2,0,UEFA Euro,Stuttgart,Germany,False
+2024-06-19,Scotland,Switzerland,1,1,UEFA Euro,Cologne,Germany,True
+2024-06-19,Croatia,Albania,2,2,UEFA Euro,Hamburg,Germany,True
+2024-06-20,Spain,Italy,1,0,UEFA Euro,Gelsenkirchen,Germany,True
+2024-06-20,Slovenia,Serbia,1,1,UEFA Euro,Munich,Germany,True
+2024-06-20,Denmark,England,1,1,UEFA Euro,Frankfurt,Germany,True
+2024-06-20,Argentina,Canada,2,0,Copa América,Atlanta,United States,True
+2024-06-21,Poland,Austria,1,3,UEFA Euro,Berlin,Germany,True
+2024-06-21,Netherlands,France,0,0,UEFA Euro,Leipzig,Germany,True
+2024-06-21,Slovakia,Ukraine,1,2,UEFA Euro,Düsseldorf,Germany,True
+2024-06-21,Peru,Chile,0,0,Copa América,Arlington,United States,True
+2024-06-22,Belgium,Romania,2,0,UEFA Euro,Cologne,Germany,True
+2024-06-22,Georgia,Czech Republic,1,1,UEFA Euro,Hamburg,Germany,True
+2024-06-22,Turkey,Portugal,0,3,UEFA Euro,Dortmund,Germany,True
+2024-06-22,Ecuador,Venezuela,1,2,Copa América,Santa Clara,United States,True
+2024-06-22,Mexico,Jamaica,1,0,Copa América,Houston,United States,True
+2024-06-23,Germany,Switzerland,1,1,UEFA Euro,Frankfurt,Germany,False
+2024-06-23,Scotland,Hungary,0,1,UEFA Euro,Stuttgart,Germany,True
+2024-06-23,United States,Bolivia,2,0,Copa América,Arlington,United States,False
+2024-06-23,Uruguay,Panama,3,1,Copa América,Miami Gardens,United States,True
+2024-06-24,Albania,Spain,0,1,UEFA Euro,Düsseldorf,Germany,True
+2024-06-24,Croatia,Italy,1,1,UEFA Euro,Leipzig,Germany,True
+2024-06-24,Colombia,Paraguay,2,1,Copa América,Houston,United States,True
+2024-06-24,Brazil,Costa Rica,0,0,Copa América,Inglewood,United States,True
+2024-06-25,England,Slovenia,0,0,UEFA Euro,Cologne,Germany,True
+2024-06-25,Denmark,Serbia,0,0,UEFA Euro,Munich,Germany,True
+2024-06-25,Netherlands,Austria,2,3,UEFA Euro,Berlin,Germany,True
+2024-06-25,France,Poland,1,1,UEFA Euro,Dortmund,Germany,True
+2024-06-25,Peru,Canada,0,1,Copa América,Kansas City,United States,True
+2024-06-25,Chile,Argentina,0,1,Copa América,East Rutherford,United States,True
+2024-06-26,Slovakia,Romania,1,1,UEFA Euro,Frankfurt,Germany,True
+2024-06-26,Ukraine,Belgium,0,0,UEFA Euro,Stuttgart,Germany,True
+2024-06-26,Georgia,Portugal,2,0,UEFA Euro,Gelsenkirchen,Germany,True
+2024-06-26,Czech Republic,Turkey,1,2,UEFA Euro,Hamburg,Germany,True
+2024-06-26,Ecuador,Jamaica,3,1,Copa América,Las Vegas,United States,True
+2024-06-26,Venezuela,Mexico,1,0,Copa América,Inglewood,United States,True
+2024-06-27,United States,Panama,1,2,Copa América,Atlanta,United States,False
+2024-06-27,Uruguay,Bolivia,5,0,Copa América,East Rutherford,United States,True
+2024-06-28,Colombia,Costa Rica,3,0,Copa América,Glendale,United States,True
+2024-06-28,Paraguay,Brazil,1,4,Copa América,Las Vegas,United States,True
+2024-06-29,Switzerland,Italy,2,0,UEFA Euro,Berlin,Germany,True
+2024-06-29,Germany,Denmark,2,0,UEFA Euro,Dortmund,Germany,False
+2024-06-29,Argentina,Peru,2,0,Copa América,Miami Gardens,United States,True
+2024-06-29,Canada,Chile,0,0,Copa América,Orlando,United States,True
+2024-06-30,England,Slovakia,2,1,UEFA Euro,Gelsenkirchen,Germany,True
+2024-06-30,Spain,Georgia,4,1,UEFA Euro,Cologne,Germany,True
+2024-06-30,Mexico,Ecuador,0,0,Copa América,Glendale,United States,True
+2024-06-30,Jamaica,Venezuela,0,3,Copa América,Austin,United States,True
+2024-07-01,France,Belgium,1,0,UEFA Euro,Düsseldorf,Germany,True
+2024-07-01,Portugal,Slovenia,0,0,UEFA Euro,Frankfurt,Germany,True
+2024-07-01,United States,Uruguay,0,1,Copa América,Kansas City,United States,False
+2024-07-01,Bolivia,Panama,1,3,Copa América,Orlando,United States,True
+2024-07-02,Romania,Netherlands,0,3,UEFA Euro,Munich,Germany,True
+2024-07-02,Austria,Turkey,1,2,UEFA Euro,Leipzig,Germany,True
+2024-07-02,Brazil,Colombia,1,1,Copa América,Santa Clara,United States,True
+2024-07-02,Costa Rica,Paraguay,2,1,Copa América,Austin,United States,True
+2024-07-04,Argentina,Ecuador,1,1,Copa América,Houston,United States,True
+2024-07-05,Germany,Spain,1,2,UEFA Euro,Stuttgart,Germany,False
+2024-07-05,Portugal,France,0,0,UEFA Euro,Hamburg,Germany,True
+2024-07-05,Venezuela,Canada,1,1,Copa América,Arlington,United States,True
+2024-07-06,England,Switzerland,1,1,UEFA Euro,Düsseldorf,Germany,True
+2024-07-06,Netherlands,Turkey,2,1,UEFA Euro,Berlin,Germany,True
+2024-07-06,Uruguay,Brazil,0,0,Copa América,Las Vegas,United States,True
+2024-07-06,Colombia,Panama,5,0,Copa América,Glendale,United States,True
+2024-07-09,Spain,France,2,1,UEFA Euro,Munich,Germany,True
+2024-07-09,Argentina,Canada,2,0,Copa América,East Rutherford,United States,True
+2024-07-10,Netherlands,England,1,2,UEFA Euro,Dortmund,Germany,True
+2024-07-10,Uruguay,Colombia,0,1,Copa América,Charlotte,United States,True
+2024-07-13,Canada,Uruguay,2,2,Copa América,Charlotte,United States,True
+2024-07-14,Spain,England,2,1,UEFA Euro,Berlin,Germany,True
+2024-07-14,Argentina,Colombia,1,0,Copa América,Miami Gardens,United States,True
+2026-06-11,Mexico,South Africa,2,0,FIFA World Cup,Mexico City,Mexico,False
+2026-06-11,South Korea,Czech Republic,2,1,FIFA World Cup,Zapopan,Mexico,True
+2026-06-12,Canada,Bosnia and Herzegovina,1,1,FIFA World Cup,Toronto,Canada,False
+2026-06-12,United States,Paraguay,4,1,FIFA World Cup,Inglewood,United States,False
+2026-06-13,Qatar,Switzerland,1,1,FIFA World Cup,Santa Clara,United States,True
+2026-06-13,Brazil,Morocco,1,1,FIFA World Cup,East Rutherford,United States,True
+2026-06-13,Haiti,Scotland,0,1,FIFA World Cup,Foxborough,United States,True
+2026-06-13,Australia,Turkey,2,0,FIFA World Cup,Vancouver,Canada,True
+2026-06-14,Germany,Curaçao,7,1,FIFA World Cup,Houston,United States,True
+2026-06-14,Ivory Coast,Ecuador,1,0,FIFA World Cup,Philadelphia,United States,True
+2026-06-14,Netherlands,Japan,2,2,FIFA World Cup,Arlington,United States,True
+2026-06-14,Sweden,Tunisia,5,1,FIFA World Cup,Guadalupe,Mexico,True
+2026-06-15,Belgium,Egypt,1,1,FIFA World Cup,Seattle,United States,True
+2026-06-15,Iran,New Zealand,2,2,FIFA World Cup,Inglewood,United States,True
+2026-06-15,Spain,Cape Verde,0,0,FIFA World Cup,Atlanta,United States,True
+2026-06-15,Saudi Arabia,Uruguay,1,1,FIFA World Cup,Miami Gardens,United States,True
+2026-06-16,France,Senegal,3,1,FIFA World Cup,East Rutherford,United States,True
+2026-06-16,Iraq,Norway,1,4,FIFA World Cup,Foxborough,United States,True
+2026-06-16,Argentina,Algeria,3,0,FIFA World Cup,Kansas City,United States,True
+2026-06-16,Austria,Jordan,3,1,FIFA World Cup,Santa Clara,United States,True
+2026-06-17,Portugal,DR Congo,1,1,FIFA World Cup,Houston,United States,True
+2026-06-17,Uzbekistan,Colombia,1,3,FIFA World Cup,Mexico City,Mexico,True
+2026-06-17,England,Croatia,4,2,FIFA World Cup,Arlington,United States,True
+2026-06-17,Ghana,Panama,1,0,FIFA World Cup,Toronto,Canada,True
+2026-06-18,Czech Republic,South Africa,1,1,FIFA World Cup,Atlanta,United States,True
+2026-06-18,Mexico,South Korea,1,0,FIFA World Cup,Zapopan,Mexico,False
+2026-06-18,Switzerland,Bosnia and Herzegovina,4,1,FIFA World Cup,Inglewood,United States,True
+2026-06-18,Canada,Qatar,6,0,FIFA World Cup,Vancouver,Canada,False
+2026-06-19,Scotland,Morocco,0,1,FIFA World Cup,Foxborough,United States,True
+2026-06-19,Brazil,Haiti,3,0,FIFA World Cup,Philadelphia,United States,True
+2026-06-19,United States,Australia,2,0,FIFA World Cup,Seattle,United States,False
+2026-06-19,Turkey,Paraguay,0,1,FIFA World Cup,Santa Clara,United States,True
+2026-06-20,Germany,Ivory Coast,2,1,FIFA World Cup,Toronto,Canada,True
+2026-06-20,Ecuador,Curaçao,0,0,FIFA World Cup,Kansas City,United States,True
+2026-06-20,Netherlands,Sweden,5,1,FIFA World Cup,Houston,United States,True
+2026-06-20,Tunisia,Japan,0,4,FIFA World Cup,Guadalupe,Mexico,True
+2026-06-21,Belgium,Iran,0,0,FIFA World Cup,Inglewood,United States,True
+2026-06-21,New Zealand,Egypt,1,3,FIFA World Cup,Vancouver,Canada,True
+2026-06-21,Spain,Saudi Arabia,4,0,FIFA World Cup,Atlanta,United States,True
+2026-06-21,Uruguay,Cape Verde,2,2,FIFA World Cup,Miami Gardens,United States,True
+2026-06-22,France,Iraq,3,0,FIFA World Cup,Philadelphia,United States,True
+2026-06-22,Norway,Senegal,3,2,FIFA World Cup,East Rutherford,United States,True
+2026-06-22,Argentina,Austria,2,0,FIFA World Cup,Arlington,United States,True
+2026-06-22,Jordan,Algeria,1,2,FIFA World Cup,Santa Clara,United States,True
+2026-06-23,Portugal,Uzbekistan,5,0,FIFA World Cup,Houston,United States,True
+2026-06-23,Colombia,DR Congo,1,0,FIFA World Cup,Zapopan,Mexico,True
+2026-06-23,England,Ghana,0,0,FIFA World Cup,Foxborough,United States,True
+2026-06-23,Panama,Croatia,0,1,FIFA World Cup,Toronto,Canada,True
+2026-06-24,Mexico,Czech Republic,3,0,FIFA World Cup,Mexico City,Mexico,False
+2026-06-24,South Africa,South Korea,1,0,FIFA World Cup,Guadalupe,Mexico,True
+2026-06-24,Canada,Switzerland,1,2,FIFA World Cup,Vancouver,Canada,False
+2026-06-24,Bosnia and Herzegovina,Qatar,3,1,FIFA World Cup,Seattle,United States,True
+2026-06-24,Scotland,Brazil,0,3,FIFA World Cup,Miami Gardens,United States,True
+2026-06-24,Morocco,Haiti,4,2,FIFA World Cup,Atlanta,United States,True
+2026-06-25,United States,Turkey,2,3,FIFA World Cup,Inglewood,United States,False
+2026-06-25,Paraguay,Australia,0,0,FIFA World Cup,Santa Clara,United States,True
+2026-06-25,Curaçao,Ivory Coast,0,2,FIFA World Cup,Philadelphia,United States,True
+2026-06-25,Ecuador,Germany,2,1,FIFA World Cup,East Rutherford,United States,True
+2026-06-25,Japan,Sweden,1,1,FIFA World Cup,Arlington,United States,True
+2026-06-25,Tunisia,Netherlands,1,3,FIFA World Cup,Kansas City,United States,True
+2026-06-26,Egypt,Iran,1,1,FIFA World Cup,Seattle,United States,True
+2026-06-26,New Zealand,Belgium,1,5,FIFA World Cup,Vancouver,Canada,True
+2026-06-26,Cape Verde,Saudi Arabia,0,0,FIFA World Cup,Houston,United States,True
+2026-06-26,Uruguay,Spain,0,1,FIFA World Cup,Zapopan,Mexico,True
+2026-06-26,Norway,France,1,4,FIFA World Cup,Foxborough,United States,True
+2026-06-26,Senegal,Iraq,5,0,FIFA World Cup,Toronto,Canada,True
+2026-06-27,Algeria,Austria,3,3,FIFA World Cup,Kansas City,United States,True
+2026-06-27,Jordan,Argentina,1,3,FIFA World Cup,Arlington,United States,True
+2026-06-27,Colombia,Portugal,0,0,FIFA World Cup,Miami Gardens,United States,True
+2026-06-27,DR Congo,Uzbekistan,3,1,FIFA World Cup,Atlanta,United States,True
+2026-06-27,Panama,England,0,2,FIFA World Cup,East Rutherford,United States,True
+2026-06-27,Croatia,Ghana,2,1,FIFA World Cup,Philadelphia,United States,True
+2026-06-28,South Africa,Canada,0,1,FIFA World Cup,Inglewood,United States,True
+2026-06-29,Brazil,Japan,2,1,FIFA World Cup,Houston,United States,True
+2026-06-29,Germany,Paraguay,1,1,FIFA World Cup,Foxborough,United States,True
+2026-06-29,Netherlands,Morocco,1,1,FIFA World Cup,Guadalupe,Mexico,True
+2026-06-30,Ivory Coast,Norway,1,2,FIFA World Cup,Arlington,United States,True
+2026-06-30,France,Sweden,3,0,FIFA World Cup,East Rutherford,United States,True
+2026-06-30,Mexico,Ecuador,2,0,FIFA World Cup,Mexico City,Mexico,False
+2026-07-01,England,DR Congo,2,1,FIFA World Cup,Atlanta,United States,True
+2026-07-01,Belgium,Senegal,3,2,FIFA World Cup,Seattle,United States,True
+2026-07-01,United States,Bosnia and Herzegovina,2,0,FIFA World Cup,Santa Clara,United States,False
+2026-07-02,Spain,Austria,3,0,FIFA World Cup,Inglewood,United States,True
+2026-07-02,Portugal,Croatia,2,1,FIFA World Cup,Toronto,Canada,True
+2026-07-02,Switzerland,Algeria,2,0,FIFA World Cup,Vancouver,Canada,True
+2026-07-03,Australia,Egypt,1,1,FIFA World Cup,Arlington,United States,True
+2026-07-03,Argentina,Cape Verde,3,2,FIFA World Cup,Miami Gardens,United States,True
+2026-07-03,Colombia,Ghana,1,0,FIFA World Cup,Kansas City,United States,True
+2026-07-04,Canada,Morocco,0,3,FIFA World Cup,Houston,United States,True
+2026-07-04,Paraguay,France,0,1,FIFA World Cup,Philadelphia,United States,True
+2026-07-05,Brazil,Norway,1,2,FIFA World Cup,East Rutherford,United States,True
+2026-07-05,Mexico,England,2,3,FIFA World Cup,Mexico City,Mexico,False
+2026-07-06,Portugal,Spain,0,1,FIFA World Cup,Dallas,United States,True
+2026-07-06,United States,Belgium,1,4,FIFA World Cup,Seattle,United States,False
+2026-07-07,Argentina,Egypt,3,2,FIFA World Cup,Atlanta,United States,True
+2026-07-07,Switzerland,Colombia,0,0,FIFA World Cup,Vancouver,Canada,True
+2026-07-09,France,Morocco,2,0,FIFA World Cup,Foxborough,United States,True
+2026-07-10,Spain,Belgium,2,1,FIFA World Cup,Inglewood,United States,True
+2026-07-11,Norway,England,1,2,FIFA World Cup,Miami Gardens,United States,True
+2026-07-11,Argentina,Switzerland,3,1,FIFA World Cup,Kansas City,United States,True
+2026-07-14,France,Spain,0,2,FIFA World Cup,Arlington,United States,True
+2026-07-15,England,Argentina,1,2,FIFA World Cup,Atlanta,United States,True
+2026-07-18,France,England,4,6,FIFA World Cup,Miami Gardens,United States,True
+2026-07-19,Spain,Argentina,1,0,FIFA World Cup,East Rutherford,United States,True
