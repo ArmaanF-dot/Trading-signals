@@ -1,7 +1,7 @@
 """Entry point: python run.py form4|fca|combo|all"""
 import sys
 
-USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | oil-tanks-multi | oil-tanks-global | energy-combo | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study | energy-followup | wacky-fetch | wacky-study | flu-log | wacky-fetch2 | wacky-study2 | wacky-fetch3 | wacky-study3 | wacky-fetch4 | wacky-study4 | wacky-fetch5 | wacky-study5 | wacky-fetch6 | wacky-study6 | wacky-fetch7 | wacky-study7 | latefile-log | wacky-fetch8 | wacky-study8"
+USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | oil-tanks-multi | oil-tanks-global | energy-combo | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study | energy-followup | wacky-fetch | wacky-study | flu-log | wacky-fetch2 | wacky-study2 | wacky-fetch3 | wacky-study3 | wacky-fetch4 | wacky-study4 | wacky-fetch5 | wacky-study5 | wacky-fetch6 | wacky-study6 | wacky-fetch7 | wacky-study7 | latefile-log | wacky-fetch8 | wacky-study8 | wacky-fetch9 | wacky-study9"
 
 
 def study_runner(what: str, argv: list[str]):
@@ -93,6 +93,12 @@ def study_runner(what: str, argv: list[str]):
     if what == "wacky-study5":
         from edge.wacky import study5
         return study5.main
+    if what == "wacky-fetch9":
+        from edge.wacky import fetch9
+        return fetch9.main
+    if what == "wacky-study9":
+        from edge.wacky import study9
+        return study9.main
     if what == "wacky-fetch6":
         from edge.wacky import fetch6
         return fetch6.main

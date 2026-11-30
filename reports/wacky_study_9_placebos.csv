@@ -1,0 +1,44 @@
+idea,h,hold-out t,placebo mean t,p (placebo t >= real)
+1a Wikipedia pageview spike (week vs prior 26) -> stock vs QQQ (short the spike),5,0.08346707606994583,-0.08402867657123635,0.44666666666666666
+1a Wikipedia pageview spike (week vs prior 26) -> stock vs QQQ (short the spike),20,1.2970726095876075,-0.008888084514025243,0.10333333333333333
+1b ...spike x stock beat QQQ over the same week (hype),5,-1.3171161259054303,0.05376690370712396,0.9233333333333333
+1b ...spike x stock beat QQQ over the same week (hype),20,-0.18258645815979632,0.05121358668456459,0.5666666666666667
+1c ...Wikipedia spike AND Hacker News buzz spike the same week (double attention),5,-0.4155234931377671,0.04150589766948229,0.7
+1c ...Wikipedia spike AND Hacker News buzz spike the same week (double attention),20,-0.06291407445263006,-0.003739789434746316,0.5
+2a npm download growth (week vs prior 26) -> stock vs QQQ (long the growth),5,0.48637306096172955,0.03621454923754791,0.31666666666666665
+2a npm download growth (week vs prior 26) -> stock vs QQQ (long the growth),20,0.19285464034070693,0.024927669872168736,0.4
+2b ...npm growth rank + Wikipedia growth rank (developers and public both looking),5,0.6837802483921812,-0.00853697532370876,0.23666666666666666
+2b ...npm growth rank + Wikipedia growth rank (developers and public both looking),20,-0.2309125217116525,-0.0788948367254413,0.5733333333333334
+3a Premier League weekend where favourites failed (bookie-friendly) -> UK bookmakers vs FTSE 250,1,-1.0267982416528008,0.035937752685016665,0.869
+3a Premier League weekend where favourites failed (bookie-friendly) -> UK bookmakers vs FTSE 250,5,-0.39337904103163474,-0.07953697445606056,0.622
+3b NFL week where favourites failed to cover -> US sportsbook operators vs SPY (2018-),1,0.0319123707310621,-0.15667147907592782,0.465
+3b NFL week where favourites failed to cover -> US sportsbook operators vs SPY (2018-),5,-0.5105022566792456,-0.03949733163936041,0.663
+3c ...both leagues bookie-friendly the same weekend (min of the two z-scores) -> UK bookmakers vs FTSE 250,1,0.38365176374650767,0.016105920894998925,0.352
+3c ...both leagues bookie-friendly the same weekend (min of the two z-scores) -> UK bookmakers vs FTSE 250,5,0.609216484606663,0.041745265609348256,0.225
+"4a Super Bowl indicator (winner from the original NFL = up year) -> S&P 500, rest of year",200,-0.498040982453381,-0.012244700145744762,0.6793333333333333
+4b ...strict NFC vs AFC version,200,-0.9597816892917534,-0.012244700145744762,0.8183333333333334
+4c ...indicator in years 3 and 4 of the presidential cycle only,200,-0.20557091199755137,0.018545736287076085,0.555
+"5a Ramadan: buy the index 1 day before the start, hold 20 days (Indonesia, Malaysia, Saudi, Egypt)",20,-0.5994179158330417,-0.9632211454746248,0.272
+5b ...Ramadan falling in the long-day half of the year (April-September) only,20,0.3547523715246612,-0.3841121746617939,0.138
+"5c Lunar New Year: buy 8 days before, hold 5 days (Hong Kong, Korea, Taiwan, Singapore)",5,1.3605109111177627,0.7704096740877199,0.252
+"5d Diwali: buy 5 days before, hold 5 days (Sensex, Nifty; hand-entered dates)",5,0.829231822233905,-0.06898649950313601,0.16
+6a Friday the 13th -> S&P 500 and FTSE 100 on the day (short),1,-1.514633913751811,0.08604614758655339,0.938
+6b ...Friday the 13th within 2 days of a full moon (short),1,-0.6444453885177643,-0.42453360310552957,0.576
+"7a Bitcoin active-address growth (week vs prior 26) -> BTC, long when growing",1,-1.2338060645889561,-0.015247933051082314,0.922
+"7a Bitcoin active-address growth (week vs prior 26) -> BTC, long when growing",5,-1.3021134100064204,-0.03187297925999338,0.878
+"7b Stablecoin supply 4-week growth (DefiLlama) -> BTC, long when growing",1,1.1145961721394768,0.0472015359643411,0.112
+"7b Stablecoin supply 4-week growth (DefiLlama) -> BTC, long when growing",5,0.7840717934909078,-0.013632538025656962,0.234
+7c Active-address growth AND fear (Fear & Greed low): contrarian composite -> BTC,1,-0.2266319953059005,0.12448882125347252,0.665
+7c Active-address growth AND fear (Fear & Greed low): contrarian composite -> BTC,5,-0.5432637368998612,0.19823898885010613,0.795
+"8a Box-office weekend gross vs same week of the past 5 years -> cinema chains (Cinemark, AMC, IMAX) vs SPY",1,-0.6745800919080428,0.06830000848544646,0.786
+"8a Box-office weekend gross vs same week of the past 5 years -> cinema chains (Cinemark, AMC, IMAX) vs SPY",5,-1.105965434598938,0.041351632753804005,0.889
+8b ...box office anomaly + upbeat Billboard titles (culture-boom composite) -> cinema chains vs SPY,1,-1.376060943563983,0.03076231383818057,0.952
+8b ...box office anomaly + upbeat Billboard titles (culture-boom composite) -> cinema chains vs SPY,5,-1.584873181011453,0.07681395296691275,0.941
+"9a Billboard Hot 100 title mood (happy minus sad words, vs prior 52 weeks) -> S&P 500, long when upbeat",1,-0.20143764635533773,-0.058666420306482656,0.574
+"9a Billboard Hot 100 title mood (happy minus sad words, vs prior 52 weeks) -> S&P 500, long when upbeat",5,0.6752313180086242,-0.032531370702878475,0.22
+"9b ...title mood and NYC morning gloom together (cloud anomaly, same week) -> S&P 500",1,-0.11668162551373568,0.042645852986755044,0.566
+"9b ...title mood and NYC morning gloom together (cloud anomaly, same week) -> S&P 500",5,-0.5262855897757107,-0.005387423112216716,0.685
+10a Calibration placebo: Powerball white-ball sum (z-score) -> S&P 500 (random by construction),1,-0.7980258807485685,0.06737813216863583,0.802
+10a Calibration placebo: Powerball white-ball sum (z-score) -> S&P 500 (random by construction),5,0.10741997070261791,0.03375403803584846,0.449
+10b Calibration placebo: Powerball count of balls above 34 -> S&P 500,1,-3.1196593197400535,0.23191335144340303,0.999
+10b Calibration placebo: Powerball count of balls above 34 -> S&P 500,5,-1.7112159310010615,0.31217285126707633,0.906
