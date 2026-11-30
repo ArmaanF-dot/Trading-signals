@@ -111,3 +111,15 @@ def test_first_per_ticker_gap():
     ev = pd.DataFrame({"ticker": ["A", "A", "A", "B"], "date": pd.to_datetime(["2020-01-01", "2020-06-01", "2022-06-01", "2020-02-01"])})
     out = ideas7.first_per_ticker(ev, 365)
     assert list(out["date"].dt.year) == [2020, 2020, 2022]  # A's second event is 5 months after the first
+
+
+def test_batch9_circular_shift_placebo_runs():
+    import numpy as np
+    from edge.wacky import ideas9
+    idx = pd.bdate_range("2010-01-01", periods=1500)
+    rng = np.random.default_rng(0)
+    p = pd.Series(100 * np.cumprod(1 + rng.normal(0, 0.01, len(idx))), index=idx)
+    sig = pd.Series(rng.normal(size=len(idx)), index=idx)
+    ideas9.PLACEBOS.clear()
+    rows = ideas9.ts_test("t", sig, p, None, "2014-01-01", (5,), 5)
+    assert rows and len(ideas9.PLACEBOS) == 1 and 0 <= ideas9.PLACEBOS[0]["p (placebo t >= real)"] <= 1
