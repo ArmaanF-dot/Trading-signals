@@ -103,3 +103,11 @@ def test_batch8_anomaly_helper_constant_series():
     k = pd.Series(idx.isocalendar().week.to_numpy().astype(int).clip(max=52), index=idx)
     a = H.anomaly_same_period(s, k, years=5, min_years=2)
     assert a.dropna().abs().max() < 1e-12
+
+
+def test_first_per_ticker_gap():
+    import pandas as pd
+    from edge.wacky import ideas7
+    ev = pd.DataFrame({"ticker": ["A", "A", "A", "B"], "date": pd.to_datetime(["2020-01-01", "2020-06-01", "2022-06-01", "2020-02-01"])})
+    out = ideas7.first_per_ticker(ev, 365)
+    assert list(out["date"].dt.year) == [2020, 2020, 2022]  # A's second event is 5 months after the first
