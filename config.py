@@ -197,22 +197,24 @@ FRONTIER_COSTS = [0.003, 0.02, 0.03]  # round trip: liquid country ETF, then the
 FRONTIER_SPLIT = "2016-01"  # first out-of-sample formation month
 FRONTIER_FIRST_FORMATION = "2011-06"
 
-# ---- Baco travel widget (a public bus stop and a tube station; no address) ----
-TRAVEL = {
-    "bus": {
-        "label": "Wheatsheaf, Leamington Spa to University of Warwick",
-        "walk_min": 12,
-        "destination_keyword": "University",
-        # The Wheatsheaf stop on Tachbrook Road (4200F036401) is the south-bound side: its buses run to
-        # Warwick Gates, away from the University. The University-bound U1 and U1A call at the stop on the
-        # opposite side, which the national stop list names Cashmore Avenue (about 130 m away).
-        "stops": [
-            {"atco": "4200F206801", "name": "Wheatsheaf, University-bound side (Cashmore Avenue stop)"},
-            {"atco": "4200F036401", "name": "Wheatsheaf, Tachbrook Road"},
-        ],
-    },
-    "tube": {"label": "Northwood station (Metropolitan line)", "naptan": "940GZZLUNOW", "walk_min": 11},
-}
+# ---- Baco travel widget ----
+# Personal, so it is NOT stored in this public repo. Set the GitHub Secret TRAVEL_JSON to
+# {"bus": {"stops": [{"atco": "<bus stop code>"}], "destination_keyword": "<word in the destination stop name>"}}
+# Without it the Travel card simply says it is not set up. The published data.json carries only line
+# numbers and times (generic stop names); the tube station is typed into Settings and stays in the browser.
+def _travel() -> dict | None:
+    import json
+    raw = (os.environ.get("TRAVEL_JSON") or "").strip()
+    try:
+        cfg = json.loads(raw) if raw else None
+    except ValueError:
+        return None
+    if not isinstance(cfg, dict) or not (cfg.get("bus") or {}).get("stops"):
+        return None
+    return cfg
+
+
+TRAVEL = _travel()
 
 # Job postings (edge/jobs)
 JOBS_USER_AGENT = "trading-signals-research/1.0 (github.com/ArmaanF-dot/trading-signals)"
