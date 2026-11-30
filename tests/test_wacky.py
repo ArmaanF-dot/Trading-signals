@@ -94,3 +94,12 @@ def test_latefile_log_rule_and_return_fill():
     flat = pd.Series(100.0, index=idx)
     log = L.update(pd.DataFrame(columns=L.COLS), q, {1: "AAA"}, px=lambda s: up if s == "AAA" else flat)
     assert log.loc[0, "entry"] == "2026-11-03" and log.loc[0, "vs_iwm_60"] > 0
+
+
+def test_batch8_anomaly_helper_constant_series():
+    from edge.wacky import harness as H
+    idx = pd.date_range("2018-01-07", periods=300, freq="W-SUN")
+    s = pd.Series(1.0, index=idx)
+    k = pd.Series(idx.isocalendar().week.to_numpy().astype(int).clip(max=52), index=idx)
+    a = H.anomaly_same_period(s, k, years=5, min_years=2)
+    assert a.dropna().abs().max() < 1e-12
