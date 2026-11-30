@@ -94,3 +94,11 @@ def test_latefile_log_rule_and_return_fill():
     flat = pd.Series(100.0, index=idx)
     log = L.update(pd.DataFrame(columns=L.COLS), q, {1: "AAA"}, px=lambda s: up if s == "AAA" else flat)
     assert log.loc[0, "entry"] == "2026-11-03" and log.loc[0, "vs_iwm_60"] > 0
+
+
+def test_first_per_ticker_gap():
+    import pandas as pd
+    from edge.wacky import ideas7
+    ev = pd.DataFrame({"ticker": ["A", "A", "A", "B"], "date": pd.to_datetime(["2020-01-01", "2020-06-01", "2022-06-01", "2020-02-01"])})
+    out = ideas7.first_per_ticker(ev, 365)
+    assert list(out["date"].dt.year) == [2020, 2020, 2022]  # A's second event is 5 months after the first

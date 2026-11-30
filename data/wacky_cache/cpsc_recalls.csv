@@ -1,0 +1,713 @@
+date,ticker,title,death,injury
+2005-12-16,DELL,"CPSC, Dell Announce Recall of Notebook Computer Batteries",False,True
+2005-12-14,TGT,"CPSC, Maxim Enterprise Inc. Announce Recall of Mini Learning Cube Toy Sold at Target",False,True
+2005-11-09,WSM,"CPSC, Pottery Barn Outlet Announce Recall of Halloween Candleholders",False,True
+2005-11-09,TGT,"CPSC, Target Announce Recall of Tea Light Candles",False,True
+2005-11-01,TGT,"CPSC, Target Announce Recall of Pillar Candles With Jewels",False,False
+2005-10-18,TGT,"CPSC, Target Announce Recall of Jumbo Pencils with Sharpeners",False,False
+2005-10-14,PII,"CPSC, Polaris Industries Inc. Announce Recall of Snowmobiles",False,True
+2005-09-22,DG,"CPSC, Dollar General Corp. Announce Recall of Costume Jewelry",False,False
+2005-09-08,WSM,"CPSC, Pottery Barn Kids Announce Recall of Spindle Cribs",False,True
+2005-08-31,TGT,"CPSC, Target Announce Recall of Back Trails Jr. Bicycle Helmets",False,False
+2005-07-28,PII,"CPSC, Polaris Industries Announce Recall of 900 Fusion, 900 RMK, and 900 Switchback Snowmobiles",False,True
+2005-07-19,TGT,"CPSC, Target Announce Recall of Children's Toy Trucks",False,False
+2005-07-07,NWL,"CPSC, Graco Children's Products Inc. Announce Recall of Duo Tandem and Certain MetroLite™ Strollers",False,True
+2005-06-29,LPL,"CPSC, LG Electronics and Sears, Roebuck and Co. Announce Recall to Repair Refrigerators",False,True
+2005-06-29,WSM,"CPSC, Pottery Barn Kids Announce Recall of Outdoor Trunks",False,True
+2005-06-29,WSM,"CPSC, Pottery Barn Kids Announce Recall of Toy Chests",False,True
+2005-06-24,PII,"CPSC, Polaris Industries Announce Expanded Recall of Select Model Year 2004.5 and 2005 ATVs",False,True
+2005-06-24,TGT,"CPSC, Target Corp. Announce Recall of Birch/Bark Candles",False,True
+2005-06-21,SWK,"CPSC, DeWALT Announce Recall to Repair Air Compressors",False,True
+2005-06-14,MAT,"CPSC, Fisher-Price Announce Recall of Scooters and Mini Bikes",False,True
+2005-06-03,SWK,"CPSC, DeWALT Announce Recall to Repair Framing Nailers",False,True
+2005-06-02,WHR,"CPSC, Whirlpool Announce Recall of KitchenAid Coffeemakers",False,True
+2005-05-20,AAPL,"CPSC, Apple Announce Recall of iBook and PowerBook Computer Batteries",False,False
+2005-05-19,PII,"CPSC, Polaris Industries Announce Recall of Select Model Year 2004 and 2005 Snowmobiles",False,True
+2005-05-12,DG,"CPSC, Dollar General Corp. Announce Recall of Metal Heart-Shaped Pendants",False,False
+2005-05-10,MAT,"CPSC, Fisher-Price Announce Recall of Pogo Sticks",False,True
+2005-05-10,MAT,"CPSC, Fisher-Price Announce Recall of Push Toys",False,True
+2005-05-03,PII,"CPSC, Polaris Industries Announce Recall of Select Model Year 2004.5 and 2005 Sportsman and 2005 Model Year Scrambler ATVs",False,True
+2005-04-19,CRI,"CPSC, Carter's Announce Recall of Carter's Brand Children's Overalls",False,True
+2005-03-24,WHR,"CPSC, Whirlpool Announce Recall of KitchenAid® Toasters",False,True
+2005-03-22,NWL,"CPSC, Graco Children's Products Announce Recall of Toddler Beds",False,True
+2005-03-14,PII,"CPSC, Polaris Industries Announce Recall of ""900 Fusion,"" ""900 RMK"" and ""900 Switchback"" Snowmobiles",False,True
+2005-02-25,DLTR,"CPSC, Dollar Tree Stores Inc. Announce Recall of Electronic Musical Toys",False,False
+2005-02-25,WHR,"CPSC, Whirlpool Corporation Announce Recall of Dishwashers",False,True
+2005-02-18,TGT,"CPSC, Target Corp. Announce Recall of Women's Boots",False,False
+2005-02-16,DG,"CPSC, Dollar General Corp. Announce Recall of Dive Sticks",False,False
+2005-01-24,WSM,"CPSC, Pottery Barn Kids Announce Recall of Chamois Blankets",False,True
+2005-01-13,HBB,"CPSC, Wal-Mart Stores, Inc. Announce Recall of Slow Cookers",False,True
+2006-12-21,SWK,DEWALT Recalls Cordless Reciprocating Saws for Fire Hazard,False,True
+2006-12-21,SWK,DEWALT Recalls Cut-Out Tools Due to Shock Hazard,False,True
+2006-11-21,WSM,Pottery Barn Recalls Gourd Candles for Fire Hazard,False,False
+2006-11-21,MAT,Serious Injuries Prompt Recall of Mattel's Polly Pocket Magnetic Play Sets,False,True
+2006-11-15,TGT,"Target Recalls ""Play Wonder"" Puzzle Tables for Choking and Laceration Hazards",False,True
+2006-11-15,TGT,Target Recalls Various Toys Due to Lead and Laceration Hazards,False,True
+2006-11-08,SWK,DeWalt Recalls Framing Saws and Circular Saws for Laceration Hazard,False,True
+2006-10-24,TGT,Halloween Pumpkin Decoration Kits Sold at Target Stores Recalled by Paper Magic Group Due to Choking Hazard,False,True
+2006-10-10,SWK,Black & Decker Recalls Blower/Vacuums for Fire Hazard,False,True
+2006-08-29,LOW,Agio International's Outdoor Steel Dome Fireplaces Sold at Lowe's Stores Recalled Due to Fire Hazard,False,True
+2006-08-29,LOW,Milano Stools Sold at Lowe's Stores Recalled Due to Fall Hazard,False,False
+2006-08-24,AAPL,Apple Announces Recall of Batteries Used in Previous iBook and PowerBook Computers Due to Fire Hazard,False,True
+2006-08-17,HD,"5-Gallon Zep-Brand Cleaner, Floor Stripper Sold at Home Depot Recalled, Containers Crack and Leak Corrosive Liquids",False,True
+2006-08-17,TGT,Target Recalls Scooters - Various Breaking Parts Present Fall Hazard,False,True
+2006-08-16,SWK,Black & Decker Expands Recall of Cordless Electric Lawnmowers Due to Fire Hazard,False,True
+2006-08-15,DELL,Dell Recall of Notebook Computer Batteries Due To Fire Hazard,False,True
+2006-08-10,DLTR,Dollar Tree Stores Recall Counterfeit Extension Cords Due to Shock Hazard,False,False
+2006-08-03,TTC,The Toro Company Expands Recall of Snowthrowers Posing Fire Hazard,False,True
+2006-08-01,LOW,Troy-Bilt String Trimmer Sold at Lowe's Recalled for Laceration Hazard,False,False
+2006-07-27,GNRC,Generac Power Systems Inc. Recalls Engines to Replace Fuel Tanks Due to Risk of Fire,False,True
+2006-07-25,HD,Children's Lamp Sold at The Home Depot® Recalled for Laceration Hazard,False,True
+2006-07-19,IKEA,IKEA Home Furnishings Announces Recall to Repair Folding Chair Beds and Sofa Beds for Fingertip Amputation Hazard,False,True
+2006-07-11,HUSQ-B.ST,Husqvarna Outdoor Products Inc. Recalls Lawn Tractors for Fire Hazard,False,True
+2006-06-13,LOW,Foldable Steel Hammock Stand Sold at Lowe's Stores Recalled,False,True
+2006-06-13,LOW,Herrington Swivel Rockers Sold at Lowe's Stores Recalled for Fall Hazard,False,True
+2006-05-18,IKEA,IKEA Recalls Candles for Fire and Burn Hazards,False,True
+2006-04-11,PII,Polaris Industries Inc. Recalls Snowmobiles for Steering Hazard,False,True
+2006-03-30,MAT,Children's Jewelry Sold at American Girl Stores Recalled for Lead Poisoning Hazard,False,False
+2006-03-23,DLTR,Dollar Tree Stores Inc. Toy Jewelry Recalled for Lead Poisoning Hazard to Children,False,True
+2006-03-01,BIG,Big Lots Stores Inc. Recalls Tea Light Candles for Fire Hazard,False,True
+2006-02-23,VSCO,"CPSC, Victoria's Secret Direct Announce Recall of Silk Kimono Tops",False,False
+2006-02-07,HUSQ-B.ST,"CPSC, VSM Sewing Inc. Announce Recall of Sewing Machines",False,True
+2006-01-25,HD,Leaf Blowers Sold at Home Depot Recalled for Laceration Hazard,False,True
+2006-01-18,MAT,Fisher-Price Recalls Infant Musical Toy Chair Posing Strangulation Hazard,False,False
+2006-01-13,TGT,Holiday Lights Recalled by Target Due to Shock and Fire Hazards,False,False
+2006-01-11,GNRC,"CPSC, Generac Power Systems Inc. Announce Recall of Fuel Hoses Sold with Guardian Home Generators",False,True
+2007-12-27,GAP,Gap Outlet Recalls Boys' Jackets; Drawstring at Waist Poses Entrapment Hazard,False,False
+2007-12-20,SWK,DeWALT Recalls Cordless Drills due to Fire Hazard,False,True
+2007-12-19,VSCO,Stuffer Bear Recalled Due to Choking Hazard; Sold Exclusively at Victoria’s Secret Internet site,False,True
+2007-12-06,PII,Polaris Recalls Certain Ranger Utility Vehicles Due to Fire and Burn Hazards,False,True
+2007-12-06,HD,The Home Depot Recalls Holiday Figurines Due to Lead Paint Hazard,False,False
+2007-12-05,SWK,Black & Decker Brand Toasters Recalled By Applica Consumer Products Inc. Due to Fire Hazard,False,True
+2007-12-03,GAP,Old Navy Recalls Boys' Jackets; Drawstring at Waist Poses Entrapment Hazard,False,False
+2007-11-28,DKS,Lazy Lounger Chairs and Recliners Sold at Dick's Sporting Goods Recalled for Collapsing Hazard,False,True
+2007-11-27,DKS,Power Bolt Pitchbacks Sold at Dick's Sporting Goods Recalled Due to Laceration Hazard,False,True
+2007-11-13,NKE,Nike Recalls Football Helmet Chin Straps Which Can Break and Pose Risk of Serious Injury,False,True
+2007-11-07,DG,Toy Cars Recalled by Dollar General Due to Violation of Lead Paint Standard,False,False
+2007-11-06,MAT,Laugh & Learn™ Kitchen Toys Recalled by Fisher-Price Due To Choking Hazard,False,True
+2007-11-06,PII,Polaris Industries Inc. Recalls Certain Snowmobiles Due to Fire Hazard,False,True
+2007-10-30,TGT,Target Recalls Home Patio Sets Due to Fall Hazard,False,True
+2007-10-25,DLTR,Dollar Tree Stores Inc. Recalls Children's Jewelry Due to Risk of Lead Exposure,False,False
+2007-10-25,MAT,Fisher Price Recalls Go Diego Go Boat Toys Due to Violation of Lead Paint Standard,False,False
+2007-10-09,HD,Fluorescent Ceiling Light Fixtures Sold Exclusively at Home Depot Recalled by Lithonia Lighting Due to Shock Hazard,False,False
+2007-10-04,DG,Dollar General Recalls Tumblers Due to Violation of Lead Paint Standard,False,False
+2007-10-04,DG,Key Chains Recalled by Dollar General Due to Risk of Lead Exposure,False,False
+2007-10-02,TGT,Target Recalls Plush Boys Rattles Due to Choking Hazard,False,False
+2007-09-26,TGT,Target Recalls Children's Toy Gardening Tools and Chairs Due to Violation of Lead Paint Standard,False,False
+2007-09-04,MAT,Fisher-Price Recalls Bongo Band Toys Due to Violation of Lead Paint Standard,False,False
+2007-09-04,MAT,Fisher-Price Recalls Geo Trax Locomotive Toys Due To Violation of Lead Paint Standard,False,False
+2007-09-04,MAT,Mattel Recalls Various Barbie® Accessory Toys Due to Violation of Lead Paint Standard,False,False
+2007-08-14,MAT,Additional Reports of Magnets Detaching from Polly Pocket Play Sets Prompts Expanded Recall by Mattel,False,True
+2007-08-14,MAT,"Mattel Recalls ""Sarge"" Die Cast Toy Cars Due To Violation of Lead Safety Standard",False,False
+2007-08-14,MAT,Mattel Recalls Barbie and Tanner™ Magnetic Toys Due to Magnets Coming Loose,False,True
+2007-08-14,MAT,Mattel Recalls Batman™ and One Piece™ Magnetic Action Figure Sets Due To Magnets Coming Loose,False,True
+2007-08-14,MAT,Mattel Recalls Doggie Day Care™ Magnetic Toys Due to Magnets Coming Loose,False,True
+2007-08-09,LOW,Outdoor Lounge Chairs Sold at Lowe's Stores Recalled Due to Fall Hazard,False,True
+2007-08-03,LOW,Window Blinds Sold Exclusively at Lowe's Stores Recalled for Repair by Springs Window Fashions Due to Strangulation Hazard,False,False
+2007-08-02,MAT,Fisher-Price Recalls Licensed Character Toys Due To Lead Poisoning Hazard,False,False
+2007-07-26,TTC,The Toro Company Recalls Electric Blowers Due to Projectile Hazards,False,False
+2007-07-24,WSM,Pottery Barn Kids Recalls Crib Bumpers Due to Entanglement Hazard,False,True
+2007-07-20,SWK,Black & Decker Recalls Trimmers/Edgers Due to Laceration Hazard from Projectiles,False,True
+2007-07-19,HAS,New Easy-Bake Oven Recall Following Partial Finger Amputation; Consumers Urged to Return Toy Ovens,False,True
+2007-06-28,TGT,Target Recalls Toy Barbeque Grills Due to Laceration Hazard,False,True
+2007-06-20,PII,ATVs Recalled by Polaris Industries Inc. Due to Fire Hazard,False,True
+2007-06-18,BGG,Briggs & Stratton Snow Thrower Engines Recalled Due to Fire Hazard,False,True
+2007-05-30,MAT,Fisher-Price Rainforest Infant Swings Recalled Due to Entrapment Hazard,False,False
+2007-05-30,PII,Polaris Recalls Select Hawkeye Model ATVs Due to Loss of Control Hazard - Three Crashes Reported,False,True
+2007-05-30,PII,Polaris Recalls Select Hawkeye Model ATVs for Steering Post Failure Hazard,False,True
+2007-05-09,LOW,Halogen Table Lamps Sold at Lowe's Stores Recalled Due to Fire Hazard,False,True
+2007-05-02,NWL,Graco Children's Products Recalls to Replace Soft Blocks Towers on Activity Centers Due to Choking Hazard,False,False
+2007-05-02,TGT,Target Recalls Anima Bamboo Collection Games Due to Lead Poisoning Hazard,False,True
+2007-04-26,PII,Polaris Industries Inc. Recalls Snowmobiles Due to Loss of Control Hazard,False,False
+2007-04-04,TGT,Target Recalls Activity Cart Toys Due to Choking Hazard,False,True
+2007-04-03,DG,Various Metal Key Chains Recalled by Dollar General for Lead Poisoning Hazard,False,False
+2007-03-06,WEBR,Weber-Stephen Products Recalls Gas Grills Due to Fire Hazard,False,True
+2007-02-23,BIG,Children's Rings Sold at Big Lots! Stores Recalled By Lari Jewelry Company Due to Lead Poisoning Hazard,False,False
+2007-02-22,BBY,Best Buy Co. Inc. Recalls Remote Controls Used With Insignia DVD Players Due to Burn Hazard,False,True
+2007-02-15,MAT,"Fisher-Price Recalls ""Laugh and Learn"" Bunny Toys Due to Choking Hazard",False,False
+2007-02-13,JAKK,Battery Packs for Toy Vehicles Recalled by JAKKS Pacific Due to Fire Hazard,False,True
+2007-02-07,CNR,Conair Recalls Curling Irons for Shock and Electrocution Hazards,False,False
+2007-02-06,HAS,Easy-Bake Ovens Recalled for Repair Due to Entrapment and Burn Hazards,False,True
+2007-02-01,IKEA,IKEA Recalls Vases Due to Laceration Hazard,False,True
+2007-01-18,NWL,Graco Children's Products Inc. Recalls to Repair Contempo™ Highchairs Due to Collapse Hazard,False,False
+2007-01-18,TGT,Target Recalls Baby Rattles and Ornaments for Choking Hazard,False,True
+2007-01-04,SWK,DEWALT Recalls Portable Generators Due to Electric Shock Hazard,False,True
+2008-12-11,TTC,The Toro Company Reannounces Recall of Electric Blowers Due to Projectile Hazards,False,False
+2008-11-19,TGT,Target Recalls Dive Sticks Due to Impalement Hazard,False,False
+2008-10-23,BGG,Murray Riding Lawn Mowers Recalled By Briggs & Stratton Power Products Group Due to Fire and Burn Hazards,False,True
+2008-10-15,DG,Toy Boats Recalled Due to Burn Hazard,False,True
+2008-10-09,HAS,Hasbro Inc. Recalls to Repair Nerf Blasters; Child's Skin Can Get Caught in Plunger of the Toy,False,True
+2008-10-01,WSM,Pottery Barn Recalls Wooden Hammock Stands Due to Fall and Laceration Hazard,False,True
+2008-09-30,IKEA,IKEA Recalls to Repair Chest of Drawers Due to Laceration Hazard,False,True
+2008-09-16,WSM,Pottery Barn Kids Recalls Children's Metal Water Bottles Due to Choking Hazard,False,False
+2008-09-03,TGT,Circo Children's Bobbie Socks Recalled Due to Choking Hazard; Sold Exclusively at Target,False,True
+2008-08-07,MAT,Fisher-Price Recalls Learning Pots and Pans™ Toys Due to Choking Hazard,False,True
+2008-08-05,SWK,DEWALT Recalls Cordless Brad Nailers Due to Injury Hazard,False,True
+2008-07-11,PII,Polaris Industries Inc. Recalls Snowmobiles Due to Risk of Injury to Riders,False,True
+2008-06-24,DLTR,Dollar Tree Recalls Glue Guns Due to Fire Hazard,False,True
+2008-06-10,PLCE,The Children's Place Recalls Camouflage Pajama Sets Due to Excessive Lead,False,False
+2008-06-04,PII,Polaris Industries Expands Recall of ATVs Due to Fire Hazard,False,True
+2008-05-20,HD,The Home Depot Recalls Candle Holders Due to Fire Hazard,False,True
+2008-05-01,LOW,Children's Storage Bins Sold at Lowe's Stores Recalled Due to Violation of Lead Paint Standard,False,False
+2008-04-29,SWK,DEWALT Recalls Table Saws Due to Laceration Hazard,False,True
+2008-03-13,TGT,Toy Sundae Sets Sold at Target Recalled by Battat Inc. Due to Choking Hazard,False,False
+2008-03-06,HBB,Hamilton Beach Recalls Toasters Due to Fire Hazard,False,True
+2008-03-04,PII,Polaris Industries Inc. Recalls ATVs Due to Risk of Injury to Riders,False,False
+2008-02-14,PII,Polaris Industries Expands Recall of ATVs Due to Fire Hazard,False,True
+2008-01-17,WSM,Pottery Barn Recalls Decorative Candles Due to Fire Hazard,False,True
+2008-01-03,HD,Bathroom Medicine Cabinets Sold at Lowe's and The Home Depot Retail Outlets Recalled by RSI Home Products Due to Laceration Hazard,False,True
+2009-12-30,LPL,Dehumidifiers Recalled by LG Electronics Tianjin Appliance Due to Fire and Burn Hazards,False,True
+2009-12-22,IKEA,IKEA Recalls LEOPARD Highchairs Due to Fall and Choking Hazards,False,False
+2009-12-22,PII,Polaris Industries Recalls Certain ATVs Due to Crash Hazard,False,True
+2009-12-17,WMT,CO2 Bicycle Tire Inflators Sold at Walmart Recalled by Todson Inc. Due to Risk of Injury,False,False
+2009-12-17,HD,Home Depot Recalls Dehumidifiers Due to Fire and Burn Hazards,False,True
+2009-12-15,WSM,"Near Strangulation Prompts Recall to Repair Roman and Roller Shades Sold at Pottery Barn, Pottery Barn Kids, and PBTeens: Expands previous r",False,True
+2009-12-15,WMT,Risk of Strangulation Prompts Recall to Repair Roll-Up Blinds and Roman Shades by Walmart,True,True
+2009-11-12,SMG,Bicycles Recalled by Easton Sports; Stem Failure Poses Fall Hazard,False,True
+2009-10-28,TGT,Halloween Flashlights Sold Exclusively at Target Recalled Due to Burn Hazard,False,True
+2009-10-22,TTC,Toro Recalls Zero Turn Mowers Due to Burn Hazard,False,True
+2009-10-15,SMG,Zero Motorcycles Recalls Off-Road Motorcycles Due to Crash Hazard (Recall Alert),False,True
+2009-10-06,LOW,Directors Chairs Sold at Lowe's Stores Recalled Due to Fall Hazard; Made by White Tiger,False,True
+2009-09-23,BIG,"Big Lots Stores, Inc. Recalls to Repair Bunk Beds Due to Collapse and Fall Hazards",False,True
+2009-08-19,HD,Ridgid Table Saws Sold Exclusively at Home Depot Recalled by One World Technologies Due to Laceration Hazard,False,True
+2009-08-18,SWK,Black & Decker Coffeemakers Recalled By Applica Consumer Products Due to Burn Hazard,False,True
+2009-08-06,NWL,Jump 'n Jive Doorway Jumpers Recalled by Graco Due to Choking Hazard,False,True
+2009-08-06,TGT,Target Recalls Circo Booster Seats Due to Fall Hazard,False,False
+2009-08-04,SWK,Increasing Injuries Prompt Black & Decker to Reannounce Recall of Trimmers/Edgers Due to Laceration and Burn Hazards,False,True
+2009-08-04,PII,Polaris Recalls Ranger Side-by-Side Vehicles Due to Fire Hazard,False,True
+2009-07-22,PII,Polaris Industries Recalls ATVs Due to Fire Hazard,False,True
+2009-07-08,HUSQ-B.ST,Husqvarna Recalls Lawn Tractors; Parking Brake Failure Can Cause Loss of Control,False,True
+2009-07-01,PII,Polaris Recalls Snowmobiles Due to Loss of Control Hazard,False,True
+2009-06-25,SWK,DEWALT Recalls Framing Nailers Due to Serious Injury Hazard,False,False
+2009-05-28,HD,Home Depot Recalls Patio Umbrellas Due to Risk of Impact Injury,False,True
+2009-05-13,PII,Engine Block and Battery Heaters Used on Polaris Snowmobiles Recalled Due to Shock Hazard,False,False
+2009-04-30,GAP,Gap Recalls Children’s Coats; Toggles Can Break and Detach Posing Choking Hazard,False,False
+2009-04-29,UAA,Under Armour Recalls Athletic Cups Due To Injury Hazard,False,True
+2009-04-07,PII,Polaris Industries Recalls Snowmobiles Due to Fire Hazard,False,True
+2009-04-02,BBY,Best Buy Announces the Recall of Certain Insignia 26-Inch Flat-Panel LCD Televisions Due to Fire Hazard,False,True
+2009-04-02,BBY,Best Buy Announces the Recall of Certain Rocketfish Universal Portable Power Sources Due to Fire Hazard,False,True
+2009-03-24,MAT,Fisher-Price Recalls 3-in-1 High Chairs Due to Fall Hazard,False,False
+2009-03-11,BIG,"Hair Dryers Recalled By Big Lots Stores, Inc. Due to Electrocution Hazard",False,False
+2009-02-27,LPL,"Certain LG 830 ""Spyder"" Cell Phones Recalled For Upgrade Due to Dropped Connection or Poor Connection on Emergency 911 Calls",False,True
+2009-02-19,GAP,Old Navy Recalls Stuffed Toys; Button Eyes Can Detach and Pose a Choking Hazard to Young Children,False,False
+2009-02-10,DKS,Camp Stoves Sold Exclusively at Dick's Sporting Goods Recalled Due to Burn Hazard,False,False
+2009-01-29,JAKK,JAKKS Pacific Recalls Spa Factory Aromatherapy Kits Due to Explosion and Projectile Hazards,False,True
+2009-01-15,MAT,Fisher-Price Recalls Simplicity’s Rainforest™ Portable Play Yards Due to Fall and Entrapment Hazards,False,True
+2009-01-13,HD,Ryobi Corded Circular Saws Sold Exclusively at Home Depot Recalled By One World Technologies Inc. Due to Laceration Hazard,False,False
+2010-12-07,TGT,Circo Children's Camping Combo Pack Recalled Due to Fire Hazard; Sold Exclusively at Target Stores,False,False
+2010-12-07,BBBY,Silver Metallic Pillar Candles Sold Exclusively at Bed Bath & Beyond Stores Recalled By General Wax & Candle Company Due to Fire Hazard,False,False
+2010-12-01,LOW,Lowe's Stores Recall to Repair Roman Shades and Roll-Up Blinds; Two Near Strangulations Involved Young Children,False,True
+2010-11-12,WSM,Pottery Barn Recalls Lamps Due to Shock Hazard,False,False
+2010-10-29,PLCE,Girls' Ruffle Vests Recalled by The Children's Place Due to Choking Hazard,False,False
+2010-10-28,SMG,Bicycles Recalled by Easton Sports; Seat Post Poses Fall Hazard,False,False
+2010-10-28,DLTR,Dollar Tree Recalls Children's Halloween Lanterns Due to Fire and Burn Hazards,False,True
+2010-10-20,NWL,Graco Recalls Quattro™ and MetroLite™ Strollers Due to Risk of Entrapment and Strangulation,False,False
+2010-10-19,DLTR,Dollar Tree Recalls Children's Projector Flashlights Due to Fire and Burn Hazards,False,True
+2010-10-15,JAKK,Additional Injuries Prompt JAKKS Pacific to Reannounce Recall of Spa Factory Aromatherapy Kits Due to Explosion and Projectile Hazards,False,True
+2010-10-15,BGG,Briggs & Stratton Recalls Riding Mowers Due to Injury Hazard from Projectiles; Sold Exclusively at Sears,False,False
+2010-10-05,WSM,PBteen Recalls to Repair Sleep and Study Loft Beds Due to Fall and Injury Hazards,False,True
+2010-09-30,MAT,Fisher-Price Recalls Children's Trikes Due to Risk of Serious Injury,False,True
+2010-09-30,MAT,"Fisher-Price Recalls Healthy Care, Easy Clean and Close to Me High Chairs Due to Laceration Hazard",False,True
+2010-09-30,MAT,Fisher-Price Recalls Infant Toys with Inflatable Balls Due to Choking Hazard,False,True
+2010-09-30,MAT,Fisher-Price Recalls Little People Wheelies Stand 'n Play Rampway Due to Choking Hazard,False,True
+2010-09-29,SWK,Black & Decker Recalls Cordless Electric Lawnmowers Due to Laceration Hazard,False,True
+2010-09-09,SWK,Black & Decker Recalls Random Orbit Sanders Due to Laceration Hazard,False,True
+2010-08-24,WSM,Williams-Sonoma Recalls Baby Bottle Warmers Due to Burn Hazard,False,True
+2010-08-10,LPL,Additional Reports of Fires and Low Consumer Response Rate Prompt Reannouncement of Goldstar and Comfort-Aire Dehumidifier Recall,False,True
+2010-08-05,MAT,Fisher-Price Recalls Little People Play 'n Go Campsite™ Due to Choking Hazard,False,True
+2010-08-03,BBBY,Bed Bath & Beyond Recalls Solar Lighted Cantilever Umbrellas Due to Injury Hazard,False,True
+2010-08-03,WSM,Pottery Barn Kids Recalls to Repair Madeline Bunk Beds Due to Entrapment Hazard,False,False
+2010-07-27,HUSQ-B.ST,Husqvarna Professional Products Recalls Riding Lawn Tractors Due to Fire Hazard,False,True
+2010-07-14,WSM,"Pottery Barn Kids Recalls to Repair Drop-Side Cribs Due to Entrapment, Suffocation and Fall Hazards",False,True
+2010-07-14,TTC,Snow Blowers Recalled by The Toro Company Due to Fire Hazard,False,True
+2010-06-17,TGT,Target Recalls Children's Belts Due to Violation of Lead Paint Standard,False,False
+2010-06-10,IKEA,"IKEA Recalls Roller Blinds, all Roman Blinds and all Roll-Up Blinds Due to Risk of Strangulation",False,False
+2010-05-20,TGT,Target Recalls Storage Trunks Due to Strangulation Hazard,False,True
+2010-05-20,WMT,Walmart Recalls General Electric® Coffee Makers Due to Fire Hazard,False,True
+2010-05-13,PLCE,The Children's Place Recalls Denim Shorts Due to Choking Hazard; Metal Snaps Could Detach,False,False
+2010-05-07,CNR,Conair Recalls BabylissPro Compact Hair Dryers Due to Laceration Hazard,False,True
+2010-04-30,GAP,Gap Recalls Baby Swimsuits Due to Strangulation Hazard,False,True
+2010-04-29,NWL,Graco-Branded Drop Side Cribs Made by LaJobi Recalled Due to Entrapment and Suffocation Hazards,False,False
+2010-04-01,WSM,Violation of Federal Mattress Flammability Standard Prompts Recall of Ottoman Bed Mattresses by PBteen (Recall Alert),False,False
+2010-03-18,NWL,Graco Recalls Harmony(tm) High Chairs Due to Fall Hazard,False,True
+2010-02-03,DG,Dollar General Recalls Toy Guns Due to Choking Hazard,False,False
+2010-01-20,NWL,Graco Recalls Strollers Due to Fingertip Amputation and Laceration Hazards,False,True
+2011-12-29,WSM,West Elm Recalls Dover Dining Table Due to Injury Hazard,False,False
+2011-12-28,WSM,Madeline Bed Canopy Recalled by Pottery Barn Kids Due to Impact Hazard,False,False
+2011-12-22,TGT,Target Recalls Circo Childrens' Travel Cases Due to Violation of Lead Paint Standard,False,False
+2011-12-15,HBB,Toasters Recalled by Hamilton Beach Due to Fire Hazard,False,True
+2011-11-30,BBY,Rocketfish Battery Case for iPhone 3G/3GS Recalled by Best Buy Due to Fire Hazard,False,True
+2011-11-16,COLM,Columbia Sportswear Recalls Batteries Sold With Jackets Due To Fire Hazard,False,True
+2011-11-03,UAA,Under Armour Recalls Chin Straps for Football Helmets Due to Laceration Hazard,False,True
+2011-11-01,IKEA,IKEA Recalls Wardrobe Mirror Doors Due to Laceration Hazard,False,True
+2011-10-25,BIG,Big Lots Recalls Glider Recliners with Ottomans Due to Entrapment and Finger Crushing Hazards,False,True
+2011-10-21,TGT,Target Recall Children's Frog Masks Due to Suffocation Hazard,False,False
+2011-10-06,IKEA,IKEA Recalls Children's Folding Tent Due to Laceration and Puncture Hazards,False,True
+2011-09-29,HUSQ-B.ST,Husqvarna Professional Products Recalls RedMax Brushcutter Due to Fire Hazard,False,True
+2011-09-15,TGT,"Target, Select Brands Recall Chefmate Blender Due to Laceration Hazard",False,True
+2011-09-14,LPL,Home Fires Prompt Dehumidifier Recall Reannouncement from LG Electronics,False,True
+2011-09-08,WSM,Dolls Recalled by Pottery Barn Kids Due To Strangulation Hazard,False,True
+2011-09-08,TGT,Target Recalls to Repair Embark Resistance Cords Due to Injury Hazard,False,True
+2011-08-23,TGT,Target Expands Recall of Step Stools with Storage Due to Fall Hazard,False,False
+2011-08-04,TGT,Target Recalls Step Stools with Storage Due to Fall Hazard,False,False
+2011-07-28,MAT,Fisher-Price Recalls to Repair Little People Builders' Load 'n Go Wagons due to Laceration Hazard,False,True
+2011-07-20,TGT,Target Recalls Children's Task Lamps Due to Laceration and Fire Hazards,False,True
+2011-07-05,DLTR,Dollar Tree Recalls Glass Votive Candle Holders Due to Fire and Laceration Hazards,False,True
+2011-06-30,HBB,Hamilton Beach Recalls Toasters Due to Fire Hazard,False,True
+2011-06-23,TGT,Target Recalls Infant Girls Sandals Due to Choking Hazard,False,True
+2011-06-16,BIG,Child's Entrapment Death Prompts Big Lots Recall of Metal Futon Bunk Beds,True,True
+2011-06-15,TGT,Target Expands Recall of Child Booster Seats Following Additional Reports of Falls,False,False
+2011-06-09,HUSQ-B.ST,Husqvarna Recalls TuffTorq Yard Tractors Due to Loss of Braking Ability,False,False
+2011-05-31,SMG,Bicycle Helmets Recalled by Bell Sports Due to Head Injury Hazard,False,True
+2011-05-25,WMT,Walmart Recalls GE Food Processors Due to Laceration and Fire Hazard,False,True
+2011-04-26,TTC,Toro Recalls Power Clear Snowblowers and Recycler Mowers Due to Fire or Burn Hazard,False,True
+2011-04-06,WSM,Williams-Sonoma Recalls Hot Chocolate Pots Due To Burn and Laceration Hazards,False,True
+2011-03-30,TTC,Mowers Recalled by The Toro Company Due to Injury Hazard,False,True
+2011-03-03,IKEA,IKEA Recalls Coffee/Tea Makers Due to Burn and Laceration Hazards,False,True
+2011-03-01,DKS,Dick's Sporting Goods Recalls Fitness Resistance Tubes Due to Contusion and Laceration Hazards,False,True
+2011-02-17,IKEA,IKEA Recalls to Repair Cribs Due to Mattress Support Collapse; Cribs Pose Entrapment and Suffocation Hazards,False,False
+2011-02-16,DG,Atico International USA Recalls Heaters Due to Fire Hazard; Sold Exclusively at Dollar General Stores,False,True
+2011-02-01,BGG,"Briggs & Stratton Recalls Model 40 V-Twin Engine Due to Injury Hazard; Used on Sears, Husqvarna, Bad Boy Riding Mowers",False,False
+2011-01-20,IKEA,IKEA Recalls Glass Mugs Due to Laceration Hazard,False,True
+2011-01-20,HUSQ-B.ST,Poulan Pro Generators Recalled by Husqvarna Professional Products Due to Fire Hazard,False,True
+2012-12-20,CRI,Sassy and Carter's-branded Hug N’ Tug Baby Toys Recalled Due to Choking Hazard,False,True
+2012-12-18,LPL,LG Recalls Top-Loading Washing Machines Due to Risk of Injury,False,True
+2012-12-18,PII,"Polaris Recalls Pro-RMK Snowmobiles Due to Injury, Death Hazard",False,False
+2012-12-04,HD,Home Depot Recalls Homer's All-Purpose Bucket Mug Due to Fire Hazard,False,False
+2012-11-28,COST,Kirkland Signature Saute Pans with Glass Lids Sold at Costco Recalled by Meyer Marketing Due to Laceration Hazard,False,True
+2012-11-27,TTC,Toro Riding Mowers Recalled Due to Fire Hazard,False,True
+2012-11-08,LPL,LG Electronics Recalls Electric Ranges Due to Burn and Fire Hazards,False,True
+2012-11-06,LOW,Master Forge Gas Grills Sold at Lowe's Stores Recalled Due to Fire and Burn Hazards; Made by Guangdong Vanward Electric,False,True
+2012-11-01,BOSE,Bose Recalls Dual-Voltage CineMate II Home Theater Speaker Systems Due to Fire Hazard,False,True
+2012-10-09,NWL,Graco Recalls Classic Wood Highchairs Due to Fall Hazard,False,False
+2012-09-26,BIG,Big Lots Recalls Garden Swings Due to Fall Hazard,False,False
+2012-08-30,TSCO,Inflatable Recreational Tubes Recalled by Tractor Supply Due to Chemical Burn and Irritation Hazard,False,True
+2012-08-21,LPL,LG Electronics and Sears Recall Gas Dryers For Repair Due to Fire Hazard,False,True
+2012-08-16,WSM,PBteen Recalls Bunk Beds Due to Risk of Injury,False,True
+2012-08-02,LOW,Patio Bistro Sets Sold at Lowe's Stores Recalled Due to Fall Hazard; Made by Midas Lin Co.,False,True
+2012-08-02,LPL,Sears Recalls Kenmore® Dehumidifiers Due to Fire and Burn Hazards,False,True
+2012-07-12,GAP,Old Navy Recalls Toddler Girl Aqua Socks Due to Slip and Fall Hazard,False,True
+2012-06-28,LOW,Exhaust Fans Sold at Lowe's Stores Recalled Due to Fire Hazard; Made by Delta Electronics Dongguan,False,False
+2012-06-28,IKEA,IKEA Recalls Track Lighting System Due to Electric Shock Hazard,False,False
+2012-06-20,BIG,"Big Lots Recalls Portable Ceramic Space Heaters Due to Fire, Electric Shock Hazard",False,True
+2012-06-01,SWK,Black & Decker Coffeemakers Recalled by Applica Consumer Products Due to Injury Hazard,False,True
+2012-05-23,LOW,Clip-on Desk Lamps Sold At Lowe's Stores Recalled Due to Shock Hazard; Made by He Shan Lide,False,True
+2012-04-26,TGT,Target Recalls Bunny Sippy Cups Due to Injury Hazard,False,False
+2012-04-05,WSM,West Elm Recalls Folding Chairs Due to Fall Hazard,False,True
+2012-04-04,HUSQ-B.ST,Husqvarna Recalls Grass and Hedge Trimmers Due to Fire Hazard,False,True
+2012-03-22,LEG,Adjustable Mattress Bases Recalled by Leggett & Platt Due to Fire Hazard,False,True
+2012-03-22,SMG,Lacrosse Helmets Recalled by Easton Sports Due to Facial Injury Hazard,False,True
+2012-02-02,WSM,Overarching Floor Lamp Recalled by West Elm Due to Shock Hazard,False,True
+2012-01-12,BIG,Big Lots Recalls Floor Lamps Due to Shock Hazard,False,True
+2012-01-11,THULE.ST,Chariot Carriers Recalls Child Bicycle Trailers and Conversion Kits Due to Injury Hazard,False,True
+2012-01-05,IKEA,IKEA Recalls to Repair High Chairs Due to Fall Hazard,False,True
+2012-01-05,TGT,Target Recalls LED Flashlight Sets Due to Fire and Burn Hazards,False,True
+2013-12-11,IKEA,IKEA Recalls Children's Wall-Mounted Lamps Due to Strangulation Hazard; One Child Death Reported,True,False
+2013-12-10,TTC,Toro Recalls TimeMaster and TurfMaster Lawn Mowers Due To Injury Hazard,False,True
+2013-12-05,ASO,Academy Sports + Outdoors Recalls Girls BCG Hooded Windsuits Due to Strangulation Hazard,False,False
+2013-10-29,TGT,Target Recalls Children's Sitting Stools Due to Fall Hazard,False,False
+2013-09-17,PLCE,The Children's Place Recalls Footed Pajamas Due to Violation of Federal Flammability Standard,False,False
+2013-09-03,TGT,Target Recalls Threshold Floor Lamps Due to Fire and Shock Hazard,False,True
+2013-08-20,AAPL,Apple Park Recalls Children’s Loungewear Due to Violation of Federal Flammability Standard,False,False
+2013-08-15,SWK,Applica Consumer Products Reannounces Black & Decker Spacemaker Coffeemaker Recall Due to Injury Hazard; Units Sold After Recall,False,True
+2013-08-15,IKEA,IKEA Recalls Junior Beds Due to Laceration Hazard,False,True
+2013-08-13,HUSQ-B.ST,Husqvarna Recalls Closed-Course/Competition Off-Road Motorcycles Due to Crash Hazard,False,False
+2013-08-08,BIG,Big Lots Recalls Tabletop Torches Due to Fire and Burn Hazards,False,True
+2013-07-25,HD,Home Depot Recalls Soleil Portable Fan Heaters Due to Fire Hazard,False,True
+2013-07-24,BIG,Big Lots Recalls Holiday Pathway Lights Due to Fire Hazard (Recall Alert),False,False
+2013-07-17,LPL,"Sears Reannounces Recall of Kenmore Dehumidifiers Due to Additional Reports of Fires, Burn, Low Consumer Response Rate",False,True
+2013-06-19,BBY,"Best Buy Recalls ATG Replacement Batteries for the MacBook Pro Due to Fire, Burn Hazards (Recall Alert)",False,True
+2013-06-19,PII,Polaris Recalls Ranger Off-Highway Vehicles Due to Burn Hazard (Recall Alert),False,True
+2013-06-06,IKEA,IKEA Recalls LYDA Jumbo Coffee/Tea Cups Due to Burn Hazard,False,True
+2013-05-29,WSM,Pottery Barn Kids Recalls Sweet Lambie Crib Bumpers Due to Entanglement Hazard,False,True
+2013-05-09,TTC,Toro Recalls Zero Turn Riding Mowers Due to Fire Hazard,False,True
+2013-04-24,TGT,Target Recalls Giada De Laurentiis Lasagna Pan Due to Laceration Hazard,False,True
+2013-04-23,WSM,West Elm Recalls Floor Lamps Due to Injury and Shock Hazards,False,True
+2013-04-09,HD,Home Depot Recalls CE Tech Riser Cable Due to Fire Hazard,False,False
+2013-03-28,SMG,Bell Sports Recalls BMX Bike Helmets Due to Risk of Head Injury; Sold Exclusively at Toys R Us,False,False
+2013-03-05,BGG,Briggs & Stratton Recalls Ariens Compact Snow Blowers Due to Fire Hazard,False,False
+2013-01-29,COLM,Columbia Sportswear Recalls Seven Models of Heated Jackets Due To Burn Hazard,False,True
+2013-01-16,TGT,Target Recalls Hand-Held Air Misters Due to Injury Hazard,False,True
+2013-01-15,TGT,Target Recalls Children's Two-Piece Pajama Sets Due to Violation of Federal Flammability Standard,False,False
+2013-01-15,TGT,Target Recalls Circo Girls Fleece Pajamas Due to Violation of Federal Flammability Standard,False,False
+2013-01-09,COLM,Columbia Sportswear Reannounces Its Recall of Batteries Sold With Jackets Due To Fire Hazard,False,True
+2013-01-09,PII,Polaris Recalls Ranger Recreational Off-Highway Vehicles Due to Loss of Control and Crash Hazard,False,False
+2013-01-08,MAT,Fisher-Price Recalls to Inspect Rock 'N Play Infant Sleepers Due to Risk of Exposure to Mold,False,False
+2013-01-02,ASO,Academy Sports + Outdoors Recalls Crossbow Cocking Ropes Due to Laceration Hazard,False,False
+2014-12-23,KDP,Keurig Recalls MINI Plus Brewing Systems Due to Burn Hazard,False,True
+2014-11-20,NWL,Graco Recalls 11 Models of Strollers Due to Fingertip Amputation Hazard,False,True
+2014-10-16,BGG,Briggs & Stratton Recalls Snapper Rear Engine Riding Mowers Due to Injury Hazard (Recall Alert),False,True
+2014-10-10,COST,Dimension Industries Recalls Sling Café Sets Due to Fall Hazard; Sold Exclusively at Costco (Recall Alert),False,False
+2014-10-09,WSM,Rejuvenation Recalls Hanging Lamps Due to Risk of Injury (Recall Alert),False,True
+2014-09-30,HUSQ-B.ST,Husqvarna Recalls Craftsman Push Mowers Due to Injury Hazard; Sold Exclusively at Orchard Supply Hardware (Recall Alert),False,False
+2014-09-16,IKEA,IKEA Recalls Children's Swing Due To Fall Hazard,False,False
+2014-08-06,VZIO,VIZIO Recalls to Repair 39- and 42-Inch E-Series Flat Panel Televisions Due to Risk of Tip Over,False,True
+2014-08-01,PETS,PetSmart Recalls Top Fin Plastic Aquarium Heaters Due to Electrical Shock Hazard,False,False
+2014-07-23,WSM,Pottery Barn Recalls Bar Stools Due to Fall Hazard (Recall Alert),False,True
+2014-07-02,SWK,Porter-Cable Fixed-Base Production Routers Recalled Due to Electrical Shock Hazard,False,False
+2014-06-12,BIG,Big Lots Recalls Ottomans Due to Fall Hazard,False,True
+2014-05-28,HBB,Hamilton Beach Recalls Baby Food Makers Due to Small Parts Hazard,False,True
+2014-05-14,COST,Dimension Industries Recalls Outdoor Dining Chairs Due to Fall Hazard; Sold Exclusively at Costco,False,False
+2014-04-29,IKEA,IKEA Reannounces and Expands Recall of Children's Wall-Mounted Lamps Due to Strangulation Hazard,True,False
+2014-04-24,PETS,PetSmart Recalls Fish Bowls Due to Laceration Hazard,False,False
+2014-04-01,DYSON,Dyson Recalls Bladeless Portable Electric Heaters Due to Fire Hazard,False,True
+2014-03-20,IKEA,IKEA Recalls Children's Bed Canopies Due to Strangulation Hazard,False,False
+2014-03-12,FIT,Fitbit Recalls Force Activity-Tracking Wristband Due to Risk of Skin Irritation,False,False
+2014-02-25,PII,Polaris Recalls Ranger Recreational Off-Highway Vehicles Due to Crash Hazard (Recall Alert),False,False
+2014-01-29,IKEA,IKEA Expands Recall of Junior Beds that Pose Laceration Hazard,False,False
+2014-01-23,WSM,Pottery Barn Recalls Morovian Star Pendant Chandeliers Due to Risk of Injury (Recall Alert),False,True
+2014-01-23,SPB,Rayovac Flashlights Recalled by Spectrum Brands Due to Burn Hazard,False,True
+2014-01-15,UAA,Under Armour Recalls Infant Sports Jersey Kits Due To Laceration and Choking Hazards (Recall Alert),False,True
+2014-01-02,WMT,Walmart Recalls Card Table and Chair Sets Due to Finger Amputation and Fall Hazards,False,True
+2015-12-10,DLTR,Dollar Tree Recalls Burn Relief Gel Due to Failure to Meet Child Resistant Closure Requirement,False,False
+2015-12-10,PII,Polaris Recalls RZR XP Turbo Recreational Off-Highway Vehicles Due to Fire Hazard (Recall Alert),False,True
+2015-12-10,PII,Polaris Recalls Snowmobiles Due to Crash Hazard (Recall Alert),False,True
+2015-11-24,TTC,Toro Recalls TimeCutter Riding Mowers Due to Fire Hazard,False,True
+2015-11-17,PETS,PetSmart Expands Recall of Fish Bowls Due to Laceration Hazard ,False,False
+2015-11-17,PETS,PetSmart Recalls Top Fin Betta Bowl Kits Due to Laceration Hazard ,False,False
+2015-11-12,SN,Laceration Injuries Prompt SharkNinja to Recall Ninja BL660 Blenders to Provide New Warnings and Instructions ,False,True
+2015-10-28,WSM,Pottery Barn Kids Recalls Avengers and Darth Vader Water Bottles Due to Violation of Lead Paint Standard ,True,False
+2015-10-06,PII,Polaris Recalls RZR Recreational Off-Highway Vehicles Due to Fire Hazard (Recall Alert),False,True
+2015-09-24,BBBY,Bed Bath & Beyond Hammock Stands Recalled by Pride Family Brands Due To Fall Hazard,False,True
+2015-09-08,IKEA,IKEA Recalls Crib Mattresses Due to Violation of Federal Flammability Standard,False,False
+2015-08-18,IKEA,IKEA Recalls Children’s Nightlight Due to Electrical Shock Hazard,False,False
+2015-08-06,PLCE,The Children's Place Recalls Boys' Varsity Jackets Due to Choking Hazard,False,False
+2015-07-29,WHR,Whirlpool Recalls Jenn-Air Wall Ovens Due to Risk of Burns,False,True
+2015-07-23,BGG,Briggs & Stratton Recalls Simplicity Riding Mowers and Garden Tractors Due to Risk of Injury,False,False
+2015-07-23,HUSQ-B.ST,"Husqvarna Recalls Lawn and Garden Tillers Due to Risk of Bodily Injury, Laceration",False,True
+2015-07-23,PII,Polaris Recalls Youth RZR Recreational Off-Highway Vehicles Due to Fire Hazard (Recall Alert),False,False
+2015-07-21,TGT,Target Recalls Circo Night Lights Due to Fire Hazard,False,True
+2015-07-17,COST,EKO Recalls Motion Sensor Trash Cans Sold Exclusively at Costco Due to Laceration Hazard (Recall Alert),False,True
+2015-06-25,LULU,Tops with Elastic Draw Cords Recalled by lululemon athletica Due to Injury Hazard,False,True
+2015-06-19,PETS,Top Fin Plastic Aquarium Heaters Recalled by PetSmart Due to Electrical Shock Hazard,False,True
+2015-06-04,BIG,Big Lots Recalls Hanging Chairs Due to Fall Hazard,False,True
+2015-06-03,AAPL,Apple Recalls Beats Pill XL Portable Wireless Speakers Due to Fire Hazard,False,True
+2015-05-12,IKEA,IKEA Recalls Pressure-Mounted Safety Gates Due to Fall Hazard,False,True
+2015-05-01,IKEA,IKEA Expands Recall of Crib Mattresses Due to Risk of Entrapment,False,True
+2015-04-16,TTC,Toro Recalls Recycler Mowers Due to Injury Hazard (Recall Alert),False,False
+2015-04-08,HD,Dimension Industries Recalls Outdoor Patio Set Rockers Due to Fall Hazard: Sold Exclusively at Home Depot,False,True
+2015-03-11,KR,Kid's Korner Children's Zipper Hooded Sweatshirts Recalled by Kroger Due to Choking Hazard,False,True
+2015-01-13,IKEA,IKEA Recalls Crib Mattresses Due to Risk of Entrapment,False,True
+2016-12-29,PII,Polaris Recalls Sportsman 570 All-Terrain Vehicles Due to Fire Hazard,False,True
+2016-12-16,LPL,LG Electronics Recalls Portable Air Conditioners Due to Fire Hazard,False,True
+2016-12-06,TGT,Target Reannounces Recall of Menorahs Due to Fire Hazard,False,True
+2016-10-20,TGT,Target Recalls Halloween LED Gel Clings Due to Choking and Button Battery Ingestion Hazards,False,False
+2016-10-18,HUSQ-B.ST,Husqvarna Recalls Lawn Mowers Due to Laceration Hazard,False,True
+2016-09-29,WMT,Walmart Recalls Tripod Stools Due to Fall Hazard,False,False
+2016-09-15,PII,Polaris Recalls Ranger Recreational Off-Highway Vehicles Due to Fire and Burn Hazards,False,True
+2016-09-01,PII,Polaris Recalls RZR XP Turbo Recreational Off-Highway Vehicles Due to Fire Hazard; Severe Burn Injuries; Includes Previously Recalled RZR Tu,False,True
+2016-08-25,WHR,Whirlpool Recalls Microwaves Due to Fire Hazard,False,True
+2016-08-09,HD,Brown Jordan Services Recalls Swivel Patio Chairs Due to Fall Hazard; Sold Exclusively at Home Depot,False,True
+2016-07-14,IKEA,IKEA Recalls Safety Gates and Safety Gate Extensions Due to Fall Hazard,False,True
+2016-06-28,IKEA,"Following an Additional Child Fatality, IKEA Recalls 29 Million MALM and Other Models of Chests and Dressers Due to Serious Tip-Over Hazard;",True,True
+2016-06-28,PII,Polaris Recalls Ranger ROVs Due to Fire Hazard (Recall Alert),False,True
+2016-06-23,HPQ,HP Recalls Batteries for HP and Compaq Notebook Computers Due to Fire and Burn Hazards,False,False
+2016-05-17,TGT,Target Recalls Menorahs Due to Fire Hazard,False,True
+2016-05-03,WMT,Walmart Recalls Rival Electric Water Kettles Due to Burn and Shock Hazards,False,True
+2016-04-19,PII,"Polaris Recalls RZR Recreational Off-Highway Vehicles Due to Fire Hazard; Severe Burn Injuries, One Death Reported",True,True
+2016-04-14,ASO,Academy Sports + Outdoors Recalls Marinade Injectors Due to Ingestion Hazard,False,True
+2016-04-14,MAT,Fisher-Price Recalls Infant Cradle Swings Due to Fall Hazard,False,True
+2016-04-07,IKEA,IKEA Recalls Children's Bat Cape Costumes Due to Strangulation Hazard,False,False
+2016-03-18,IKEA,IKEA Recalls Floor and Table Lamps due to Shock Hazard,False,False
+2016-03-02,TGT,Illume Recalls Valentine's Day-Themed Ceramic Mugs Due to Fire Hazard; Sold Exclusively at Target Stores,False,True
+2016-02-18,AAPL,Apple Recalls Travel Adapter Kits and Plugs Due to Risk of Electric Shock,False,True
+2016-02-09,IKEA,IKEA Recalls Ceiling Lamps Due to Laceration Hazard,False,True
+2016-02-04,DG,Dollar General Recalls Construction Truck Toy Vehicles Due to Fire and Burn Hazards; Sold Exclusively at Dollar General ,False,True
+2016-01-19,WSM,West Elm Recalls Bar Stools Due to Fall Hazard; Sold Exclusively at West Elm,False,True
+2016-01-14,IKEA,IKEA Recalls Toy Drums and Drumstick Sets Due to Choking Hazard,False,True
+2016-01-12,WMT,Walmart Recalls Rival Griddles Due to Shock Hazard; Sold Exclusively at Walmart,False,False
+2017-12-21,PII,Polaris Recalls RZR XP 4 Turbo Recreational Off-Highway Vehicles Due to Fire Hazard (Recall Alert),False,True
+2017-12-04,WSM,West Elm Recalls Table Lamps Due to Shock Hazard,False,True
+2017-11-21,IKEA,IKEA Reannounces Recall of MALM and Other Models of Chests and Dressers Due to Serious Tip-over Hazard; 8th Child Fatality Reported; Consume,True,True
+2017-11-17,SNBR,Sleep Number Recalls Foot Warmers Sold with Sleep Number 360 Smart Beds Due to Burn Hazard (Recall Alert),False,True
+2017-10-30,PII,Polaris Recalls General Recreational Off-Highway Vehicles Due to Crash Hazard,False,True
+2017-10-24,MAT,Fisher-Price Recalls Infant Motion Seats Due to Fire Hazard,False,True
+2017-10-17,PII,Polaris Recalls ACE 325 Recreational Off-Highway Vehicles Due to Fire and Burn Hazards,False,True
+2017-10-17,TGT,Target Recalls Leather Pouf Ottoman Due to Suffocation and Choking Hazards,False,False
+2017-10-10,HD,Outlet Converters Recalled by Ningbo Litesun Electric with Home Depot Due to Shock and Fire Hazards,False,False
+2017-09-27,DKS,DICK'S Sporting Goods Recalls Resistance Tubes Due to Injury Hazard,False,False
+2017-09-13,TGT,Target Recalls Room Essentials 4-Drawer Dressers Due to Tip-Over and Entrapment Hazards,False,True
+2017-08-23,ASO,Academy Sports + Outdoors Recalls Crawfish Kits with Strainer Due to Fire Hazard,False,True
+2017-08-22,PII,Polaris Recalls GENERAL Recreational Off-Highway Vehicles Due to Crash Hazard (Recall Alert),False,False
+2017-08-08,PII,Polaris Recalls Scrambler All-Terrain Vehicles Due to Crash Hazard,False,True
+2017-08-03,RH,"RH Recalls Furniture Due to Injury, Laceration Hazards",False,False
+2017-07-25,PII,"Polaris Recalls RZR 170 Recreational Off-Highway Vehicles Due to Fuel Leak, Fire Hazards",False,True
+2017-07-19,PII,"Polaris Recalls Sportsman 570 All-Terrain Vehicles Due to Fuel Leak, Fire Hazards",False,True
+2017-07-18,PII,Polaris Recalls RZR 570 and RZR S 570 Recreational Off-Highway Vehicles Due to Crash and Injury Hazards (Recall Alert),False,False
+2017-07-05,HD,Lumicentro Internacional with Home Depot Recalls Crystal Chandeliers Due to Fire and Burn Hazards,False,True
+2017-06-29,HD,Design Solutions International with Home Depot Recalls Light Fixtures Due to Laceration and Burn Hazards,False,True
+2017-05-24,LEG,Office Chairs Recalled by Leggett & Platt Office Components Due to Fall Hazard,False,False
+2017-05-24,WSM,Williams-Sonoma Recalls Rejuvenation Wall Sconces Due to Shock Hazard (Recall Alert),False,True
+2017-05-09,PII,Snowmobiles Recalled by Polaris Due to Crash Hazard (Recall Alert),False,True
+2017-04-13,PII,Polaris Recalls Ranger 900 Recreational Off-Highway Vehicles Due to Fire and Burn Hazards,False,True
+2017-04-13,PII,Polaris Recalls Sportsman All-Terrain Vehicles Due to Crash Hazard (Recall Alert),False,True
+2017-04-13,TGT,Target Recalls Water Absorbing Toys Due to Serious Ingestion Hazard,False,False
+2017-03-29,TGT,Target Recalls Magnetic Tic Tac Toe Games Due to Choking and Magnet Ingestion Hazards,False,True
+2017-03-21,PII,Polaris Recalls Sportsman 850 and 1000 All-Terrain Vehicles Due to Burn and Fire Hazards,False,True
+2017-03-02,PII,Polaris Recalls RZR and GENERAL Recreational Off-Highway Vehicles Due to Burn and Fire Hazards,False,True
+2017-02-13,TGT,Target Recalls Patio Benches Due to Fall Hazard,False,True
+2017-02-02,RH,Restoration Hardware Recalls Mirrors Due to Laceration Hazard,False,True
+2017-01-31,LOW,Bar Chairs Sold at Lowe's Stores Recalled Due to Fall Hazard; Made by 3i Corporation,False,True
+2017-01-31,HD,Casual Living Worldwide Recalls Swivel Patio Chairs Due to Fall Hazard; Sold Exclusively at Home Depot,False,False
+2017-01-27,IKEA,IKEA Recalls Beach Chairs Due to Fall and Fingertip Amputation Hazards,False,True
+2017-01-24,HPQ,HP Expands Recall of Batteries for HP and Compaq Notebook Computers Due to Fire and Burn Hazards,False,False
+2017-01-24,TGT,Pulse Performance Recalls Children's Electric Scooters Due to Fall Hazard; Sold Exclusively at Target,False,False
+2017-01-17,RH,RH Baby & Child Recalls Mobiles Due to Choking Hazard (Recall Alert),False,True
+2018-12-18,PLCE,The Children's Place Recalls Infant Snowsuits Due to Choking Hazard,False,True
+2018-12-13,HD,The Company Store Recalls Children's Robes Due to Violation of Federal Flammability Standards (Recall Alert),False,False
+2018-11-27,IKEA,IKEA Recalls Dining Tables Due to Laceration Hazard,False,True
+2018-11-15,RH,RH Recalls Metal-Wrapped Coffee Tables Due to Risk of Lead Exposure (Recall Alert),False,False
+2018-11-01,SWK,Black & Decker Recalls Hammer Drills Due to Injury Hazard,False,True
+2018-10-10,BGG,"Briggs & Stratton Recalls Portable Generator Fuel Tank Replacement Caps, Due to Fire Hazard",False,False
+2018-10-03,WMT,Walmart Recalls Camp Axes Due to Injury Hazard,False,False
+2018-09-27,IKEA,IKEA Recalls Ceiling Lamps Due to Impact and Laceration Hazards,False,True
+2018-09-25,COOK,Traeger Grills Recalls Wood Pellet Grills Due to Fire Hazard,False,True
+2018-09-05,PII,Polaris Recalls Ranger Recreational Off-Highway Vehicles Due to Crash Hazard (Recall Alert),False,True
+2018-08-30,PETS,PetSmart Recalls Strip Lights for Reptile Cages Due to Fire Hazard,False,False
+2018-08-27,PII,Polaris Recalls RZR XP Turbo S Recreational Off-Highway Vehicles Due to Injury Hazard (Recall Alert),False,True
+2018-08-17,PII,Polaris Recalls ACE 150 and Ranger 150 Recreational Off-Highway Vehicles Due to Crash Hazard (Recall Alert),False,True
+2018-08-08,PII,Bobcat Company Recalls Utility Vehicles Due To Burn and Fire Hazards (Recall Alert),False,True
+2018-08-08,PII,Polaris Recalls Gravely Utility Vehicles Due To Fire and Burn Hazards (Recall Alert),False,True
+2018-05-24,IKEA,IKEA Recalls Bicycles Due to Fall Hazard,False,False
+2018-05-02,CRI,Carter's Recalls Children's Cardigan Sets Due to Choking Hazard,False,True
+2018-04-20,BGG,Briggs & Stratton Recalls Surface Cleaners Due to Injury Hazard,False,False
+2018-04-19,PII,Polaris Recalls Phoenix 200 All-Terrain Vehicles Due to Crash Hazard,False,True
+2018-04-19,PII,Polaris Recalls Ranger XP Recreational Off-Highway Vehicles Due to Injury Hazard (Recall Alert),False,True
+2018-04-02,PII,Polaris Recalls RZR XP 1000 Recreational Off-Highway Vehicles (ROVs) Due to Fire Hazard,False,True
+2018-03-20,BGG,Briggs & Stratton Recalls Riding Mowers Due to Risk of Injury,False,False
+2018-03-07,HUSQ-B.ST,Husqvarna Motorcycles Recalls Closed Course Competition Motorcycles Due to Crash Hazard (Recall Alert),False,False
+2018-03-01,NWL,Graco Recalls Highchairs Due to Fall Hazard; Sold Exclusively at Walmart,False,True
+2018-02-21,HD,Outdoor Gas Fire Pits Recalled Due to Burn Hazard; Sold Exclusively at Home Depot; Made by Yayi,False,True
+2018-02-20,WHR,Whirlpool Recalls KitchenAid Electric Kettles Due to Burn Hazard,False,True
+2018-02-13,WSM,West Elm Recalls Glass Tables Due to Risk of Injury (Recall Alert),False,True
+2018-02-08,HUSQ-B.ST,Husqvarna Recalls Residential Zero Turn Riding Mowers Due to Fire Hazard,False,False
+2018-01-18,BBBY,Bed Bath & Beyond Recalls Hudson Comforters by UGG Due to Risk of Mold Exposure,False,False
+2018-01-04,HPQ,HP Recalls Batteries for Notebook Computers and Mobile Workstations Due to Fire and Burn Hazards,False,True
+2019-12-19,SMG,BMC Recalls Bicycles and Framesets Due to Fall Hazard,False,True
+2019-11-27,SWK,Stanley Black & Decker Recalls Wooden Handle Nailing Hammer Due to Injury Hazard,False,True
+2019-11-14,BGG,Briggs & Stratton Recalls Snapper Rear Engine Riding Mowers Due to Injury Hazard,False,False
+2019-10-08,IKEA,IKEA Recalls Infant Bibs Due to Choking Hazard,False,True
+2019-09-26,SWK,DeWALT Recalls Utility Bars Due to Injury Hazard,False,True
+2019-08-30,RH,RH Recalls Children's Chairs and Stools Due to Violation of Federal Lead Paint Ban,False,False
+2019-08-30,RH,RH Recalls Turkish Robes Due to Violation of Federal Flammability Standard,False,True
+2019-08-28,WHR,Whirlpool Recalls Glass Cooktops with Touch Controls Due to Burn and Fire Hazards,False,True
+2019-07-24,LOW,Porter Cable Table Saws Sold Exclusively at Lowe's Stores Recalled Due to Fire Hazard; Made by Chang Type,False,True
+2019-07-10,BOSE,Bose Recalls EdgeMax® and FreeSpace® Loudspeakers Due to Injury Hazard (Recall Alert),False,True
+2019-07-10,HD,Everbilt Door Pulls Recalled Due to Laceration Hazard; Sold Exclusively at Home Depot; Made by Wellsco International Group,False,True
+2019-07-03,HD,The Company Store Recalls Girl's Pajama Sets Due to Violation of Federal Flammability Standard (Recall Alert),False,False
+2019-06-27,AAPL,Apple Recalls 15-Inch MacBook Pro Laptop Computers Due to Fire Hazard,False,True
+2019-06-27,MAT,Fisher-Price Recalls Inclined Sleeper Accessory Included with Ultra-Lite Day & Night Play Yards Due to Safety Concerns About Inclined Sleep ,False,False
+2019-06-11,TGT,Target Recalls Toddler Boots Due to Choking Hazard,False,True
+2019-06-05,AAPL,Apple Recalls Three-Prong Wall Plug Adapters Included in World Travel Adapter Kit Due to Risk of Electric Shock,False,True
+2019-06-04,PII,Polaris Recalls Recreational Off Highway Vehicles Due to Crash Hazard (Recall Alert),False,True
+2019-06-04,PII,Polaris Recalls RZR Recreational Off-Highway Vehicles Due to Crash and Injury Hazards (Recall Alert),False,True
+2019-05-29,TGT,Target Recalls USB Charging Cables Due to Shock and Fire Hazards,False,True
+2019-05-23,DKS,DICK'S Sporting Goods Recalls Ethos Pull-Up Assist Due To Laceration Hazard,False,True
+2019-04-18,RH,RH Recalls Callum Canopy Beds Due to Injury Hazard (Recall Alert),False,True
+2019-04-18,TGT,Target Recalls Wooden Toy Vehicles Due to Choking Hazard,False,True
+2019-04-12,MAT,Fisher-Price Recalls Rock 'n Play Sleepers Due to Reports of Deaths,True,False
+2019-04-11,DKS,DICK'S Sporting Goods Recalls Hunters' Tree Stands Due to Fall Hazard,False,True
+2019-04-10,HUSQ-B.ST,KTM and Husqvarna Motorcycles Recall Motorcycles Due to Crash Hazard (Recall Alert),False,False
+2019-03-12,HPQ,HP Expands Recall of Batteries for Notebook Computers and Mobile Workstations Due to Fire and Burn Hazards,False,True
+2019-02-19,ASO,Academy Sports + Outdoors Recalls Turkey Fryer Due to Fire Hazard,False,True
+2019-02-12,TGT,Target Recalls Toddler Boots Due to Choking Hazard,False,True
+2019-02-06,DELL,Dell Recalls Hybrid Power Adapters Sold with Power Banks Due to Shock Hazard,False,True
+2019-02-05,SWK,DeWALT Recalls Drills Due to Shock Hazard,False,False
+2019-02-05,MAT,Fisher-Price Recalls Children's Power Wheels Barbie Campers Due to Injury Hazard,False,True
+2020-12-30,TGT,Target Recalls Infant Rompers Due to Choking Hazard,False,False
+2020-12-30,TGT,Target Recalls Infant-Toddler Girl's One-Piece Rashguard Swimsuits Due to Choking Hazard,False,True
+2020-12-23,HD,King of Fans Recalls Hampton Bay Mara Ceiling Fans Due to Injury Hazard; Sold Exclusively at Home Depot,False,False
+2020-12-16,NWL,Graco Recalls Inclined Sleeper Accessory Included with Four Models of Playards to Prevent Risk of Suffocation,False,False
+2020-12-09,SWK,Black & Decker Recalls CRAFTSMAN 10-Inch Corded Chain Saws Due to Laceration Hazard,False,True
+2020-12-09,TGT,Washington Shoe Company Recalls Western Chief Toddler Boots Due to Choking Hazard; Sold Exclusively at Target,False,True
+2020-11-25,RH,RH Recalls Wine Barrel Chandeliers Due to Injury Hazard,False,True
+2020-11-19,PII,Polaris Recalls RZR Recreational Off-Highway Vehicles Due to Injury Hazard (Recall Alert),False,True
+2020-11-10,BIG,Fire Pit Tables Sold Exclusively at Big Lots Recalled Due to Fire Hazard; Manufactured by Sunjoy,False,True
+2020-11-10,KSS,Kohl's Recalls Three-Wick SONOMA Goods For Life Branded Candles Due to Fire and Burn Hazards,False,True
+2020-11-04,TGT,Target Recalls Toddler Boots Due to Choking Hazard,False,True
+2020-11-04,YETI,YETI Recalls Rambler Travel Mugs with Stronghold Lid Due to Injury and Burn Hazards,False,True
+2020-10-21,BBBY,Bed Bath & Beyond Recalls SALT Lounge Chairs Due to Fall Hazard,False,True
+2020-10-21,JAKK,Jakks Pacific Recalls to Repair Morfboard® Skate & Scoot Scooters Due to Fall Hazard,False,True
+2020-10-15,PTON,Peloton Recalls PR70P Bike Pedals Due to Laceration Hazard (Recall Alert),False,True
+2020-09-23,LOW,Kobalt Cordless Electric Chainsaws Sold Exclusively at Lowe's Stores Recalled Due to Laceration Hazard; Distributed by Hongkong Sun Rise Tra,False,True
+2020-09-23,LOW,Kobalt Cordless Electric Pole Saws Sold Exclusively at Lowe's Stores Recalled Due to Laceration Hazard; Distributed by Hongkong Sun Rise Tra,False,True
+2020-09-16,RH,RH Recalls Industrial Three-Panel Mirrors Due to Injury Hazard,False,True
+2020-08-19,HAS,Hasbro Recalls Super Soaker XP 20 and XP 30 Water Blasters Due to Violation of Federal Lead Content Ban; Sold Exclusively at Target,False,False
+2020-08-12,THULE.ST,Thule Recalls Strollers Due to Injury Hazard,False,True
+2020-07-23,PII,Polaris Recalls Ranger Off-Road Vehicles and PRO XD and Bobcat Utility Vehicles Due to Crash Hazard (Recall Alert),False,True
+2020-07-23,HD,Willis Electric Recalls Home Accents Holiday Artificial Christmas Trees Due to Burn Hazard; Sold Exclusively at Home Depot,False,True
+2020-07-22,TGT,Manhattan Toy Recalls 'Manhattan Ball' Activity Toys Due to Choking Hazard; Sold Exclusively at Target,False,False
+2020-07-16,PII,Polaris Recalls Snowmobiles Due to Fire Hazard (Recall Alert),False,True
+2020-07-09,RH,RH Recalls Riveted Mesh Floor Lamps Due to Fire Hazard (Recall Alert),False,True
+2020-07-02,PII,Polaris Recalls Phoenix 200 All-Terrain Vehicles ATVs Due to Crash Hazard (Recall Alert),False,True
+2020-07-02,PII,Polaris Recalls Ranger and General Utility Vehicles Due to Crash Hazard (Recall Alert),False,False
+2020-06-10,DKS,DICK'S Sporting Goods Recalls Safety Ropes Due to Fall and Injury Hazards,False,True
+2020-04-16,PII,Polaris Recalls Model Year 2018 to 2020 Ranger XP 1000 Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2020-04-16,PII,Polaris Recalls Model Year 2019 to 2020 Ranger XP 1000 Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,False
+2020-04-16,PII,Polaris Recalls PRO XD and Ranger Utility Vehicles Due to Injury Hazard (Recall Alert),False,False
+2020-03-19,THULE.ST,Thule Recalls Thule Sleek Car Seat Adapters Due to Fall Hazard,False,True
+2020-03-05,RH,RH Recalls Floor Lamps Due to Fire Hazard (Recall Alert),False,True
+2020-03-04,IKEA,IKEA Recalls KULLEN 3-Drawer Chests Due to Tip-Over and Entrapment Hazards; Consumers Urged to Anchor Chests or Return for Refund,False,False
+2020-02-26,HD,Home Depot Recalls 4-Drawer Whitewash Chests Due to Tip-Over and Entrapment Hazards,False,False
+2020-01-30,PII,Bobcat Company Recalls Utility Vehicles (UTVs) Due to Collision and Crash Hazard (Recall Alert),False,False
+2020-01-30,PII,Polaris Recalls Brutus Utility Vehicles (UTVs) Due to Collision and Crash Hazard (Recall Alert),True,True
+2020-01-30,PII,Polaris Recalls Pro XD Utility Vehicles Due to Collision and Crash Hazards (Recall Alert),True,True
+2020-01-29,NWL,Graco Recalls Little Lounger Rocking Seats to Prevent Risk of Suffocation,False,False
+2021-12-23,PII,Polaris Recalls Recreational Off-Road Vehicles Due to Crash Hazard (Recall Alert),False,True
+2021-12-10,TGT,Target Recalls Decorative Mailbox Due to Laceration Hazard,False,True
+2021-11-12,RH,RH Recalls Outdoor Torches Due to Fire Hazard (Recall Alert),False,True
+2021-10-22,WMT,Walmart Recalls Better Homes and Gardens Essential Oil Infused Aromatherapy Room Spray with Gemstones Due to Rare and Dangerous Bacteria; Tw,True,False
+2021-09-29,KSS,Kohl's Recalls SONOMA Goods For Life Branded Ultimate Oversized Antigravity Chairs Due to Fall Hazard,False,True
+2021-09-23,PII,Phoenix 200 All-Terrain Vehicles ATVs Recalled by Polaris Due to Crash Hazard (Recall Alert),False,True
+2021-09-09,COST,Shower Benches Recalled Due to Fall Hazard; Made by Ivena and Sold Exclusively at Costco (Recall Alert),False,True
+2021-09-01,PETS,PetSmart Recalls Top Paw Double Diner Dog Bowls Due to Laceration Hazard,False,False
+2021-08-04,DG,"Sling Loungers Sold at Dollar General Recalled Due to Amputation, Laceration, and Pinching Hazard; Manufactured by Shanghai Worth Garden Pro",False,True
+2021-07-29,GNRC,Generac Recalls Portable Generators Due to Finger Amputation and Crushing Hazards,False,True
+2021-07-22,PII,Polaris Recalls GENERAL Recreational Off-Highway Vehicles Due to Crash Hazard (Recall Alert),False,False
+2021-07-22,PII,Polaris Recalls RZR Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,False
+2021-07-14,ASO,Academy Sports + Outdoors Recalls Ozone 500 Girls' and Boys' Elevate 24-Inch Bicycles Due to Fall and Injury Hazards,False,True
+2021-07-01,WSM,Rejuvenation Recalls Deep Frame Mirrors Due to Laceration and Injury Hazards (Recall Alert),False,True
+2021-06-03,MAT,Fisher-Price Recalls 4-in-1 Rock 'n Glide Soothers After Four Infant Deaths; 2-in-1 Soothe 'n Play Gliders Also Recalled,True,False
+2021-05-26,TGT,Target Recalls Shower Stools Due to Fall Hazard; Sold Exclusively at Target,False,False
+2021-05-19,WMT,Cheyenne Products Recalls Folding Chairs and Barstools Due to Fall Hazard,False,True
+2021-05-19,IKEA,"IKEA Recalls Bowls, Plates, and Mugs Due to Burn Hazard",False,True
+2021-05-13,PII,Polaris Recalls RZR Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2021-05-12,BGG,"Briggs & Stratton Recalls YTL, Longli and TIYA Log Splitters with Briggs & Stratton® Engines Due to Injury Hazard",False,False
+2021-05-05,PTON,Peloton Recalls Tread Treadmills Due to Risk of Injury,True,True
+2021-05-05,PTON,Peloton Recalls Tread+ Treadmills After One Child Died and More than 70 Incidents Reported,True,True
+2021-04-14,TGT,Battat Recalls Infant Teethers Due to Choking Hazard; Sold Exclusively at Target,False,True
+2021-04-14,TGT,Target Recalls Cat & Jack Baby Rompers Due to Choking Hazard,False,True
+2021-04-07,RH,RH Recalls Children's Bath Wraps Due to Violation of Federal Flammability Standard,False,True
+2021-03-25,HUSQ-B.ST,"KTM, Husqvarna and GASGAS Recall Closed Course Competition Motorcycles Due to Crash Hazard (Recall Alert)",False,True
+2021-03-25,PII,"Polaris Recalls Ranger Recreational Off-Highway Vehicles and ProXD, Gravely and Bobcat Utility Vehicles Due to Fire Hazard (Recall Alert)",False,True
+2021-03-18,BGG,Briggs & Stratton Recalls YTL Log Splitters with Briggs & Stratton Engines Due to Injury Hazard (Recall Alert),False,False
+2021-03-11,HUSQ-B.ST,KTM and Husqvarna Motorcycles Recall Closed Course Competition Motorcycles Due to Crash Hazard (Recall Alert),False,True
+2021-03-04,PII,Polaris Recalls Ranger Recreational Off-Highway Vehicles and ProXD Utility Vehicles Due to Crash Hazard (Recall Alert),False,True
+2021-02-25,HD,Home Depot Recalls Wood Windsor Dining Chair Sets Due to Fall Hazard (Recall Alert),False,True
+2021-02-17,ANKER,Anker Play Products Recalls 10-in-1 Incredible Inventions Science Kit Due to Violation of the Federal Lead Paint Ban,False,True
+2021-02-17,TTC,Toro Recalls Power Max Snowthrowers Due to Amputation Hazard,False,True
+2021-01-06,ASO,Academy Sports + Outdoors Recalls Ozone 500 Density Bicycles Due to Fall and Injury Hazards,False,False
+2022-12-22,TGT,Target Recalls Children's Pillowfort Weighted Blankets Due to Asphyxiation Hazard; Two Fatalities Reported,True,False
+2022-12-01,CNR,Conair Recalls Cuisinart Compact Blender & Juice Extractor Combos Due to Laceration Hazard,False,True
+2022-12-01,PII,Polaris Recalls RZR Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2022-12-01,TGT,Target Recalls Cloud Island 4-Piece Plush Toy Sets Due to Choking Hazard,False,True
+2022-11-17,PII,"Polaris Industries Recalls MATRYX, AXYS and Pro-Ride Snowmobiles Due to Fire Hazard (Recall Alert)",False,True
+2022-11-10,GNRC,CPSC Reannounces Recall of Generac Portable Generators; Additional Finger Amputation and Crushing Injury Reported; New Repair Kit Available,False,True
+2022-11-03,ANKER,Anker Play Products Recalls Bolt Foldable Children's Scooters Due to Violation of Federal Lead Paint Ban; Lead Poisoning Hazard,False,False
+2022-11-03,SPB,Empower Brands Recalls Black+Decker® Garment Steamers Due to Burn Hazard,False,True
+2022-10-06,TGT,Target Recalls Tea Kettles Due to Fire and Burn Hazards,False,True
+2022-08-25,IKEA,IKEA Recalls METALLISK Espresso Makers Due to Burn and Injury Hazards,False,True
+2022-08-25,PII,Polaris Industries Recalls Patriot Boost Snowmobiles Due to Injury Hazard (Recall Alert),False,False
+2022-08-04,SWK,DeWALT Recalls Nearly 1.4 Million Miter Saws Due to Injury and Laceration Hazards,False,True
+2022-07-07,COST,Samson International Recalls Cayden 9-Drawer Chests Due to Tip-Over and Entrapment Hazards; Sold Exclusively at Costco (Recall Alert),False,False
+2022-06-23,PLCE,The Children's Place Recalls Baby Boy Rompers Due to Choking Hazard,False,True
+2022-06-02,TGT,Target Recalls Children's Cat & Jack Unicorn Cozy Pajama Sets Due to Burn Hazard,False,False
+2022-04-28,BBBY,Bed Bath & Beyond Recalls Woven Bunny Baskets Due to Choking Hazard,False,False
+2022-04-28,GNRC,Generac Power Systems Recalls Generac and DR Power Electric Start Pressure Washers Due to Carbon Monoxide Hazard,False,True
+2022-04-28,PII,Polaris Recalls RZR Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2022-04-21,BBY,Best Buy Recalls Insignia™ Air Fryers and Air Fryer Ovens Due to Fire and Burn Hazards,False,True
+2022-04-14,DLTR,Dollar Tree Recalls More than One Million Hot Glue Guns Due to Fire and Burn Hazards,False,True
+2022-03-16,RH,RH Recalls Illuminated Mirrors Due to Fire and Shock Hazards,False,True
+2022-03-02,FIT,Fitbit Recalls Ionic Smartwatches Due to Burn Hazard; One Million Sold in the U.S.,False,True
+2022-02-17,HUSQ-B.ST,Husqvarna Recalls All-Wheel Drive Robotic Lawnmowers Due to Fire Hazard (Recall Alert),False,True
+2022-02-17,PII,Polaris Industries Recalls Snowmobiles Due to Crash Hazard (Recall Alert),False,True
+2022-01-26,SWK,DeWALT Recalls 18-inch Corded Chain Saws Due to Injury Hazard,False,False
+2022-01-06,PII,Polaris Recalls Youth All-Terrain Vehicles Due to Fire Hazard (Recall Alert),False,True
+2023-12-14,PII,Polaris Industries Recalls Ranger XP Kinetic Recreational Off-Road Vehicles (ROVs) Due to Crash Hazard,False,True
+2023-12-14,PII,Polaris Industries Recalls RZR 200 Youth Recreational Off-Road Vehicles (ROVs) Due to Crash Hazard and Risk of Serious Injury,False,True
+2023-12-14,COOK,Traeger Pellet Grills Recalls Flat Top Propane Grills Due to Fire Hazard,False,True
+2023-11-30,PII,Polaris Recalls Patriot 850 MATRYX Snowmobiles Due to Injury Hazard (Recall Alert),False,True
+2023-11-30,PII,Polaris Recalls Patriot 9R MATRYX PRO RMK and Patriot 9R MATRYX RMK KHAOS Snowmobiles Due to Injury Hazard (Recall Alert),False,True
+2023-11-16,TGT,Target Recalls Hearth & Hand™ with Magnolia Toy Mushroom Peg Sorters Due to Choking Hazard (Recall Alert),False,True
+2023-11-16,TSCO,Tractor Supply Company Recalls Red Shed Hammock Swing Chairs Due to Fall Hazard,False,False
+2023-11-09,GNRC,DR Power Equipment Recalls Tow-Behind Field & Brush Mowers Due to Fire and Burn Hazards,False,True
+2023-11-09,IKEA,IKEA Expands Recall of Mirrors Due to Laceration Hazard,False,True
+2023-11-09,PII,Polaris Recalls RANGER Off-Road Vehicles Due to Fire and Crash Hazards (Recall Alert),False,True
+2023-10-26,BBY,Best Buy Recalls Insignia™ Pressure Cookers Due to Burn Hazard,False,True
+2023-10-19,PII,"Polaris Recalls RZR PRO XP, PRO XP 4, RZR XP and XP 4 Recreational Off-Road Vehicles (ROVs) Due to Crash Hazard (Recall Alert)",False,True
+2023-09-28,PII,"Polaris Recalls Ranger Recreational Off-Highway Vehicles and Pro XD Utility Vehicles, Gravely ATLAS Utility Vehicles, and Bobcat Utility Veh",False,False
+2023-09-21,GNRC,DR Power Equipment Recalls DR Power Chipper Shredders Due to Laceration Hazard,False,True
+2023-09-14,BBY,Best Buy Recalls Insignia and Yardbird Fire Tables with Lava Rocks Due to Burn and Impact Injury Hazards (Recall Alert),False,True
+2023-09-14,TGT,"Buffalo Games Recalls Chuckle & Roar Ultimate Water Beads Activity Kits Due to Serious Ingestion, Choking and Obstruction Hazards; One Infan",True,True
+2023-09-14,GNRC,Generac Recalls Portable Generators Due to Serious Fire and Burn Hazards,False,True
+2023-09-07,WHR,Whirlpool Recalls Stacked Commercial Clothes Dryers Sold Under the ADC Brand Due to Fire Hazard (Recall Alert),False,True
+2023-08-31,PII,Polaris Recalls MATRYX PRO RMK and MATRYX RMK KHAOS Snowmobiles Due to Serious Injury Hazard (Recall Alert),False,False
+2023-08-17,COST,Costco Recalls Ubio Labs Power Banks Due to Fire Hazard; Caught Fire on Commercial Flight (Recall Alert),False,True
+2023-08-10,PII,Polaris Recalls RZR XP Turbo and Turbo S Recreational Off-Road Vehicles Due to Fire and Injury Hazards (Recall Alert),False,True
+2023-08-10,PII,"Recall of Polaris Off-Road Vehicles, Bobcat Utility Vehicles, Gravely Utility Vehicles, and Fuel Pump Kits and Fuel Tank Assemblies Due to F",False,True
+2023-08-10,TGT,Target Recalls 2.2 Million Threshold Candles Due to Laceration and Burn Hazards; Sold Exclusively at Target,False,True
+2023-08-10,PLCE,The Children's Place Recalls Two Styles of Baby and Toddler Boy Basic Stretch Straight Leg Jeans Due to Choking Hazard,False,True
+2023-07-20,WSM,Pottery Barn Kids Recalls Penny Convertible Cribs Due to Laceration Hazard (Recall Alert),False,True
+2023-07-06,HUSQ-B.ST,Husqvarna Recalls Residential 300 Series Snow Blowers Due to Injury Hazard,False,True
+2023-06-29,BOSE,"Bose Recalls Acoustimass®, Lifestyle® and Companion™ Bass Modules Due to Fire Hazard",False,True
+2023-06-08,SMG,Bell Sports Recalls Giro Merit Helmets Due to Risk of Head Injury,False,False
+2023-05-18,PII,Polaris Recalls RZR Pro XP and Turbo R Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2023-05-18,TGT,Target Recalls Nearly Five Million Threshold Candles Due to Laceration and Burn Hazards; Sold Exclusively at Target,False,True
+2023-05-11,PTON,Peloton Recalls Two Million Exercise Bikes Due to Fall and Injury Hazards,False,True
+2023-05-04,PII,Polaris Recalls MATRYX RMK KHAOS and PRO Snowmobiles Due to Fire Injury Hazard (Recall Alert),False,True
+2023-05-04,HD,The Company Store Recalls Children's White Robes Due to Violation of Federal Flammability Standards and Burn Hazard; Sold Exclusively at the,False,False
+2023-04-20,SWK,"Stanley Black & Decker Recalls 2.2 Million DeWALT, Stanley and Craftsman Fiberglass Sledgehammers Due to Impact Injury Hazard",False,True
+2023-04-06,IKEA,IKEA Recalls BLÅVINGAD Fishing Games Due to Choking Hazard,False,False
+2023-03-30,PII,Polaris Recalls RZR Recreational Off-Road Vehicles Due to Fire Hazard (Recall Alert),False,True
+2023-03-16,IKEA,IKEA Recalls Mirrors Due to Laceration Hazard,False,False
+2023-03-16,PII,Polaris Recalls Sportsman All-Terrain Vehicles Due to Fire and Crash Hazards (Recall Alert),False,True
+2023-03-09,YETI,YETI Recalls 1.9 Million Soft Coolers and Gear Cases Due to Magnet Ingestion Hazard,False,True
+2023-03-02,GNRC,DR Power Equipment Recalls PRO XL501 Chipper Shredders Due to Laceration Hazard (Recall Alert),False,True
+2023-02-23,PII,Polaris Recalls Timbersled Snow Bike Conversion Kits Due to Crash Hazard (Recall Alert),False,True
+2023-02-16,PII,KLIM Recalls Backcountry Probes Due to Risk of Severe Injury or Death,False,False
+2023-02-09,IKEA,IKEA Recalls ODGER Swivel Chairs Due to Fall and Injury Hazards,False,True
+2023-01-12,LPL,LG Electronics Recalls Free-Standing 86-Inch Smart Televisions and Stands Due to Serious Tip-Over and Entrapment Hazards (Recall Alert),False,True
+2023-01-09,MAT,Fisher-Price Reannounces Recall of 4.7 Million Rock 'n Play Sleepers; At Least Eight Deaths Occurred After Recall,True,False
+2023-01-05,PII,Polaris Recalls Sportsman and Scrambler 1000 S All-Terrain Vehicles Due to Fire Hazard (Recall Alert),False,True
+2025-11-26,WMT,Ozark Trail Tabletop 1-Burner Butane Camping Stoves Recalled Due to Serious Burn and Fire Hazards; Imported and Sold by Walmart; Manufacture,False,True
+2025-11-13,TSLA,Tesla Recalls Powerwall 2 AC Battery Power Systems Due to Fire and Burn Hazards; Risk of Serious Injury or Death,False,True
+2025-11-06,PTON,Peloton Recalls Original Series Bike+ Exercise Bikes Due to Fall and Injury Hazards,False,True
+2025-10-30,PII,Polaris Industries Recalls Model Year 2025-2026 Ranger XP 1000 NorthStar and Ranger Crew XP 1000 NorthStar Recreational Off-Road Vehicles (R,False,True
+2025-10-30,KR,The Kroger Co. Recalls Halloween-Themed Skeleton Wax Candles Due to Fire Hazard,False,False
+2025-10-16,RH,RH Recalls Byron Tables and Desks Due to Risk of Injury,False,True
+2025-09-25,WMT,Autoez Brand Bamboo Shades Recalled Due to Strangulation and Entanglement Hazards and Risk of Serious Injury or Death; Violates Federal Rule,False,False
+2025-08-14,SPB,Empower Brands Recalls Remington Hair Dryers Due to Risk of Serious Injury or Death from Electrocution and Shock Hazards,False,False
+2025-07-31,IKEA,IKEA Recalls Garlic Presses Due to Laceration and Ingestion Hazards,False,True
+2025-07-17,TSCO,Tractor Supply Recalls Traveller Aluminum Loading Ramps Due to Fall Hazard,False,True
+2025-07-10,WMT,Walmart Recalls Ozark Trail 64 oz Water Bottles Due to Serious Impact and Laceration Hazards,False,True
+2025-07-03,PII,509 Recalls Helmets Due to Risk of Head Injury,False,False
+2025-07-03,SWK,DEWALT Recalls Grinder Flap Discs Due to Laceration and Injury Hazards,False,True
+2025-06-26,GNRC,DR Power Recalls Lithium-Ion Battery Packs Due to Fire and Burn Hazards,False,True
+2025-06-26,NWL,The Coleman Company Recalls Converta Camping Cots and Converta Camping Suspension Stretchers Due to Laceration and Amputation Hazards; Impor,False,False
+2025-06-18,PII,Polaris Recalls Ranger XP Kinetic and Pro XD Kinetic Recreational Off-Highway Vehicles (ROVs) Due to Fire Hazard,False,True
+2025-06-12,ANKER,More than One Million Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations,False,True
+2025-06-05,GNRC,DR Power Equipment Recalls Battery-Powered Chainsaws Due to Fire and Burn Hazards,False,True
+2025-05-15,PII,Polaris Industries Recalls Ranger XP 1000 NorthStar and Ranger XP 1000 NorthStar Crew Recreational Off-Road Vehicles Due to Injury Hazard,False,True
+2025-05-01,KSS,Kohl's Recalls Tea Light Candle Holders Due to Fire Hazard,False,True
+2025-05-01,SN,SharkNinja Recalls 1.8 Million Foodi Multi-Function Pressure Cookers Due to Burn Hazard; Serious Burn Injuries Reported,False,True
+2025-04-10,MAT,Fisher-Price Recalls Brunch & Go Stroller Toys Due to Choking Hazard,False,True
+2025-04-10,MAT,Fisher-Price Recalls Tissue Box Toy Sold with SnugaPuppy Activity Centers Due to Choking Hazard,False,True
+2025-04-03,PII,Polaris Industries Recalls RZR Pro R and Pro R 4 Recreational Off-Road Vehicles (ROVs) Due to Injury Hazard,False,True
+2025-03-13,SMG,BMC Recalls Kaius 01 Bicycles and Framesets Due to Fall Hazard,False,True
+2025-02-27,W,Wayfair Recalls Style Life Eleven Baby Loungers Due to Suffocation Risk and Fall Hazard; Violation of Federal Regulations for Infant Sleep P,False,False
+2025-02-20,GNRC,DR Power Equipment Recalls Tow Behind Field & Brush Mowers Due to Laceration Hazard,False,True
+2025-02-20,WMT,Walmart Recalls Swagtron SG-5 Swagger 5 Boost Commuter Electric Scooters with Lithium-Ion Batteries Due to Fire and Burn Hazards; Risk of Se,False,True
+2025-02-13,TGT,Target Recalls Spritz™ Resin Hanukkah Dino Menorahs Due to Fire Hazard,False,True
+2025-02-06,LPL,LG Recalls Electric Ranges Due to Fire Hazard,False,True
+2025-01-16,PII,Polaris Industries Recalls Model Year 2024-2025 Ranger XD 1500 and Crew XD 1500 Recreational Off-Road Vehicles (ROVs) Due to Injury and Cras,False,True
+2026-11-05,BOSE,Bose Recalls Lithium-Ion Battery Packs for S1 Pro and S1 Pro+ Bluetooth Speaker Systems Due to Risk of Injury from Fire and Overheating Haza,False,True
+2026-10-08,GNRC,DR Power Equipment Recalls Pilot and Premier Trimmer Mowers Due to Risk of Serious Injury or Death from Fire and Burn Hazards,False,True
+2026-10-01,DLTR,Dollar Tree Stores Recalls Electric Balloon Pumps Due to Burn Hazard,False,True
+2026-10-01,WMT,Walmart Recalls Over 4.4 Million Expert Grill Brushes Due to Ingestion Hazard,False,False
+2026-08-27,CNR,Conair Expands Recall of Cuisinart Grill Brushes Due to Ingestion Hazard; Over 3.6 Million Brushes Now Recalled,False,False
+2026-08-27,WMT,Walmart Reannounces Recall of Mainstays Nine-Drawer Fabric Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Haza,False,False
+2026-08-06,GNRC,DR Power Equipment Recalls Lawn Mowers Due to Risk of Serious Injury or Death from Laceration Hazard; Violate Mandatory Standard for Lawn Mo,False,True
+2026-07-30,HD,Galanz Americas Recalls Retro Refrigerators Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Death Reported,True,True
+2026-07-16,TGT,Target Recalls Cat & Jack Children's Sandals Due to Risk of Serious Injury or Death from Choking Hazard,False,True
+2026-07-09,BBY,Best Buy Recalls Insignia® Gas Ranges Due to Risk of Serious Injury from a Fire Hazard,False,True
+2026-07-09,CNR,Conair Recalls Cuisinart Propel+ Four Burner 3-In-1 Gas Grills Due to Risk of Serious Injury from Laceration Hazard,False,True
+2026-07-02,CNR,Conair Recalls Over One Million Cuisinart Grill Brushes Due to Ingestion Hazard,False,False
+2026-07-02,TGT,Target Recalls Gigglescape™ Under the Sea Popping Toy Due to Choking Hazard,False,False
+2026-05-28,WMT,Walmart Recalls Mainstays 9-Drawer Fabric Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Man,False,False
+2026-05-14,GNRC,Generac Power Systems Expands Recall of Generac and DR Power Electric Start Pressure Washers Due to Risk of Serious Injury or Death from Car,False,True
+2026-05-14,COST,World Bright International Limited Recalls Agio Menlo Woven Patio Swings Due to Risk of Serious Injury or Death from Fall Hazard; Sold at Co,False,True
+2026-04-16,GNRC,Generac Power Systems Recalls Portable Generators Due to Risk of Serious Injury or Death from Burn and Fire Hazards,False,True
+2026-04-02,WMT,Sam's Club Recalls Member's Mark Children's Pajama Sets Due to Burn Hazard; Violates Mandatory Flammability Standards for Children's Sleepwe,False,False
+2026-01-22,ASO,Academy Sports + Outdoors Recalls Magellan Odyssey Rocker Chairs Due to Injury and Fall Hazards,False,True
+2026-01-08,GNRC,DR Power Equipment Reannounces and Expands Recall of Leaf Vacuums Due to Laceration Hazard; New Remedy Available,False,True
+2026-01-08,RH,RH Recalls Natural Antler Chandeliers Due to Impact Hazard,False,True
