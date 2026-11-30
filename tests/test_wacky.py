@@ -80,3 +80,17 @@ def test_late_filer_letter_flag_only_uses_prior_letters():
                       "date": d(["2020-01-10", "2020-06-01", "2020-06-01", "2020-07-01"])})
     out = ideas5.late_filers(e).set_index("ticker")["letter"]
     assert bool(out["A"]) and not bool(out["B"])  # B's letter came after the late notice
+
+
+def test_latefile_log_rule_and_return_fill():
+    import pandas as pd
+    from edge.wacky import latefile_log as L
+    d = pd.DataFrame({"cik": [1, 1, 2, 3, 3], "form": ["UPLOAD", "NT 10-Q", "NT 10-K", "NT 10-Q", "UPLOAD"],
+                      "date": pd.to_datetime(["2026-03-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-20"])})
+    q = L.qualifying(d)
+    assert list(q["cik"]) == [1]  # cik 2 has no letter, cik 3's letter came after
+    idx = pd.bdate_range("2026-10-01", periods=120)
+    up = pd.Series(range(100, 220), index=idx, dtype=float)
+    flat = pd.Series(100.0, index=idx)
+    log = L.update(pd.DataFrame(columns=L.COLS), q, {1: "AAA"}, px=lambda s: up if s == "AAA" else flat)
+    assert log.loc[0, "entry"] == "2026-11-03" and log.loc[0, "vs_iwm_60"] > 0
