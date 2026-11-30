@@ -997,9 +997,9 @@
     $("#k-name").value = store.get("name", "");
     $("#k-alpaca-id").value = k.aid; $("#k-alpaca-secret").value = k.asec; $("#k-finnhub").value = k.fh; $("#k-crypto").value = k.crypto;
     $("#k-speak").value = store.get("speak", "voice");
-    $("#k-walk-bus").value = store.get("walkBus", DATA.travel?.bus?.walk_min ?? 12);
-    $("#k-walk-tube").value = store.get("walkTube", DATA.travel?.tube?.walk_min ?? 11);
-    $("#k-tube-dir").value = store.get("tubeDir", "in");
+    $("#k-walk-bus").value = store.get("walkBus", 10);
+    $("#k-walk-tube").value = store.get("walkTube", 10);
+    $("#k-tube-dir").value = store.get("tubeDir", "in"); $("#k-tube-id").value = store.get("tubeId", "");
     const cur = document.documentElement.dataset.theme || "crimson";
     for (const r of document.querySelectorAll('input[name="theme"]')) r.checked = r.value === cur;
     $("#settings").showModal();
@@ -1014,7 +1014,7 @@
     store.set("name", $("#k-name").value.trim().slice(0, 30));
     store.set("alpacaId", $("#k-alpaca-id").value.trim()); store.set("alpacaSecret", $("#k-alpaca-secret").value.trim());
     store.set("finnhub", $("#k-finnhub").value.trim()); store.set("crypto", $("#k-crypto").value);
-    store.set("walkBus", Math.max(0, +$("#k-walk-bus").value || 0)); store.set("walkTube", Math.max(0, +$("#k-walk-tube").value || 0)); store.set("tubeDir", $("#k-tube-dir").value);
+    store.set("walkBus", Math.max(0, +$("#k-walk-bus").value || 0)); store.set("walkTube", Math.max(0, +$("#k-walk-tube").value || 0)); store.set("tubeDir", $("#k-tube-dir").value); store.set("tubeId", $("#k-tube-id").value.trim().slice(0, 40));
     mark();
     renderHeader(); connectUS(); connectCrypto(); fillAnalystPicker();
   });

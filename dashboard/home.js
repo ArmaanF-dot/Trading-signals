@@ -85,7 +85,7 @@
     const bus = T.busNext().find((x) => x.catchable), tube = T.tubeNext().find((x) => x.catchable);
     const lbar = (x) => x ? `<i class="bar${x.lb.left <= 15 ? " hot" : ""}" title="Time until you need to leave, out of two hours"><u style="width:${Math.max(4, 100 - Math.min(100, (x.lb.left / 120) * 100)).toFixed(0)}%"></u></i>` : "";
     stat($("#h-travel"), "Next bus", bus ? T.hm(new Date(bus.dep)) : "–", (bus ? `${esc(bus.line)} · leave ${bus.lb.left <= 0 ? "now" : T.hm(bus.lb.at)}` : "No bus soon") + lbar(bus));
-    stat($("#h-tube"), "Next tube", tube ? T.hm(new Date(tube.at)) : "–", (tube ? `Northwood · leave ${tube.lb.left <= 0 ? "now" : T.hm(tube.lb.at)}` : "No train soon") + lbar(tube));
+    stat($("#h-tube"), "Next tube", tube ? T.hm(new Date(tube.at)) : "–", (tube ? `Tube · leave ${tube.lb.left <= 0 ? "now" : T.hm(tube.lb.at)}` : "No train soon") + lbar(tube));
     const n = T.nextUp().find((x) => x.ico !== "fight");
     stat($("#h-soon"), "Coming up", n ? esc(cut(n.when.replace(/ \d\d:\d\d$/, ""), 14)) : "–", n ? esc(cut(n.title, 36)) : "Nothing soon");
     const ev = (B.data.world_events || {}).items || [], hit = ev.filter((x) => (x.tickers || []).length && x.kind !== "sanction" && !String(x.kind).startsWith("news"));

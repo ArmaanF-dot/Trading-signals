@@ -79,9 +79,9 @@ def test_ride_to_finds_university_after_the_stop_only():
 
 
 def test_bus_departures_keep_only_university_bound_routes():
-    trips = {"42": {"times": [{"stop": {"atco_code": "S", "name": "Wheatsheaf"}, "aimed_departure_time": "08:43"},
+    trips = {"42": {"times": [{"stop": {"atco_code": "S", "name": "Stop"}, "aimed_departure_time": "08:43"},
                               {"stop": {"atco_code": "U", "name": "University Interchange"}, "aimed_arrival_time": "09:10"}]},
-             "99": {"times": [{"stop": {"atco_code": "S", "name": "Wheatsheaf"}, "aimed_departure_time": "08:30"},
+             "99": {"times": [{"stop": {"atco_code": "S", "name": "Stop"}, "aimed_departure_time": "08:30"},
                               {"stop": {"atco_code": "B", "name": "Bishops Hill"}, "aimed_arrival_time": "08:50"}]}}
 
     def get(url, **kw):
@@ -90,7 +90,7 @@ def test_bus_departures_keep_only_university_bound_routes():
         return Resp(text=STOP_HTML)
 
     now = datetime(2026, 11, 30, 8, 0, tzinfo=timezone.utc)      # GMT in winter, so London time equals UTC
-    out = travel.departures({"atco": "S", "name": "Wheatsheaf"}, "University", now, get, days=1)
+    out = travel.departures({"atco": "S", "name": "Stop"}, "University", now, get, days=1)
     assert [d["line"] for d in out] == ["U1", "U1"]          # the live-tracked 08:13 (due 08:20) and the 08:43; the 665 is dropped
     assert out[0]["expected"] == "2026-11-30T08:20+00:00" and out[1]["scheduled"] == "2026-11-30T08:43+00:00" and out[1]["ride_min"] == 27
 
@@ -146,3 +146,12 @@ def test_ufc_current_prefers_newest_and_ignores_bad_remote(tmp_path, monkeypatch
     assert ufc.current(lambda url, **kw: Resp(new))["generated_at"] == "2026-11-20T00:00:00+00:00"
     assert ufc.current(lambda url, **kw: Resp({"schema": 9, "events": []}))["generated_at"] == "2026-11-01T00:00:00+00:00"
     assert ufc.current(lambda url, **kw: Resp(None, status=404))["generated_at"] == "2026-11-01T00:00:00+00:00"
+
+
+def test_travel_build_is_private(monkeypatch):
+    monkeypatch.setattr(travel.config, "TRAVEL", None)
+    assert travel.build() is None
+    monkeypatch.setattr(travel, "departures", lambda s, k, *a, **kw: [{"line": "U1", "to": "University", "calls_at": "University Interchange", "stop": s["name"]}])
+    out = travel.build(cfg={"bus": {"stops": [{"atco": "SECRETCODE"}], "destination_keyword": "University"}})
+    text = repr(out)
+    assert "SECRETCODE" not in text and "University" not in text and out["bus"]["stops"][0]["name"] == "Stop 1"

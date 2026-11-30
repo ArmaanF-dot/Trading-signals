@@ -119,17 +119,24 @@ def departures(stop: dict, keyword: str, now: datetime | None = None, get=reques
     return out
 
 
-def build(now: datetime | None = None, get=requests.get, cfg: dict | None = None) -> dict:
-    """The travel block for data.json: bus departures per configured stop plus the tube settings."""
-    cfg = cfg or config.TRAVEL
+def build(now: datetime | None = None, get=requests.get, cfg: dict | None = None) -> dict | None:
+    """The travel block for data.json, or None when no private TRAVEL_JSON is set. The public output keeps
+    only line numbers and times: stop names, codes and destinations are replaced with generic labels."""
+    cfg = cfg if cfg is not None else config.TRAVEL
+    if not cfg:
+        return None
     bus = cfg["bus"]
+    keyword = bus.get("destination_keyword") or "University"
     stops = []
-    for s in bus["stops"]:
+    for n, s in enumerate(bus["stops"], 1):
+        name = f"Stop {n}"
         try:
-            stops.append({"atco": s["atco"], "name": s["name"], "departures": departures(s, bus["destination_keyword"], now, get)[:40]})
+            deps = departures({"atco": s["atco"], "name": name}, keyword, now, get)[:40]
+            for d in deps:
+                d["to"], d["calls_at"] = "", ""
         except Exception as exc:  # a broken source must not break the dashboard build
-            print(f"travel: {s['atco']} failed: {type(exc).__name__}")
-            stops.append({"atco": s["atco"], "name": s["name"], "departures": []})
-    return {"bus": {"label": bus["label"], "walk_min": bus["walk_min"], "stops": stops,
-                    "source": "bustimes.org (national bus timetable; expected times are as at the last build)"},
-            "tube": cfg["tube"]}
+            print(f"travel: stop {n} failed: {type(exc).__name__}")
+            deps = []
+        stops.append({"name": name, "departures": deps})
+    return {"bus": {"label": "Bus", "stops": stops,
+                    "source": "bustimes.org (national bus timetable; expected times are as at the last build)"}}

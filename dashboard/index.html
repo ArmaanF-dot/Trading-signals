@@ -535,7 +535,8 @@
     <label class="field"><span>Your first name <em>optional, for the greeting</em></span><input id="k-name" autocomplete="off" spellcheck="false" maxlength="30"></label>
     <fieldset>
       <legend>Travel</legend>
-      <p class="hint">Walking minutes from home to each stop, used for the "leave by" times.</p>
+      <p class="hint">Kept only in this browser, never in the public site. Walking minutes from home to each stop are used for the "leave by" times. For live tube times enter a TfL station code (for example 940GZZLUKSX); the bus stop is set in the private TRAVEL_JSON secret.</p>
+      <label class="field"><span>Tube station code <em>optional</em></span><input id="k-tube-id" autocomplete="off" spellcheck="false" maxlength="40"></label>
       <label class="field"><span>Walk to the bus stop, minutes</span><input id="k-walk-bus" type="number" min="0" max="60"></label>
       <label class="field"><span>Walk to the tube station, minutes</span><input id="k-walk-tube" type="number" min="0" max="60"></label>
       <label class="field"><span>Tube direction</span><select id="k-tube-dir"><option value="in">Towards London</option><option value="out">Away from London</option><option value="all">Both</option></select></label>

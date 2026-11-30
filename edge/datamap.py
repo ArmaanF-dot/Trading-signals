@@ -127,7 +127,7 @@ KNOWN = {
     "m_ufc": "Picks published before each card from the MMA-betting model; prices never leave your device.",
     "m_exposure": "Maps quakes, storms, sanctions and outages to the companies and regions they touch.",
     "m_ticks": "Live quotes from the browser's own streams; delayed quotes as a fallback.",
-    "m_commute": "Next buses at Cashmore Avenue and Metropolitan line trains from Northwood.",
+    "m_commute": "Next buses from your private stop and live tube trains from your chosen station.",
     "m_products": "Collector running since 26 Nov 2026; needs a few quarters of history before a test.",
     "m_colombia": "No edge: Colombian insolvency counts did not lead the ADRs out of sample.",
     "m_form4": "No edge after costs, including opportunistic and ranked versions; kept as a forward-tracked feed.",

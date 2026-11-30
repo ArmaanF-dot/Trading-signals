@@ -40,6 +40,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          TRAVEL_JSON: ${{ secrets.TRAVEL_JSON }}
           PREVIOUS_DATA_URL: https://armaanf-dot.github.io/Trading-signals/data.json
       - uses: actions/upload-pages-artifact@v3
         with: {path: _site}

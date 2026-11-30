@@ -72,10 +72,11 @@
 
   // ================= travel =================
   const T = () => D().travel;
-  const walk = (k) => +store.get(k === "bus" ? "walkBus" : "walkTube", T()?.[k]?.walk_min ?? (k === "bus" ? 12 : 11));
+  const walk = (k) => +store.get(k === "bus" ? "walkBus" : "walkTube", 10);
+  const tubeId = () => (store.get("tubeId", "") || "").trim();
   let tube = { at: 0, trains: [], status: null, err: null, loading: false };
   async function loadTube() {
-    const id = T()?.tube?.naptan; if (!id || tube.loading) return;
+    const id = tubeId(); if (!id || tube.loading) return;
     tube.loading = true;
     try {
       const [a, s] = await Promise.all([fetch(`https://api.tfl.gov.uk/StopPoint/${id}/Arrivals`), fetch("https://api.tfl.gov.uk/Line/metropolitan/Status")]);
@@ -104,19 +105,19 @@
   }
   function renderTravel() {
     const t = T();
-    if (!t) { setHTML($("#travel"), '<p class="empty">Travel times are not in this build.</p>'); setText($("#travel-badge"), ""); return; }
+    if (!t?.bus && !tubeId()) { setHTML($("#travel"), '<p class="empty">Travel is not set up. Add a tube station code in Settings; the bus needs the private TRAVEL_JSON secret.</p>'); setText($("#travel-badge"), ""); return; }
     const bus = busNext(), bs = bus.filter((x) => x.catchable).slice(0, 4), tn = tubeNext(), ts = tn.filter((x) => x.catchable).slice(0, 4);
     const lead = (x, what) => x ? (x.lb.left <= 0 ? `<b>Leave now</b> for ${what}` : `Leave in <b>${inMins(x.lb.left)}</b> (${hm(x.lb.at)}) for ${what}`) : "";
-    const busRows = bs.map((x, i) => `<li class="${i === 0 ? "first" : ""}"><span class="line">${esc(x.line)}</span><div><b>${hm(new Date(x.dep))}${x.expected && x.expected !== x.scheduled ? ` <small>due ${hm(new Date(x.scheduled))}</small>` : ""}</b><span>${esc(x.to)}, there about ${hm(new Date(x.dep + x.ride_min * 60000))}</span></div><time>leave ${hm(x.lb.at)}<small>in ${inMins(x.lb.left)}</small></time></li>`).join("");
+    const busRows = bs.map((x, i) => `<li class="${i === 0 ? "first" : ""}"><span class="line">${esc(x.line)}</span><div><b>${hm(new Date(x.dep))}${x.expected && x.expected !== x.scheduled ? ` <small>due ${hm(new Date(x.scheduled))}</small>` : ""}</b><span>Arrives about ${hm(new Date(x.dep + x.ride_min * 60000))}</span></div><time>leave ${hm(x.lb.at)}<small>in ${inMins(x.lb.left)}</small></time></li>`).join("");
     const tubeRows = ts.map((x, i) => `<li class="${i === 0 ? "first" : ""}"><span class="line met">Met</span><div><b>${hm(new Date(x.at))}</b><span>${esc(x.to || x.platform)}</span></div><time>leave ${hm(x.lb.at)}<small>in ${inMins(x.lb.left)}</small></time></li>`).join("");
     const age = D().generated_at ? Math.round((Date.now() - new Date(D().generated_at)) / 60000) : null;
     const st = tube.status, bad = st && st.statusSeverity !== 10;
-    setHTML($("#travel"), `<div class="trip"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="14" rx="2.5"/><path d="M4 11h16M8 21v-3.5M16 21v-3.5"/></svg>Bus to Warwick</h3>`
+    setHTML($("#travel"), (t?.bus ? `<div class="trip"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="14" rx="2.5"/><path d="M4 11h16M8 21v-3.5M16 21v-3.5"/></svg>Bus</h3>`
       + `<p class="lead">${bs.length ? lead(bs[0], `the ${esc(bs[0].line)}`) : "No more buses in the timetable for now."}</p>${bs.length ? `<ul class="deps">${busRows}</ul>` : ""}`
-      + `<p class="hint small">${esc(t.bus.label)}. ${walk("bus")} minute walk. Timetable${age != null ? `, with live running as at ${age < 1 ? "now" : age + " min ago"}` : ""}; the stop shown first is the University-bound side.</p></div>`
-      + `<div class="trip"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 12h14M9 21l1.5-3.5M15 21l-1.5-3.5"/></svg>Tube from Northwood</h3>`
+      + `<p class="hint small">${walk("bus")} minute walk. Timetable${age != null ? `, with live running as at ${age < 1 ? "now" : age + " min ago"}` : ""}.</p></div>` : "")
+      + (tubeId() ? `<div class="trip"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 12h14M9 21l1.5-3.5M15 21l-1.5-3.5"/></svg>Tube</h3>`
       + (tube.err && !tube.trains.length ? `<p class="hint">${esc(tube.err)}</p>` : `<p class="lead">${ts.length ? lead(ts[0], "the next train") : "No catchable trains listed right now."}</p>${ts.length ? `<ul class="deps">${tubeRows}</ul>` : ""}`)
-      + `<p class="hint small">${esc(t.tube.label)}. ${walk("tube")} minute walk. ${bad ? `<b class="down">Metropolitan line: ${esc(st.statusSeverityDescription)}.</b> ` : st ? "Metropolitan line: good service. " : ""}${tube.at ? `Live from TfL, updated ${hm(new Date(tube.at))}.` : ""}</p></div>`);
+      + `<p class="hint small">${walk("tube")} minute walk. ${bad ? `<b class="down">Metropolitan line: ${esc(st.statusSeverityDescription)}.</b> ` : st ? "Metropolitan line: good service. " : ""}${tube.at ? `Live from TfL, updated ${hm(new Date(tube.at))}.` : ""}</p></div>` : ""));
     setHTML($("#travel-badge"), tube.at ? '<i class="dot live"></i>Tube live' : '<i class="dot delayed"></i>Bus timetable');
   }
   setInterval(() => { if (document.visibilityState === "visible") loadTube(); }, 30000);
@@ -245,16 +246,16 @@
 
   // ================= voice and alerts =================
   B.answerHooks.push((q) => {
-    if (/\b(?:bus|buses|warwick|university)\b/.test(q) && !/\bufc\b/.test(q)) {
+    if (/\b(?:bus|buses)\b/.test(q) && !/\bufc\b/.test(q)) {
       const n = busNext().filter((x) => x.catchable)[0];
       if (!T()) return "I don't have bus times in this build.";
       return n ? `The next bus you can catch is the ${n.line} at ${hm(new Date(n.dep))}. ${n.lb.left <= 0 ? "Leave now" : `Leave in ${inMins(n.lb.left)}, at ${hm(n.lb.at)}`}, allowing ${walk("bus")} minutes to walk. It reaches the University at about ${hm(new Date(n.dep + n.ride_min * 60000))}. That's from the timetable, with live running as at the last update.`
         : "I can't see another bus to the University in the timetable I have.";
     }
-    if (/\b(?:tube|train|metropolitan|northwood|underground)\b/.test(q)) {
+    if (/\b(?:tube|train|underground)\b/.test(q)) {
       const n = tubeNext().filter((x) => x.catchable)[0];
       if (!tube.at) return tube.err || "I'm still fetching live tube times. Ask again in a moment.";
-      return n ? `The next train you can catch from Northwood is at ${hm(new Date(n.at))}${n.to ? ` towards ${n.to}` : ""}. ${n.lb.left <= 0 ? "Leave now" : `Leave in ${inMins(n.lb.left)}, at ${hm(n.lb.at)}`}, allowing ${walk("tube")} minutes to walk.` : "There are no catchable trains listed right now.";
+      return n ? `The next train you can catch is at ${hm(new Date(n.at))}${n.to ? ` towards ${n.to}` : ""}. ${n.lb.left <= 0 ? "Leave now" : `Leave in ${inMins(n.lb.left)}, at ${hm(n.lb.at)}`}, allowing ${walk("tube")} minutes to walk.` : "There are no catchable trains listed right now.";
     }
     if (/\b(?:earnings|reports?|results)\b/.test(q) && !/\bpoint|portfolio\b/.test(q)) {
       const mine = myNames(), list = earn(), pick = list.filter((r) => mine.has(r.symbol)).slice(0, 3), use = pick.length ? pick : list.slice(0, 3);
