@@ -1,12 +1,44 @@
 {
- "generated_at": "2026-11-29T15:51:43+00:00",
+ "generated_at": "2026-11-30T00:47:24+00:00",
  "window_days": 7,
  "counts": {
-  "gdelt": 36,
-  "ofsi": 10,
+  "gdelt": 38,
+  "ofsi": 5,
   "usgs": 2
  },
  "items": [
+  {
+   "id": "gdelt:5d91adb5759f5ffd",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T18:15:00+00:00",
+   "title": "International Criminal Court fights for its survival",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Switzerland",
+   "url": "https://www.swissinfo.ch/eng/swiss-politics/international-criminal-court-fights-for-its-survival/92458084",
+   "tickers": [],
+   "zones": [
+    "swissinfo.ch"
+   ]
+  },
+  {
+   "id": "gdelt:341bc950d9820879",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-29T15:15:00+00:00",
+   "title": "INMO says recruitment ban means severe understaffing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ireland",
+   "url": "https://www.midwestradio.ie/news/inmo-says-recruitment-ban-means-severe-understaffing/",
+   "tickers": [],
+   "zones": [
+    "midwestradio.ie"
+   ]
+  },
   {
    "id": "gdelt:73fefebade0bd1c1",
    "source": "gdelt",
@@ -360,22 +392,6 @@
    ]
   },
   {
-   "id": "gdelt:042558a09650b873",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-28T17:30:00+00:00",
-   "title": "UK govt pensions department says targeted cyberattack took services offline",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Israel",
-   "url": "http://www.jpost.com/international/article-916390",
-   "tickers": [],
-   "zones": [
-    "jpost.com"
-   ]
-  },
-  {
    "id": "gdelt:a1e48e8f06aaefcc",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -389,6 +405,22 @@
    "tickers": [],
    "zones": [
     "aol.com"
+   ]
+  },
+  {
+   "id": "gdelt:042558a09650b873",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-28T17:30:00+00:00",
+   "title": "UK govt pensions department says targeted cyberattack took services offline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Israel",
+   "url": "http://www.jpost.com/international/article-916390",
+   "tickers": [],
+   "zones": [
+    "jpost.com"
    ]
   },
   {
@@ -532,22 +564,6 @@
    ]
   },
   {
-   "id": "gdelt:1704742f3ac4ebf3",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-28T08:30:00+00:00",
-   "title": "US disables ship trying to breach blockade in Iran",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.canberratimes.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
-   "tickers": [],
-   "zones": [
-    "canberratimes.com.au"
-   ]
-  },
-  {
    "id": "gdelt:1ee90ffcc6aa73c0",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -561,6 +577,22 @@
    "tickers": [],
    "zones": [
     "theadvocate.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:1704742f3ac4ebf3",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-28T08:30:00+00:00",
+   "title": "US disables ship trying to breach blockade in Iran",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.canberratimes.com.au/story/9399798/us-disables-ship-trying-to-breach-blockade-in-iran/",
+   "tickers": [],
+   "zones": [
+    "canberratimes.com.au"
    ]
   },
   {
@@ -612,20 +644,6 @@
    ]
   },
   {
-   "id": "ofsi:GHR0216",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "title": "UK designates AL KHAIWANI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "ofsi:GHR0217",
    "source": "ofsi",
    "kind": "sanction",
@@ -654,20 +672,6 @@
    "zones": []
   },
   {
-   "id": "ofsi:LIB0080",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-24T00:00:00+00:00",
-   "title": "UK designates IMO 8027705 (Ship, The Libya)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Libya",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "ofsi:GHR0215",
    "source": "ofsi",
    "kind": "sanction",
@@ -682,67 +686,25 @@
    "zones": []
   },
   {
-   "id": "ofsi:MYA0090",
+   "id": "ofsi:LIB0080",
    "source": "ofsi",
    "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates OO (Individual, The Myanmar)",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates IMO 8027705 (Ship, The Libya)",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "The Myanmar",
+   "region": "The Libya",
    "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
    "tickers": [],
    "zones": []
   },
   {
-   "id": "ofsi:MYA0089",
+   "id": "ofsi:GHR0216",
    "source": "ofsi",
    "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates SOE (Individual, The Myanmar)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Myanmar",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:MYA0088",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates TUN (Individual, The Myanmar)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Myanmar",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:MYA0086",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates Oo (Individual, The Myanmar)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Myanmar",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:GHR0218",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-11-23T00:00:00+00:00",
-   "title": "UK designates HLAING (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "title": "UK designates AL KHAIWANI  (Individual, The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026)",
    "magnitude": null,
    "lat": null,
    "lon": null,
