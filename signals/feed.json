@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "lookback_days": 30,
   "disclaimer": "Research signals, not advice. Backtests found no standalone edge after costs; use as inputs only and paper trade first.",
   "signals": [
@@ -34,36 +34,6 @@
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
     {
-      "id": "fca:GB00B082RF11:2026-11-28",
-      "symbol": "RTO.L",
-      "isin": "GB00B082RF11",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-11-28",
-      "summary": "RENTOKIL INITIAL PLC: aggregate net short up 0.84pp over 30 days, now 6.02%",
-      "metrics": {
-        "net_change_pp": 0.84,
-        "aggregate_net_short_pct": 6.02
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
-      "id": "fca:GB0001638955:2026-12-01",
-      "symbol": "JDW.L",
-      "isin": "GB0001638955",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-12-01",
-      "summary": "J D WETHERSPOON PLC: aggregate net short up 0.53pp over 30 days, now 2.13%",
-      "metrics": {
-        "net_change_pp": 0.53,
-        "aggregate_net_short_pct": 2.13
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
       "id": "fca:GB00BG5KQW09:2026-12-01",
       "symbol": "CWR.L",
       "isin": "GB00BG5KQW09",
@@ -71,10 +41,10 @@
       "signal": "fca_short_rise",
       "stance": "avoid",
       "date": "2026-12-01",
-      "summary": "CERES POWER HOLDINGS PLC: aggregate net short up 0.89pp over 30 days, now 21.34%",
+      "summary": "CERES POWER HOLDINGS PLC: aggregate net short up 0.89pp over 30 days, now 21.28%",
       "metrics": {
         "net_change_pp": 0.89,
-        "aggregate_net_short_pct": 21.34
+        "aggregate_net_short_pct": 21.28
       },
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
@@ -86,10 +56,10 @@
       "signal": "fca_short_rise",
       "stance": "avoid",
       "date": "2026-12-02",
-      "summary": "Bachem Holding AG: aggregate net short up 0.58pp over 30 days, now 2.60%",
+      "summary": "Bachem Holding AG: aggregate net short up 0.58pp over 30 days, now 2.54%",
       "metrics": {
         "net_change_pp": 0.58,
-        "aggregate_net_short_pct": 2.6
+        "aggregate_net_short_pct": 2.54
       },
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
@@ -101,55 +71,10 @@
       "signal": "fca_short_rise",
       "stance": "avoid",
       "date": "2026-12-02",
-      "summary": "BELLWAY P L C: aggregate net short up 0.82pp over 30 days, now 4.56%",
+      "summary": "BELLWAY P L C: aggregate net short up 0.82pp over 30 days, now 4.60%",
       "metrics": {
         "net_change_pp": 0.82,
-        "aggregate_net_short_pct": 4.56
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
-      "id": "fca:GB0001859296:2026-12-02",
-      "symbol": "VTY.L",
-      "isin": "GB0001859296",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-12-02",
-      "summary": "Vistry Group PLC: aggregate net short up 2.52pp over 30 days, now 16.75%",
-      "metrics": {
-        "net_change_pp": 2.52,
-        "aggregate_net_short_pct": 16.75
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
-      "id": "fca:GB0009292243:2026-12-02",
-      "symbol": "VCT.L",
-      "isin": "GB0009292243",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-12-02",
-      "summary": "VICTREX PLC: aggregate net short up 0.71pp over 30 days, now 1.36%",
-      "metrics": {
-        "net_change_pp": 0.71,
-        "aggregate_net_short_pct": 1.36
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
-      "id": "fca:GB00B82YXW83:2026-12-02",
-      "symbol": "VSVS.L",
-      "isin": "GB00B82YXW83",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-12-02",
-      "summary": "VESUVIUS PLC: aggregate net short up 1.43pp over 30 days, now 2.24%",
-      "metrics": {
-        "net_change_pp": 1.43,
-        "aggregate_net_short_pct": 2.24
+        "aggregate_net_short_pct": 4.6
       },
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
@@ -161,10 +86,10 @@
       "signal": "fca_short_rise",
       "stance": "avoid",
       "date": "2026-12-02",
-      "summary": "CREST NICHOLSON HOLDINGS PLC: aggregate net short up 0.78pp over 30 days, now 12.78%",
+      "summary": "CREST NICHOLSON HOLDINGS PLC: aggregate net short up 0.78pp over 30 days, now 12.86%",
       "metrics": {
         "net_change_pp": 0.78,
-        "aggregate_net_short_pct": 12.78
+        "aggregate_net_short_pct": 12.86
       },
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
@@ -199,21 +124,6 @@
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
     {
-      "id": "fca:JE00BN574F90:2026-12-02",
-      "symbol": "WIZZ.L",
-      "isin": "JE00BN574F90",
-      "market": "UK",
-      "signal": "fca_short_rise",
-      "stance": "avoid",
-      "date": "2026-12-02",
-      "summary": "Wizz Air Holdings PLC: aggregate net short up 1.19pp over 30 days, now 9.93%",
-      "metrics": {
-        "net_change_pp": 1.19,
-        "aggregate_net_short_pct": 9.93
-      },
-      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
-    },
-    {
       "id": "fca:JE00BSBJ5M88:2026-12-02",
       "symbol": "ROSE.L",
       "isin": "JE00BSBJ5M88",
@@ -229,17 +139,167 @@
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
     {
-      "id": "fca:US25520W1071:2026-12-02",
+      "id": "fca:GB0000811801:2026-12-03",
+      "symbol": "BTRW.L",
+      "isin": "GB0000811801",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "Barratt Redrow plc: aggregate net short up 0.52pp over 30 days, now 9.91%",
+      "metrics": {
+        "net_change_pp": 0.52,
+        "aggregate_net_short_pct": 9.91
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB0001859296:2026-12-03",
+      "symbol": "VTY.L",
+      "isin": "GB0001859296",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "Vistry Group PLC: aggregate net short up 3.30pp over 30 days, now 17.53%",
+      "metrics": {
+        "net_change_pp": 3.3,
+        "aggregate_net_short_pct": 17.53
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00B082RF11:2026-12-03",
+      "symbol": "RTO.L",
+      "isin": "GB00B082RF11",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "RENTOKIL INITIAL PLC: aggregate net short up 1.39pp over 30 days, now 6.57%",
+      "metrics": {
+        "net_change_pp": 1.39,
+        "aggregate_net_short_pct": 6.57
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00B1722W11:2026-12-03",
+      "symbol": "JET2.L",
+      "isin": "GB00B1722W11",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "Jet2 Plc: aggregate net short up 0.68pp over 30 days, now 2.76%",
+      "metrics": {
+        "net_change_pp": 0.68,
+        "aggregate_net_short_pct": 2.76
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00B82YXW83:2026-12-03",
+      "symbol": "VSVS.L",
+      "isin": "GB00B82YXW83",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "VESUVIUS PLC: aggregate net short up 1.22pp over 30 days, now 2.03%",
+      "metrics": {
+        "net_change_pp": 1.22,
+        "aggregate_net_short_pct": 2.03
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00BN3ZZ526:2026-12-03",
+      "symbol": "FAN.L",
+      "isin": "GB00BN3ZZ526",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "VOLUTION GROUP Plc: aggregate net short up 0.60pp over 30 days, now 1.02%",
+      "metrics": {
+        "net_change_pp": 0.6,
+        "aggregate_net_short_pct": 1.02
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00BPVDXX64:2026-12-03",
+      "symbol": "APN.L",
+      "isin": "GB00BPVDXX64",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "Applied Nutrition plc: aggregate net short up 0.50pp over 30 days, now 0.97%",
+      "metrics": {
+        "net_change_pp": 0.5,
+        "aggregate_net_short_pct": 0.97
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:GB00BY7QYJ50:2026-12-03",
+      "symbol": "GROW.L",
+      "isin": "GB00BY7QYJ50",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "MOLTEN VENTURES PLC: aggregate net short up 0.69pp over 30 days, now 1.78%",
+      "metrics": {
+        "net_change_pp": 0.69,
+        "aggregate_net_short_pct": 1.78
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:JE00B8KF9B49:2026-12-03",
+      "symbol": "WPP.L",
+      "isin": "JE00B8KF9B49",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "WPP PLC: aggregate net short up 0.59pp over 30 days, now 4.95%",
+      "metrics": {
+        "net_change_pp": 0.59,
+        "aggregate_net_short_pct": 4.95
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:JE00BN574F90:2026-12-03",
+      "symbol": "WIZZ.L",
+      "isin": "JE00BN574F90",
+      "market": "UK",
+      "signal": "fca_short_rise",
+      "stance": "avoid",
+      "date": "2026-12-03",
+      "summary": "Wizz Air Holdings PLC: aggregate net short up 1.60pp over 30 days, now 10.34%",
+      "metrics": {
+        "net_change_pp": 1.6,
+        "aggregate_net_short_pct": 10.34
+      },
+      "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
+    },
+    {
+      "id": "fca:US25520W1071:2026-12-03",
       "symbol": "",
       "isin": "US25520W1071",
       "market": "UK",
       "signal": "fca_short_rise",
       "stance": "avoid",
-      "date": "2026-12-02",
-      "summary": "Diversified Energy Company: aggregate net short up 1.07pp over 30 days, now 10.17%",
+      "date": "2026-12-03",
+      "summary": "Diversified Energy Company: aggregate net short up 1.36pp over 30 days, now 10.46%",
       "metrics": {
-        "net_change_pp": 1.07,
-        "aggregate_net_short_pct": 10.17
+        "net_change_pp": 1.36,
+        "aggregate_net_short_pct": 10.46
       },
       "evidence": "Backtest 2016-26: aggregate-short rises were followed by about -1.4% excess over 60 days before costs (monthly t about -2.3). Weak avoid filter; too thin to short."
     },
@@ -349,19 +409,19 @@
       "evidence": "Backtest 2023-25: no net edge (about -1% to -2% excess vs IWM after costs). Watchlist input only."
     },
     {
-      "id": "fca:DE000EVNK013:2026-11-27",
-      "symbol": "",
-      "isin": "DE000EVNK013",
-      "market": "UK",
-      "signal": "fca_short_fall",
-      "stance": "info",
-      "date": "2026-11-27",
-      "summary": "Evonik Industries AG: aggregate net short down 0.50pp over 30 days, now 1.28%",
+      "id": "form4:0001309402:2026-12-02",
+      "symbol": "GPRE",
+      "market": "US",
+      "signal": "form4_cluster",
+      "stance": "watch",
+      "date": "2026-12-02",
+      "summary": "5 insiders bought $346,773 (window from 2026-12-02): GRASSI CARL J. (Director); Havasi Imre (SVP Trading and Commercial Ops); Reis Ann (Chief Financial Officer); Osowski Chris (President and CEO, Director); Anderson James D (Director)",
       "metrics": {
-        "net_change_pp": -0.5,
-        "aggregate_net_short_pct": 1.28
+        "n_insiders": 5,
+        "total_value": 346773.22,
+        "market_cap": 838253323.0
       },
-      "evidence": "Short covering: no measurable edge in backtests."
+      "evidence": "Backtest 2023-25: no net edge (about -1% to -2% excess vs IWM after costs). Watchlist input only."
     },
     {
       "id": "fca:GB0006215205:2026-11-28",
@@ -454,36 +514,6 @@
       "evidence": "Short covering: no measurable edge in backtests."
     },
     {
-      "id": "fca:GB0004544929:2026-12-02",
-      "symbol": "IMB.L",
-      "isin": "GB0004544929",
-      "market": "UK",
-      "signal": "fca_short_fall",
-      "stance": "info",
-      "date": "2026-12-02",
-      "summary": "IMPERIAL BRANDS PLC: aggregate net short down 0.62pp over 30 days, now 0.92%",
-      "metrics": {
-        "net_change_pp": -0.62,
-        "aggregate_net_short_pct": 0.92
-      },
-      "evidence": "Short covering: no measurable edge in backtests."
-    },
-    {
-      "id": "fca:GB0006870611:2026-12-02",
-      "symbol": "GBG.L",
-      "isin": "GB0006870611",
-      "market": "UK",
-      "signal": "fca_short_fall",
-      "stance": "info",
-      "date": "2026-12-02",
-      "summary": "GB GROUP PLC: aggregate net short down 0.91pp over 30 days, now 6.04%",
-      "metrics": {
-        "net_change_pp": -0.91,
-        "aggregate_net_short_pct": 6.04
-      },
-      "evidence": "Short covering: no measurable edge in backtests."
-    },
-    {
       "id": "fca:GB0008481250:2026-12-02",
       "symbol": "MEGP.L",
       "isin": "GB0008481250",
@@ -491,10 +521,10 @@
       "signal": "fca_short_fall",
       "stance": "info",
       "date": "2026-12-02",
-      "summary": "ME GROUP INTERNATIONAL PLC: aggregate net short down 0.77pp over 30 days, now 2.73%",
+      "summary": "ME GROUP INTERNATIONAL PLC: aggregate net short down 0.77pp over 30 days, now 2.70%",
       "metrics": {
         "net_change_pp": -0.77,
-        "aggregate_net_short_pct": 2.73
+        "aggregate_net_short_pct": 2.7
       },
       "evidence": "Short covering: no measurable edge in backtests."
     },
@@ -506,25 +536,10 @@
       "signal": "fca_short_fall",
       "stance": "info",
       "date": "2026-12-02",
-      "summary": "SMITH & NEPHEW PLC: aggregate net short down 0.76pp over 30 days, now 4.34%",
+      "summary": "SMITH & NEPHEW PLC: aggregate net short down 0.76pp over 30 days, now 4.39%",
       "metrics": {
         "net_change_pp": -0.76,
-        "aggregate_net_short_pct": 4.34
-      },
-      "evidence": "Short covering: no measurable edge in backtests."
-    },
-    {
-      "id": "fca:GB00B67G5X01:2026-12-02",
-      "symbol": "WKP.L",
-      "isin": "GB00B67G5X01",
-      "market": "UK",
-      "signal": "fca_short_fall",
-      "stance": "info",
-      "date": "2026-12-02",
-      "summary": "WORKSPACE GROUP PLC: aggregate net short down 0.68pp over 30 days, now 5.84%",
-      "metrics": {
-        "net_change_pp": -0.68,
-        "aggregate_net_short_pct": 5.84
+        "aggregate_net_short_pct": 4.39
       },
       "evidence": "Short covering: no measurable edge in backtests."
     },
@@ -536,10 +551,10 @@
       "signal": "fca_short_fall",
       "stance": "info",
       "date": "2026-12-02",
-      "summary": "CONVATEC GROUP PLC: aggregate net short down 0.52pp over 30 days, now 2.89%",
+      "summary": "CONVATEC GROUP PLC: aggregate net short down 0.52pp over 30 days, now 2.80%",
       "metrics": {
         "net_change_pp": -0.52,
-        "aggregate_net_short_pct": 2.89
+        "aggregate_net_short_pct": 2.8
       },
       "evidence": "Short covering: no measurable edge in backtests."
     },
@@ -581,40 +596,130 @@
       "signal": "fca_short_fall",
       "stance": "info",
       "date": "2026-12-02",
-      "summary": "THE BERKELEY GROUP HOLDINGS PLC: aggregate net short down 1.06pp over 30 days, now 3.78%",
+      "summary": "THE BERKELEY GROUP HOLDINGS PLC: aggregate net short down 1.06pp over 30 days, now 3.73%",
       "metrics": {
         "net_change_pp": -1.06,
-        "aggregate_net_short_pct": 3.78
+        "aggregate_net_short_pct": 3.73
       },
       "evidence": "Short covering: no measurable edge in backtests."
     },
     {
-      "id": "fca:GB00BPCT7534:2026-12-02",
+      "id": "fca:GB0004544929:2026-12-03",
+      "symbol": "IMB.L",
+      "isin": "GB0004544929",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "IMPERIAL BRANDS PLC: aggregate net short down 0.93pp over 30 days, now 0.61%",
+      "metrics": {
+        "net_change_pp": -0.93,
+        "aggregate_net_short_pct": 0.61
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:GB0006870611:2026-12-03",
+      "symbol": "GBG.L",
+      "isin": "GB0006870611",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "GB GROUP PLC: aggregate net short down 1.03pp over 30 days, now 5.92%",
+      "metrics": {
+        "net_change_pp": -1.03,
+        "aggregate_net_short_pct": 5.92
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:GB00B1ZBKY84:2026-12-03",
+      "symbol": "MONY.L",
+      "isin": "GB00B1ZBKY84",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "MONY GROUP PLC: aggregate net short down 0.50pp over 30 days, now 3.05%",
+      "metrics": {
+        "net_change_pp": -0.5,
+        "aggregate_net_short_pct": 3.05
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:GB00B63QSB39:2026-12-03",
+      "symbol": "GRG.L",
+      "isin": "GB00B63QSB39",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "GREGGS PLC: aggregate net short down 0.62pp over 30 days, now 4.30%",
+      "metrics": {
+        "net_change_pp": -0.62,
+        "aggregate_net_short_pct": 4.3
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:GB00BMTV7393:2026-12-03",
+      "symbol": "THG.L",
+      "isin": "GB00BMTV7393",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "THG PLC: aggregate net short down 0.50pp over 30 days, now 4.02%",
+      "metrics": {
+        "net_change_pp": -0.5,
+        "aggregate_net_short_pct": 4.02
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:GB00BPCT7534:2026-12-03",
       "symbol": "CPI.L",
       "isin": "GB00BPCT7534",
       "market": "UK",
       "signal": "fca_short_fall",
       "stance": "info",
-      "date": "2026-12-02",
-      "summary": "CAPITA PLC: aggregate net short down 1.37pp over 30 days, now 7.77%",
+      "date": "2026-12-03",
+      "summary": "CAPITA PLC: aggregate net short down 1.91pp over 30 days, now 7.23%",
       "metrics": {
-        "net_change_pp": -1.37,
-        "aggregate_net_short_pct": 7.77
+        "net_change_pp": -1.91,
+        "aggregate_net_short_pct": 7.23
       },
       "evidence": "Short covering: no measurable edge in backtests."
     },
     {
-      "id": "fca:JE00BF50RG45:2026-12-02",
+      "id": "fca:GB00BYX5K988:2026-12-03",
+      "symbol": "SRC.L",
+      "isin": "GB00BYX5K988",
+      "market": "UK",
+      "signal": "fca_short_fall",
+      "stance": "info",
+      "date": "2026-12-03",
+      "summary": "SIGMAROC PLC: aggregate net short down 0.55pp over 30 days, now 6.41%",
+      "metrics": {
+        "net_change_pp": -0.55,
+        "aggregate_net_short_pct": 6.41
+      },
+      "evidence": "Short covering: no measurable edge in backtests."
+    },
+    {
+      "id": "fca:JE00BF50RG45:2026-12-03",
       "symbol": "YCA.L",
       "isin": "JE00BF50RG45",
       "market": "UK",
       "signal": "fca_short_fall",
       "stance": "info",
-      "date": "2026-12-02",
-      "summary": "YELLOW CAKE PLC: aggregate net short down 0.60pp over 30 days, now 16.39%",
+      "date": "2026-12-03",
+      "summary": "YELLOW CAKE PLC: aggregate net short down 0.75pp over 30 days, now 16.24%",
       "metrics": {
-        "net_change_pp": -0.6,
-        "aggregate_net_short_pct": 16.39
+        "net_change_pp": -0.75,
+        "aggregate_net_short_pct": 16.24
       },
       "evidence": "Short covering: no measurable edge in backtests."
     }
