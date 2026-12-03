@@ -1,9 +1,10 @@
 issuer_cik,window_start,signal_date,ticker,issuer,n_insiders,total_value,insiders,last_price,market_cap,price_at_signal,ret_5d,ret_20d,bench_ret_5d,bench_ret_20d,public_date
 0001647639,2026-11-19,2026-11-20,UPST,"Upstart Holdings, Inc.",2,1811053.0,"Gu Paul (Chief Executive Officer, Director); Girouard Dave (Director, 10% owner)",15.8498,1567682448,16.98,0.0347,,0.0368,,
-0001562151,2026-11-20,2026-11-20,CWGL,"Crimson Wine Group, Ltd",2,375000.0,"STEINBERG JOSEPH S (Director, 10% owner); Cumming John D. (Director, 10% owner)",3.75,77197601,3.7,,,,,2026-11-23
-0002094433,2026-11-19,2026-11-19,RMIX,"Suncrete, Inc.",2,749055.52,"Edgar Randall W. (Chief Executive Officer, Director, 10% owner); Rees-Jones David (Director)",6.49,,6.97,,,,,2026-11-24
+0001562151,2026-11-20,2026-11-20,CWGL,"Crimson Wine Group, Ltd",2,375000.0,"STEINBERG JOSEPH S (Director, 10% owner); Cumming John D. (Director, 10% owner)",3.75,77197601,3.7,0.0135,,0.0368,,2026-11-23
+0002094433,2026-11-19,2026-11-19,RMIX,"Suncrete, Inc.",2,749055.52,"Edgar Randall W. (Chief Executive Officer, Director, 10% owner); Rees-Jones David (Director)",6.49,,6.97,-0.0732,,0.0213,,2026-11-24
 0001175151,2026-11-20,2026-11-20,CTSO,Cytosorbents Corp,7,499983.96,"Sobel Alan D. (Director); MARIANI PETER J (Chief Financial Officer); Kim Jiny (Director); Jones Edward Raymond (Director); Chan Phillip P. (Chief Executive Officer, Director); Capponi Vincent (President and COO); BATOR MICHAEL G. (Director)",5.18,16331965,4.95,,,,,2026-11-25
 0001436425,2026-11-20,2026-11-23,HBCP,"HOME BANCORP, INC.",2,345638.35,Hill Darren M (Chief Risk Officer); RADER CHRIS P (Director),61.25,476471222,61.45,,,,,2026-11-26
 0001859392,2026-11-25,2026-11-25,GLXY,Galaxy Digital Inc.,2,1223971.52,"Novogratz Michael (Chief Executive Officer, Director, 10% owner); Paquette Anthony (Chief Financial Officer)",10.738,,11.69,,,,,2026-11-26
-0001425287,2026-11-25,2026-11-27,WKHS,Workhorse Group Inc.,2,159904.23,Savoie Paul Timothy (Director); MAGNESS GARY D (10% owner),2.05,22403599,,,,,,2026-12-01
-0001530804,2026-11-24,2026-12-01,TROX,Tronox Holdings plc,2,158592.96,"Romano John D (CEO and Director, Director); Engle Jeffrey A. (SVP, Chief Commercial Officer)",2.24,357738443,,,,,,2026-12-02
+0001425287,2026-11-25,2026-11-27,WKHS,Workhorse Group Inc.,2,159904.23,Savoie Paul Timothy (Director); MAGNESS GARY D (10% owner),2.05,22403599,3.35,,,,,2026-12-01
+0001530804,2026-11-24,2026-12-01,TROX,Tronox Holdings plc,2,158592.96,"Romano John D (CEO and Director, Director); Engle Jeffrey A. (SVP, Chief Commercial Officer)",2.24,357738443,2.3182,,,,,2026-12-02
+0001309402,2026-12-02,2026-12-02,GPRE,Green Plains Inc.,5,346773.22,"GRASSI CARL J. (Director); Havasi Imre (SVP Trading and Commercial Ops); Reis Ann (Chief Financial Officer); Osowski Chris (President and CEO, Director); Anderson James D (Director)",11.87,838253323,,,,,,2026-12-03
