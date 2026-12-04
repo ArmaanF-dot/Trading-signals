@@ -1,74 +1,104 @@
 {
- "generated_utc": "2026-12-03T09:11Z",
+ "generated_utc": "2026-12-04T16:04Z",
  "flags": [
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "kind": "novel",
-   "ticker": "CHRW",
-   "company": "C. H. ROBINSON WORLDWIDE, INC.",
-   "jet": "N71CH",
-   "airport": "KPHX",
-   "arrived_utc": "2026-12-02T03:08",
+   "ticker": "COP",
+   "company": "CONOCOPHILLIPS",
+   "jet": "N793CP",
+   "airport": "ENZV",
+   "arrived_utc": "2026-12-03T06:47",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "TKR",
+   "company": "TIMKEN CO",
+   "jet": "N78TC",
+   "airport": "KNEW",
+   "arrived_utc": "2026-12-03T21:59",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "JKHY",
+   "company": "JACK HENRY & ASSOCIATES INC",
+   "jet": "N894JH",
+   "airport": "IA17",
+   "arrived_utc": "2026-12-03T23:43",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "FHI",
+   "company": "FEDERATED HERMES, INC.",
+   "jet": "N680FD",
+   "airport": "KLBE",
+   "arrived_utc": "2026-12-03T21:32",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "SLND",
+   "company": "Southland Holdings, Inc.",
+   "jet": "N41PM",
+   "airport": "KBFI",
+   "arrived_utc": "2026-12-03T20:08",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "TVE",
+   "company": "Tennessee Valley Authority",
+   "jet": "N560GJ",
+   "airport": "KIAD",
+   "arrived_utc": "2026-12-03T13:50",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "OGS",
+   "company": "ONE Gas, Inc.",
+   "jet": "N140GS",
+   "airport": "KJYO",
+   "arrived_utc": "2026-12-03T17:06",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "COST",
+   "company": "COSTCO WHOLESALE CORP /NEW",
+   "jet": "N82CW",
+   "airport": "KARR",
+   "arrived_utc": "2026-12-03T01:45",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "novel",
+   "ticker": "PNC",
+   "company": "PNC FINANCIAL SERVICES GROUP, INC.",
+   "jet": "N852DL",
+   "airport": "KAUS",
+   "arrived_utc": "2026-12-03T15:00",
    "stance": "info"
   },
   {
    "date": "2026-12-02",
    "kind": "novel",
-   "ticker": "WOR",
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "jet": "N352W",
-   "airport": "KDAL",
-   "arrived_utc": "2026-12-02T19:03",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "novel",
-   "ticker": "MGHL",
-   "company": "MORGAN GROUP HOLDING CO",
-   "jet": "N926TP",
-   "airport": "KGSO",
-   "arrived_utc": "2026-12-02T21:52",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "novel",
-   "ticker": "CAG",
-   "company": "CONAGRA BRANDS INC.",
-   "jet": "N820CA",
-   "airport": "K1H2",
-   "arrived_utc": "2026-12-02T14:50",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "novel",
-   "ticker": "CMI",
-   "company": "CUMMINS INC",
-   "jet": "N283CE",
-   "airport": "KMSY",
-   "arrived_utc": "2026-12-02T22:32",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "novel",
-   "ticker": "PWR",
-   "company": "QUANTA SERVICES, INC.",
-   "jet": "N283QA",
-   "airport": "KDJT",
-   "arrived_utc": "2026-12-02T03:13",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "novel",
-   "ticker": "CIEN",
-   "company": "CIENA CORP",
-   "jet": "N711QS",
-   "airport": "KCLL",
-   "arrived_utc": "2026-12-02T19:53",
+   "ticker": "D",
+   "company": "DOMINION ENERGY, INC",
+   "jet": "N604D",
+   "airport": "KPIE",
+   "arrived_utc": "2026-12-02T15:06",
    "stance": "info"
   },
   {
@@ -94,11 +124,41 @@
   {
    "date": "2026-12-02",
    "kind": "novel",
-   "ticker": "D",
-   "company": "DOMINION ENERGY, INC",
-   "jet": "N604D",
-   "airport": "KPIE",
-   "arrived_utc": "2026-12-02T15:06",
+   "ticker": "PWR",
+   "company": "QUANTA SERVICES, INC.",
+   "jet": "N283QA",
+   "airport": "KDJT",
+   "arrived_utc": "2026-12-02T03:13",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
+   "ticker": "WOR",
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "jet": "N352W",
+   "airport": "KDAL",
+   "arrived_utc": "2026-12-02T19:03",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
+   "ticker": "CAG",
+   "company": "CONAGRA BRANDS INC.",
+   "jet": "N820CA",
+   "airport": "K1H2",
+   "arrived_utc": "2026-12-02T14:50",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
+   "ticker": "CMI",
+   "company": "CUMMINS INC",
+   "jet": "N283CE",
+   "airport": "KMSY",
+   "arrived_utc": "2026-12-02T22:32",
    "stance": "info"
   },
   {
@@ -114,6 +174,36 @@
   {
    "date": "2026-12-02",
    "kind": "novel",
+   "ticker": "MGHL",
+   "company": "MORGAN GROUP HOLDING CO",
+   "jet": "N926TP",
+   "airport": "KGSO",
+   "arrived_utc": "2026-12-02T21:52",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
+   "ticker": "CHRW",
+   "company": "C. H. ROBINSON WORLDWIDE, INC.",
+   "jet": "N71CH",
+   "airport": "KPHX",
+   "arrived_utc": "2026-12-02T03:08",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
+   "ticker": "CIEN",
+   "company": "CIENA CORP",
+   "jet": "N711QS",
+   "airport": "KCLL",
+   "arrived_utc": "2026-12-02T19:53",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "novel",
    "ticker": "BC",
    "company": "BRUNSWICK CORP",
    "jet": NaN,
@@ -124,11 +214,71 @@
   {
    "date": "2026-12-01",
    "kind": "novel",
+   "ticker": "SON",
+   "company": "SONOCO PRODUCTS CO",
+   "jet": "N251SP",
+   "airport": "KTEB",
+   "arrived_utc": "2026-12-01T21:16",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "SAH",
+   "company": "SONIC AUTOMOTIVE INC",
+   "jet": "N304K",
+   "airport": "KBCT",
+   "arrived_utc": "2026-12-01T15:59",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "QCOM",
+   "company": "QUALCOMM INC/DE",
+   "jet": "N882WT",
+   "airport": "KSDL",
+   "arrived_utc": "2026-12-01T20:06",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "CBRL",
+   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
+   "jet": "N68CB",
+   "airport": "KPDK",
+   "arrived_utc": "2026-12-01T17:49",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
    "ticker": "FDXF",
    "company": "FedEx Freight Holding Company, Inc.",
    "jet": "N39FE",
-   "airport": "KGKY",
-   "arrived_utc": "2026-12-01T01:11",
+   "airport": "KDEN",
+   "arrived_utc": "2026-12-01T03:31",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "DDS",
+   "company": "DILLARD'S, INC.",
+   "jet": "N917BD",
+   "airport": "KDSM",
+   "arrived_utc": "2026-12-01T19:49",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "BEN",
+   "company": "FRANKLIN TEMPLETON INC",
+   "jet": "N988F",
+   "airport": "EDDB",
+   "arrived_utc": "2026-12-01T11:40",
    "stance": "info"
   },
   {
@@ -139,6 +289,16 @@
    "jet": "N359V",
    "airport": "KSLN",
    "arrived_utc": "2026-12-01T15:12",
+   "stance": "info"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "novel",
+   "ticker": "HP",
+   "company": "Helmerich & Payne, Inc.",
+   "jet": "N1HP",
+   "airport": "KBOS",
+   "arrived_utc": "2026-12-01T02:44",
    "stance": "info"
   },
   {
@@ -167,78 +327,8 @@
    "ticker": "SENEA",
    "company": "Seneca Foods Corp",
    "jet": "N77SF",
-   "airport": "KBOS",
-   "arrived_utc": "2026-12-01T13:47",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "HP",
-   "company": "Helmerich & Payne, Inc.",
-   "jet": "N1HP",
-   "airport": "KBOS",
-   "arrived_utc": "2026-12-01T02:44",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "SAH",
-   "company": "SONIC AUTOMOTIVE INC",
-   "jet": "N304K",
-   "airport": "KBCT",
-   "arrived_utc": "2026-12-01T15:59",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "QCOM",
-   "company": "QUALCOMM INC/DE",
-   "jet": "N882WT",
-   "airport": "KSDL",
-   "arrived_utc": "2026-12-01T20:06",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "SON",
-   "company": "SONOCO PRODUCTS CO",
-   "jet": "N251SP",
-   "airport": "KTEB",
-   "arrived_utc": "2026-12-01T21:16",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "BEN",
-   "company": "FRANKLIN TEMPLETON INC",
-   "jet": "N988F",
-   "airport": "EDDB",
-   "arrived_utc": "2026-12-01T11:40",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "CBRL",
-   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
-   "jet": "N68CB",
-   "airport": "KPDK",
-   "arrived_utc": "2026-12-01T17:49",
-   "stance": "info"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "novel",
-   "ticker": "GD",
-   "company": "GENERAL DYNAMICS CORP",
-   "jet": "N587G",
-   "airport": "KFAY",
-   "arrived_utc": "2026-12-01T15:29",
+   "airport": "KORD",
+   "arrived_utc": "2026-12-01T23:47",
    "stance": "info"
   },
   {
@@ -254,131 +344,11 @@
   {
    "date": "2026-12-01",
    "kind": "novel",
-   "ticker": "DDS",
-   "company": "DILLARD'S, INC.",
-   "jet": "N917BD",
-   "airport": "KDSM",
-   "arrived_utc": "2026-12-01T19:49",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "WERN",
-   "company": "WERNER ENTERPRISES INC",
-   "jet": "N521CL",
-   "airport": "KTPA",
-   "arrived_utc": "2026-11-30T17:00",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "STT",
-   "company": "STATE STREET CORP",
-   "jet": "N5262",
-   "airport": "KAGS",
-   "arrived_utc": "2026-11-30T14:31",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "ASTE",
-   "company": "ASTEC INDUSTRIES INC",
-   "jet": "N12JK",
-   "airport": "KBOS",
-   "arrived_utc": "2026-11-30T20:18",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "PRIM",
-   "company": "Primoris Services Corp",
-   "jet": "N570PK",
-   "airport": "KDJT",
-   "arrived_utc": "2026-11-30T22:04",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "CAT",
-   "company": "CATERPILLAR INC",
-   "jet": "N175CT",
-   "airport": "KEDC",
-   "arrived_utc": "2026-11-30T14:20",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "WHR",
-   "company": "WHIRLPOOL CORP /DE/",
-   "jet": "N1911W",
-   "airport": "KRZR",
-   "arrived_utc": "2026-11-30T18:53",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "ROK",
-   "company": "ROCKWELL AUTOMATION, INC",
-   "jet": "N68AB",
-   "airport": "KFAR",
-   "arrived_utc": "2026-11-30T14:32",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "IR",
-   "company": "Ingersoll Rand Inc.",
-   "jet": "N2291R",
-   "airport": "LKTB",
-   "arrived_utc": "2026-11-30T18:30",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "TXN",
-   "company": "TEXAS INSTRUMENTS INC",
-   "jet": "N46GX",
-   "airport": "KADS",
-   "arrived_utc": "2026-11-30T20:32",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "CRK",
-   "company": "COMSTOCK RESOURCES INC",
-   "jet": "N400CR",
-   "airport": "KIAD",
-   "arrived_utc": "2026-11-30T18:31",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "BKE",
-   "company": "BUCKLE INC",
-   "jet": "N379B",
-   "airport": "KTEB",
-   "arrived_utc": "2026-11-30T16:43",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "novel",
-   "ticker": "BALL",
-   "company": "BALL Corp",
-   "jet": "N400BC",
-   "airport": "KBCT",
-   "arrived_utc": "2026-11-30T23:24",
+   "ticker": "GD",
+   "company": "GENERAL DYNAMICS CORP",
+   "jet": "N587G",
+   "airport": "KFAY",
+   "arrived_utc": "2026-12-01T15:29",
    "stance": "info"
   },
   {
@@ -394,11 +364,131 @@
   {
    "date": "2026-11-30",
    "kind": "novel",
+   "ticker": "PRIM",
+   "company": "Primoris Services Corp",
+   "jet": "N570PK",
+   "airport": "KDJT",
+   "arrived_utc": "2026-11-30T22:04",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "IR",
+   "company": "Ingersoll Rand Inc.",
+   "jet": "N2291R",
+   "airport": "LKTB",
+   "arrived_utc": "2026-11-30T18:30",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "CAT",
+   "company": "CATERPILLAR INC",
+   "jet": "N175CT",
+   "airport": "KEDC",
+   "arrived_utc": "2026-11-30T14:20",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "ASTE",
+   "company": "ASTEC INDUSTRIES INC",
+   "jet": "N12JK",
+   "airport": "KBOS",
+   "arrived_utc": "2026-11-30T20:18",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "STT",
+   "company": "STATE STREET CORP",
+   "jet": "N5262",
+   "airport": "KAGS",
+   "arrived_utc": "2026-11-30T14:31",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "TXN",
+   "company": "TEXAS INSTRUMENTS INC",
+   "jet": "N46GX",
+   "airport": "KSDL",
+   "arrived_utc": "2026-11-30T22:41",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "ROK",
+   "company": "ROCKWELL AUTOMATION, INC",
+   "jet": "N68AB",
+   "airport": "KFAR",
+   "arrived_utc": "2026-11-30T14:32",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "jet": "N400CR",
+   "airport": "KIAD",
+   "arrived_utc": "2026-11-30T18:31",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
    "ticker": "GVA",
    "company": "GRANITE CONSTRUCTION INC",
    "jet": "N1922G",
    "airport": "KDJT",
    "arrived_utc": "2026-11-30T22:47",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "BKE",
+   "company": "BUCKLE INC",
+   "jet": "N379B",
+   "airport": "KTEB",
+   "arrived_utc": "2026-11-30T16:43",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "WERN",
+   "company": "WERNER ENTERPRISES INC",
+   "jet": "N521CL",
+   "airport": "KRSW",
+   "arrived_utc": "2026-11-30T18:14",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "BALL",
+   "company": "BALL Corp",
+   "jet": "N400BC",
+   "airport": "KBCT",
+   "arrived_utc": "2026-11-30T23:24",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "novel",
+   "ticker": "WHR",
+   "company": "WHIRLPOOL CORP /DE/",
+   "jet": "N1911W",
+   "airport": "KRZR",
+   "arrived_utc": "2026-11-30T18:53",
    "stance": "info"
   },
   {
@@ -409,6 +499,16 @@
    "jet": "N496QS",
    "airport": "KOMA",
    "arrived_utc": "2026-11-29T22:07",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "novel",
+   "ticker": "BJ",
+   "company": "BJ's Wholesale Club Holdings, Inc.",
+   "jet": "N496QS",
+   "airport": "KSTP",
+   "arrived_utc": "2026-11-29T20:47",
    "stance": "info"
   },
   {
@@ -434,16 +534,6 @@
   {
    "date": "2026-11-29",
    "kind": "novel",
-   "ticker": "BJ",
-   "company": "BJ's Wholesale Club Holdings, Inc.",
-   "jet": "N496QS",
-   "airport": "KSTP",
-   "arrived_utc": "2026-11-29T20:47",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "novel",
    "ticker": "NUE",
    "company": "NUCOR CORP",
    "jet": "N750JT",
@@ -454,21 +544,21 @@
   {
    "date": "2026-11-28",
    "kind": "novel",
-   "ticker": "VMC",
-   "company": "Vulcan Materials CO",
-   "jet": "N957RC",
-   "airport": "KBHM",
-   "arrived_utc": "2026-11-28T17:42",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "novel",
    "ticker": "CNR",
    "company": "Core Natural Resources, Inc.",
    "jet": "N56BA",
    "airport": "KLNK",
    "arrived_utc": "2026-11-28T16:17",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "novel",
+   "ticker": "VMC",
+   "company": "Vulcan Materials CO",
+   "jet": "N957RC",
+   "airport": "KBHM",
+   "arrived_utc": "2026-11-28T17:42",
    "stance": "info"
   },
   {
@@ -494,26 +584,6 @@
   {
    "date": "2026-11-27",
    "kind": "novel",
-   "ticker": "NWL",
-   "company": "NEWELL BRANDS INC.",
-   "jet": "N904NB",
-   "airport": "KAPF",
-   "arrived_utc": "2026-11-27T21:12",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "novel",
-   "ticker": "AFL",
-   "company": "AFLAC INC",
-   "jet": "N280AF",
-   "airport": "KTIX",
-   "arrived_utc": "2026-11-27T17:57",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "novel",
    "ticker": "BANC",
    "company": "BANC OF CALIFORNIA, INC.",
    "jet": "N712AG",
@@ -532,6 +602,26 @@
    "stance": "info"
   },
   {
+   "date": "2026-11-27",
+   "kind": "novel",
+   "ticker": "NWL",
+   "company": "NEWELL BRANDS INC.",
+   "jet": "N904NB",
+   "airport": "KAPF",
+   "arrived_utc": "2026-11-27T21:12",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "novel",
+   "ticker": "AFL",
+   "company": "AFLAC INC",
+   "jet": "N280AF",
+   "airport": "KTIX",
+   "arrived_utc": "2026-11-27T17:57",
+   "stance": "info"
+  },
+  {
    "date": "2026-11-25",
    "kind": "novel",
    "ticker": "CMI",
@@ -544,21 +634,21 @@
   {
    "date": "2026-11-25",
    "kind": "novel",
-   "ticker": "APH",
-   "company": "AMPHENOL CORP /DE/",
-   "jet": "N289QS",
-   "airport": "KMRY",
-   "arrived_utc": "2026-11-25T03:08",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "novel",
    "ticker": "MSI",
    "company": "Motorola Solutions, Inc.",
    "jet": "N513FX",
    "airport": "KDTW",
    "arrived_utc": "2026-11-25T20:15",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "novel",
+   "ticker": "APH",
+   "company": "AMPHENOL CORP /DE/",
+   "jet": "N289QS",
+   "airport": "KMRY",
+   "arrived_utc": "2026-11-25T03:08",
    "stance": "info"
   },
   {
@@ -584,16 +674,6 @@
   {
    "date": "2026-11-24",
    "kind": "novel",
-   "ticker": "PCAR",
-   "company": "PACCAR INC",
-   "jet": "N706P",
-   "airport": "KILN",
-   "arrived_utc": "2026-11-24T15:03",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "novel",
    "ticker": "VMI",
    "company": "VALMONT INDUSTRIES INC",
    "jet": "N359V",
@@ -604,21 +684,31 @@
   {
    "date": "2026-11-24",
    "kind": "novel",
-   "ticker": "GD",
-   "company": "GENERAL DYNAMICS CORP",
-   "jet": "N585G",
-   "airport": "KMSP",
-   "arrived_utc": "2026-11-24T14:48",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "novel",
    "ticker": "MGHL",
    "company": "MORGAN GROUP HOLDING CO",
    "jet": "N926TP",
    "airport": "KORL",
    "arrived_utc": "2026-11-24T18:25",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "novel",
+   "ticker": "PCAR",
+   "company": "PACCAR INC",
+   "jet": "N706P",
+   "airport": "KILN",
+   "arrived_utc": "2026-11-24T15:03",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "novel",
+   "ticker": "GD",
+   "company": "GENERAL DYNAMICS CORP",
+   "jet": "N585G",
+   "airport": "KMSP",
+   "arrived_utc": "2026-11-24T14:48",
    "stance": "info"
   },
   {
@@ -634,21 +724,11 @@
   {
    "date": "2026-11-23",
    "kind": "novel",
-   "ticker": "SENEA",
-   "company": "Seneca Foods Corp",
-   "jet": "N87SF",
-   "airport": "CYQB",
-   "arrived_utc": "2026-11-23T17:17",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "novel",
-   "ticker": "CIEN",
-   "company": "CIENA CORP",
-   "jet": "N711QS",
-   "airport": "KEUL",
-   "arrived_utc": "2026-11-23T22:33",
+   "ticker": "CBRL",
+   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
+   "jet": "N68CB",
+   "airport": "KTMB",
+   "arrived_utc": "2026-11-23T16:54",
    "stance": "info"
   },
   {
@@ -664,11 +744,21 @@
   {
    "date": "2026-11-23",
    "kind": "novel",
-   "ticker": "CBRL",
-   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
-   "jet": "N68CB",
-   "airport": "KTPA",
-   "arrived_utc": "2026-11-23T23:28",
+   "ticker": "CIEN",
+   "company": "CIENA CORP",
+   "jet": "N711QS",
+   "airport": "KEUL",
+   "arrived_utc": "2026-11-23T22:33",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "novel",
+   "ticker": "SENEA",
+   "company": "Seneca Foods Corp",
+   "jet": "N87SF",
+   "airport": "CYQB",
+   "arrived_utc": "2026-11-23T17:17",
    "stance": "info"
   },
   {
@@ -704,16 +794,6 @@
   {
    "date": "2026-11-21",
    "kind": "novel",
-   "ticker": "WMT",
-   "company": "Walmart Inc.",
-   "jet": "N15DP",
-   "airport": "KFMY",
-   "arrived_utc": "2026-11-21T21:44",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-21",
-   "kind": "novel",
    "ticker": "WHR",
    "company": "WHIRLPOOL CORP /DE/",
    "jet": "N1911W",
@@ -722,63 +802,13 @@
    "stance": "info"
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "kind": "novel",
-   "ticker": "EMN",
-   "company": "EASTMAN CHEMICAL CO",
-   "jet": "N494EC",
-   "airport": "KDAY",
-   "arrived_utc": "2026-11-20T13:12",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
-   "ticker": "KR",
-   "company": "KROGER CO",
-   "jet": "N302KC",
-   "airport": "KBGR",
-   "arrived_utc": "2026-11-20T16:45",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
-   "ticker": "NWL",
-   "company": "NEWELL BRANDS INC.",
-   "jet": "N904NB",
-   "airport": "KDJT",
-   "arrived_utc": "2026-11-20T22:45",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
-   "ticker": "NUE",
-   "company": "NUCOR CORP",
-   "jet": "N980JF",
-   "airport": "KFNT",
-   "arrived_utc": "2026-11-20T13:17",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
-   "ticker": "DDS",
-   "company": "DILLARD'S, INC.",
-   "jet": "N917BD",
-   "airport": "KLRD",
-   "arrived_utc": "2026-11-20T14:16",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
-   "ticker": "PNC",
-   "company": "PNC FINANCIAL SERVICES GROUP, INC.",
-   "jet": "N412DL",
-   "airport": "KTMB",
-   "arrived_utc": "2026-11-20T20:59",
+   "ticker": "WMT",
+   "company": "Walmart Inc.",
+   "jet": "N15DP",
+   "airport": "KBKV",
+   "arrived_utc": "2026-11-21T15:34",
    "stance": "info"
   },
   {
@@ -794,21 +824,21 @@
   {
    "date": "2026-11-20",
    "kind": "novel",
-   "ticker": "JNJ",
-   "company": "JOHNSON & JOHNSON",
-   "jet": "N60QJ",
-   "airport": "KFLL",
-   "arrived_utc": "2026-11-20T01:53",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "novel",
    "ticker": "WMB",
    "company": "WILLIAMS COMPANIES, INC.",
    "jet": "N281WC",
    "airport": "KAUS",
    "arrived_utc": "2026-11-20T14:51",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "JNJ",
+   "company": "JOHNSON & JOHNSON",
+   "jet": "N60QJ",
+   "airport": "KFLL",
+   "arrived_utc": "2026-11-20T01:53",
    "stance": "info"
   },
   {
@@ -822,13 +852,73 @@
    "stance": "info"
   },
   {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "EMN",
+   "company": "EASTMAN CHEMICAL CO",
+   "jet": "N494EC",
+   "airport": "KDAY",
+   "arrived_utc": "2026-11-20T13:12",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "DDS",
+   "company": "DILLARD'S, INC.",
+   "jet": "N917BD",
+   "airport": "KLRD",
+   "arrived_utc": "2026-11-20T14:16",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "NUE",
+   "company": "NUCOR CORP",
+   "jet": "N980JF",
+   "airport": "KFNT",
+   "arrived_utc": "2026-11-20T13:17",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "PNC",
+   "company": "PNC FINANCIAL SERVICES GROUP, INC.",
+   "jet": "N412DL",
+   "airport": "KTMB",
+   "arrived_utc": "2026-11-20T20:59",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "NWL",
+   "company": "NEWELL BRANDS INC.",
+   "jet": "N904NB",
+   "airport": "KDJT",
+   "arrived_utc": "2026-11-20T22:45",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "novel",
+   "ticker": "KR",
+   "company": "KROGER CO",
+   "jet": "N302KC",
+   "airport": "KBGR",
+   "arrived_utc": "2026-11-20T16:45",
+   "stance": "info"
+  },
+  {
    "date": "2026-11-19",
    "kind": "novel",
-   "ticker": "GE",
-   "company": "GENERAL ELECTRIC CO",
-   "jet": "N120GE",
-   "airport": "KTEB",
-   "arrived_utc": "2026-11-19T15:09",
+   "ticker": "STT",
+   "company": "STATE STREET CORP",
+   "jet": "N5262",
+   "airport": "KSUS",
+   "arrived_utc": "2026-11-19T19:49",
    "stance": "info"
   },
   {
@@ -837,38 +927,8 @@
    "ticker": "GPC",
    "company": "GENUINE PARTS CO",
    "jet": "N28GP",
-   "airport": "KRIC",
-   "arrived_utc": "2026-11-19T13:32",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "novel",
-   "ticker": "GRC",
-   "company": "GORMAN RUPP CO",
-   "jet": "N19GR",
-   "airport": "KFRG",
-   "arrived_utc": "2026-11-19T20:42",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "novel",
-   "ticker": "SYK",
-   "company": "STRYKER CORP",
-   "jet": "N625SC",
-   "airport": "KFWA",
-   "arrived_utc": "2026-11-19T16:07",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "novel",
-   "ticker": "FDXF",
-   "company": "FedEx Freight Holding Company, Inc.",
-   "jet": "N39FE",
-   "airport": "KFTW",
-   "arrived_utc": "2026-11-19T20:55",
+   "airport": "KCMH",
+   "arrived_utc": "2026-11-19T18:03",
    "stance": "info"
   },
   {
@@ -884,71 +944,51 @@
   {
    "date": "2026-11-19",
    "kind": "novel",
-   "ticker": "STT",
-   "company": "STATE STREET CORP",
-   "jet": "N5262",
-   "airport": "KSUS",
-   "arrived_utc": "2026-11-19T19:49",
+   "ticker": "FDXF",
+   "company": "FedEx Freight Holding Company, Inc.",
+   "jet": "N39FE",
+   "airport": "KRIC",
+   "arrived_utc": "2026-11-19T01:53",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "novel",
+   "ticker": "GRC",
+   "company": "GORMAN RUPP CO",
+   "jet": "N19GR",
+   "airport": "KFRG",
+   "arrived_utc": "2026-11-19T20:42",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "novel",
+   "ticker": "GE",
+   "company": "GENERAL ELECTRIC CO",
+   "jet": "N120GE",
+   "airport": "KTEB",
+   "arrived_utc": "2026-11-19T15:09",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "novel",
+   "ticker": "SYK",
+   "company": "STRYKER CORP",
+   "jet": "N625SC",
+   "airport": "KFWA",
+   "arrived_utc": "2026-11-19T16:07",
    "stance": "info"
   },
   {
    "date": "2026-11-18",
    "kind": "novel",
-   "ticker": "WMK",
-   "company": "WEIS MARKETS INC",
-   "jet": "N613WM",
-   "airport": "KFDK",
-   "arrived_utc": "2026-11-18T13:33",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "novel",
-   "ticker": "CMI",
-   "company": "CUMMINS INC",
-   "jet": "N281CE",
-   "airport": "KSGF",
-   "arrived_utc": "2026-11-18T14:22",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "novel",
-   "ticker": "WDAY",
-   "company": "Workday, Inc.",
-   "jet": "N191MM",
-   "airport": "KFAR",
-   "arrived_utc": "2026-11-18T21:45",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "novel",
-   "ticker": "HUM",
-   "company": "HUMANA INC",
-   "jet": "N733A",
-   "airport": "KBNA",
-   "arrived_utc": "2026-11-18T14:11",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "novel",
-   "ticker": "UFPI",
-   "company": "UFP INDUSTRIES INC",
-   "jet": "N255FP",
-   "airport": "KDFW",
-   "arrived_utc": "2026-11-18T15:08",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "novel",
-   "ticker": "BC",
-   "company": "BRUNSWICK CORP",
-   "jet": NaN,
-   "airport": "KGON",
-   "arrived_utc": "2026-11-18T13:44",
+   "ticker": "JKHY",
+   "company": "JACK HENRY & ASSOCIATES INC",
+   "jet": "N780JH",
+   "airport": "KRIC",
+   "arrived_utc": "2026-11-18T23:02",
    "stance": "info"
   },
   {
@@ -964,6 +1004,16 @@
   {
    "date": "2026-11-18",
    "kind": "novel",
+   "ticker": "UFPI",
+   "company": "UFP INDUSTRIES INC",
+   "jet": "N255FP",
+   "airport": "KDFW",
+   "arrived_utc": "2026-11-18T15:08",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "novel",
    "ticker": "IBM",
    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
    "jet": "N780TW",
@@ -974,11 +1024,81 @@
   {
    "date": "2026-11-18",
    "kind": "novel",
-   "ticker": "JKHY",
-   "company": "JACK HENRY & ASSOCIATES INC",
-   "jet": "N780JH",
-   "airport": "KRIC",
-   "arrived_utc": "2026-11-18T23:02",
+   "ticker": "HUM",
+   "company": "HUMANA INC",
+   "jet": "N733A",
+   "airport": "KBNA",
+   "arrived_utc": "2026-11-18T14:11",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "novel",
+   "ticker": "WMK",
+   "company": "WEIS MARKETS INC",
+   "jet": "N613WM",
+   "airport": "KFDK",
+   "arrived_utc": "2026-11-18T13:33",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "novel",
+   "ticker": "BC",
+   "company": "BRUNSWICK CORP",
+   "jet": NaN,
+   "airport": "KGON",
+   "arrived_utc": "2026-11-18T13:44",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "novel",
+   "ticker": "WDAY",
+   "company": "Workday, Inc.",
+   "jet": "N191MM",
+   "airport": "KFAR",
+   "arrived_utc": "2026-11-18T21:45",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "novel",
+   "ticker": "CMI",
+   "company": "CUMMINS INC",
+   "jet": "N281CE",
+   "airport": "KSGF",
+   "arrived_utc": "2026-11-18T14:22",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "novel",
+   "ticker": "SAH",
+   "company": "SONIC AUTOMOTIVE INC",
+   "jet": "N304K",
+   "airport": "KMRY",
+   "arrived_utc": "2026-11-17T17:06",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "novel",
+   "ticker": "PWR",
+   "company": "QUANTA SERVICES, INC.",
+   "jet": "N282QA",
+   "airport": "KBUF",
+   "arrived_utc": "2026-11-17T16:06",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "novel",
+   "ticker": "WOR",
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "jet": "N352W",
+   "airport": "KBKV",
+   "arrived_utc": "2026-11-17T15:30",
    "stance": "info"
   },
   {
@@ -994,21 +1114,11 @@
   {
    "date": "2026-11-17",
    "kind": "novel",
-   "ticker": "SNEX",
-   "company": "StoneX Group Inc.",
-   "jet": "N855A",
-   "airport": "KAUS",
-   "arrived_utc": "2026-11-17T13:10",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "novel",
-   "ticker": "SAH",
-   "company": "SONIC AUTOMOTIVE INC",
-   "jet": "N304K",
-   "airport": "KMRY",
-   "arrived_utc": "2026-11-17T17:06",
+   "ticker": "BALL",
+   "company": "BALL Corp",
+   "jet": "N400BC",
+   "airport": "ESSB",
+   "arrived_utc": "2026-11-17T20:49",
    "stance": "info"
   },
   {
@@ -1034,11 +1144,11 @@
   {
    "date": "2026-11-17",
    "kind": "novel",
-   "ticker": "BALL",
-   "company": "BALL Corp",
-   "jet": "N400BC",
-   "airport": "ESSB",
-   "arrived_utc": "2026-11-17T20:49",
+   "ticker": "SNEX",
+   "company": "StoneX Group Inc.",
+   "jet": "N855A",
+   "airport": "KAUS",
+   "arrived_utc": "2026-11-17T13:10",
    "stance": "info"
   },
   {
@@ -1049,56 +1159,6 @@
    "jet": "N683UF",
    "airport": "KIAH",
    "arrived_utc": "2026-11-17T21:00",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "novel",
-   "ticker": "WOR",
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "jet": "N352W",
-   "airport": "KBKV",
-   "arrived_utc": "2026-11-17T15:30",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "novel",
-   "ticker": "PWR",
-   "company": "QUANTA SERVICES, INC.",
-   "jet": "N282QA",
-   "airport": "KBUF",
-   "arrived_utc": "2026-11-17T16:06",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "CIEN",
-   "company": "CIENA CORP",
-   "jet": "N711QS",
-   "airport": "KMGM",
-   "arrived_utc": "2026-11-16T20:35",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "BANC",
-   "company": "BANC OF CALIFORNIA, INC.",
-   "jet": "N712AG",
-   "airport": "KBNA",
-   "arrived_utc": "2026-11-16T15:31",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "BRO",
-   "company": "BROWN & BROWN, INC.",
-   "jet": "N396BB",
-   "airport": "KSWF",
-   "arrived_utc": "2026-11-16T17:48",
    "stance": "info"
   },
   {
@@ -1114,21 +1174,11 @@
   {
    "date": "2026-11-16",
    "kind": "novel",
-   "ticker": "ROK",
-   "company": "ROCKWELL AUTOMATION, INC",
-   "jet": "N68AB",
-   "airport": "KBOS",
-   "arrived_utc": "2026-11-16T14:25",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "WERN",
-   "company": "WERNER ENTERPRISES INC",
-   "jet": "N521CL",
-   "airport": "KBNA",
-   "arrived_utc": "2026-11-16T20:51",
+   "ticker": "AGCO",
+   "company": "AGCO CORP /DE",
+   "jet": "N650LC",
+   "airport": "KCMI",
+   "arrived_utc": "2026-11-16T13:34",
    "stance": "info"
   },
   {
@@ -1144,41 +1194,11 @@
   {
    "date": "2026-11-16",
    "kind": "novel",
-   "ticker": "GVA",
-   "company": "GRANITE CONSTRUCTION INC",
-   "jet": "N1922G",
-   "airport": "KDVT",
-   "arrived_utc": "2026-11-16T17:45",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "PCAR",
-   "company": "PACCAR INC",
-   "jet": "N706P",
-   "airport": "KDFW",
-   "arrived_utc": "2026-11-16T20:43",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "GD",
-   "company": "GENERAL DYNAMICS CORP",
-   "jet": "N585G",
-   "airport": "EDDF",
-   "arrived_utc": "2026-11-16T17:59",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "novel",
-   "ticker": "AGCO",
-   "company": "AGCO CORP /DE",
-   "jet": "N650LC",
-   "airport": "KCMI",
-   "arrived_utc": "2026-11-16T13:34",
+   "ticker": "ROK",
+   "company": "ROCKWELL AUTOMATION, INC",
+   "jet": "N68AB",
+   "airport": "KBOS",
+   "arrived_utc": "2026-11-16T14:25",
    "stance": "info"
   },
   {
@@ -1194,11 +1214,21 @@
   {
    "date": "2026-11-16",
    "kind": "novel",
-   "ticker": "COST",
-   "company": "COSTCO WHOLESALE CORP /NEW",
-   "jet": "N82CW",
-   "airport": "KHOU",
-   "arrived_utc": "2026-11-16T23:50",
+   "ticker": "BANC",
+   "company": "BANC OF CALIFORNIA, INC.",
+   "jet": "N319FS",
+   "airport": "KJYO",
+   "arrived_utc": "2026-11-16T16:57",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
+   "ticker": "GVA",
+   "company": "GRANITE CONSTRUCTION INC",
+   "jet": "N1922G",
+   "airport": "KDVT",
+   "arrived_utc": "2026-11-16T17:45",
    "stance": "info"
   },
   {
@@ -1214,6 +1244,56 @@
   {
    "date": "2026-11-16",
    "kind": "novel",
+   "ticker": "CIEN",
+   "company": "CIENA CORP",
+   "jet": "N711QS",
+   "airport": "KMGM",
+   "arrived_utc": "2026-11-16T20:35",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
+   "ticker": "COST",
+   "company": "COSTCO WHOLESALE CORP /NEW",
+   "jet": "N82CW",
+   "airport": "KHOU",
+   "arrived_utc": "2026-11-16T23:50",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
+   "ticker": "BRO",
+   "company": "BROWN & BROWN, INC.",
+   "jet": "N396BB",
+   "airport": "KSWF",
+   "arrived_utc": "2026-11-16T17:48",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
+   "ticker": "WERN",
+   "company": "WERNER ENTERPRISES INC",
+   "jet": "N521CL",
+   "airport": "KBNA",
+   "arrived_utc": "2026-11-16T20:51",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
+   "ticker": "PCAR",
+   "company": "PACCAR INC",
+   "jet": "N706P",
+   "airport": "KDFW",
+   "arrived_utc": "2026-11-16T20:43",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "novel",
    "ticker": "CHRW",
    "company": "C. H. ROBINSON WORLDWIDE, INC.",
    "jet": "N71CH",
@@ -1222,13 +1302,13 @@
    "stance": "info"
   },
   {
-   "date": "2026-11-15",
+   "date": "2026-11-16",
    "kind": "novel",
-   "ticker": "LVS",
-   "company": "LAS VEGAS SANDS CORP",
-   "jet": "N336LS",
-   "airport": "KTRM",
-   "arrived_utc": "2026-11-15T19:28",
+   "ticker": "GD",
+   "company": "GENERAL DYNAMICS CORP",
+   "jet": "N585G",
+   "airport": "EDDF",
+   "arrived_utc": "2026-11-16T17:59",
    "stance": "info"
   },
   {
@@ -1242,23 +1322,13 @@
    "stance": "info"
   },
   {
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "kind": "novel",
-   "ticker": "MSI",
-   "company": "Motorola Solutions, Inc.",
-   "jet": "N513FX",
-   "airport": "CA-1291",
-   "arrived_utc": "2026-11-14T17:25",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "novel",
-   "ticker": "PNR",
-   "company": "PENTAIR plc",
-   "jet": "N211WG",
-   "airport": "K11R",
-   "arrived_utc": "2026-11-14T16:58",
+   "ticker": "LVS",
+   "company": "LAS VEGAS SANDS CORP",
+   "jet": "N336LS",
+   "airport": "KAPC",
+   "arrived_utc": "2026-11-15T17:32",
    "stance": "info"
   },
   {
@@ -1274,11 +1344,31 @@
   {
    "date": "2026-11-14",
    "kind": "novel",
+   "ticker": "MSI",
+   "company": "Motorola Solutions, Inc.",
+   "jet": "N513FX",
+   "airport": "CA-1291",
+   "arrived_utc": "2026-11-14T17:25",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "novel",
    "ticker": "HTH",
    "company": "Hilltop Holdings Inc.",
    "jet": "N824HH",
    "airport": "KHEF",
    "arrived_utc": "2026-11-14T21:07",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "novel",
+   "ticker": "WMT",
+   "company": "Walmart Inc.",
+   "jet": "N15DP",
+   "airport": "KOAK",
+   "arrived_utc": "2026-11-14T08:43",
    "stance": "info"
   },
   {
@@ -1294,31 +1384,21 @@
   {
    "date": "2026-11-14",
    "kind": "novel",
-   "ticker": "WMT",
-   "company": "Walmart Inc.",
-   "jet": "N15DP",
-   "airport": "KOAK",
-   "arrived_utc": "2026-11-14T08:43",
+   "ticker": "PNR",
+   "company": "PENTAIR plc",
+   "jet": "N211WG",
+   "airport": "K11R",
+   "arrived_utc": "2026-11-14T16:58",
    "stance": "info"
   },
   {
    "date": "2026-11-13",
    "kind": "novel",
-   "ticker": "DDS",
-   "company": "DILLARD'S, INC.",
-   "jet": "N917BD",
-   "airport": "KTYS",
-   "arrived_utc": "2026-11-13T00:19",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "novel",
-   "ticker": "D",
-   "company": "DOMINION ENERGY, INC",
-   "jet": "N607D",
-   "airport": "KGRK",
-   "arrived_utc": "2026-11-13T19:54",
+   "ticker": "WHR",
+   "company": "WHIRLPOOL CORP /DE/",
+   "jet": "N1911W",
+   "airport": "VHHH",
+   "arrived_utc": "2026-11-13T06:36",
    "stance": "info"
   },
   {
@@ -1334,51 +1414,21 @@
   {
    "date": "2026-11-13",
    "kind": "novel",
-   "ticker": "WHR",
-   "company": "WHIRLPOOL CORP /DE/",
-   "jet": "N1911W",
-   "airport": "VHHH",
-   "arrived_utc": "2026-11-13T06:36",
+   "ticker": "D",
+   "company": "DOMINION ENERGY, INC",
+   "jet": "N607D",
+   "airport": "KGRK",
+   "arrived_utc": "2026-11-13T19:54",
    "stance": "info"
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-13",
    "kind": "novel",
-   "ticker": "PRIM",
-   "company": "Primoris Services Corp",
-   "jet": "N570PK",
-   "airport": "KICT",
-   "arrived_utc": "2026-11-12T01:34",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "PPG",
-   "company": "PPG INDUSTRIES INC",
-   "jet": "N857GA",
-   "airport": "KMDW",
-   "arrived_utc": "2026-11-12T00:11",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "CHEF",
-   "company": "Chefs' Warehouse, Inc.",
-   "jet": "N106EX",
-   "airport": "CYUL",
-   "arrived_utc": "2026-11-12T00:57",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "NUE",
-   "company": "NUCOR CORP",
-   "jet": "N750JT",
-   "airport": "KFLL",
-   "arrived_utc": "2026-11-12T20:36",
+   "ticker": "DDS",
+   "company": "DILLARD'S, INC.",
+   "jet": "N917BD",
+   "airport": "KTYS",
+   "arrived_utc": "2026-11-13T00:19",
    "stance": "info"
   },
   {
@@ -1387,48 +1437,8 @@
    "ticker": "PNC",
    "company": "PNC FINANCIAL SERVICES GROUP, INC.",
    "jet": "N545DL",
-   "airport": "KCMH",
-   "arrived_utc": "2026-11-12T22:18",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "BJ",
-   "company": "BJ's Wholesale Club Holdings, Inc.",
-   "jet": "N496QS",
-   "airport": "KCPS",
-   "arrived_utc": "2026-11-12T16:17",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "TVE",
-   "company": "Tennessee Valley Authority",
-   "jet": "N560GJ",
-   "airport": "KMMU",
-   "arrived_utc": "2026-11-12T15:50",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "GE",
-   "company": "GENERAL ELECTRIC CO",
-   "jet": "N120GE",
-   "airport": "KMCO",
-   "arrived_utc": "2026-11-12T14:44",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "novel",
-   "ticker": "APD",
-   "company": "Air Products & Chemicals, Inc.",
-   "jet": "N987QS",
-   "airport": "KJPX",
-   "arrived_utc": "2026-11-12T00:13",
+   "airport": "KIAD",
+   "arrived_utc": "2026-11-12T13:07",
    "stance": "info"
   },
   {
@@ -1444,6 +1454,16 @@
   {
    "date": "2026-11-12",
    "kind": "novel",
+   "ticker": "CR",
+   "company": "Crane Co",
+   "jet": "N300CR",
+   "airport": "KRYY",
+   "arrived_utc": "2026-11-12T22:35",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
    "ticker": "JNJ",
    "company": "JOHNSON & JOHNSON",
    "jet": "N60QJ",
@@ -1454,11 +1474,61 @@
   {
    "date": "2026-11-12",
    "kind": "novel",
-   "ticker": "CR",
-   "company": "Crane Co",
-   "jet": "N300CR",
-   "airport": "KRYY",
-   "arrived_utc": "2026-11-12T22:35",
+   "ticker": "BJ",
+   "company": "BJ's Wholesale Club Holdings, Inc.",
+   "jet": "N496QS",
+   "airport": "KCPS",
+   "arrived_utc": "2026-11-12T16:17",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "APD",
+   "company": "Air Products & Chemicals, Inc.",
+   "jet": "N987QS",
+   "airport": "KJPX",
+   "arrived_utc": "2026-11-12T00:13",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "GE",
+   "company": "GENERAL ELECTRIC CO",
+   "jet": "N120GE",
+   "airport": "KMCO",
+   "arrived_utc": "2026-11-12T14:44",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "NUE",
+   "company": "NUCOR CORP",
+   "jet": "N750JT",
+   "airport": "KFLL",
+   "arrived_utc": "2026-11-12T20:36",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "TVE",
+   "company": "Tennessee Valley Authority",
+   "jet": "N560GJ",
+   "airport": "KMMU",
+   "arrived_utc": "2026-11-12T15:50",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "PRIM",
+   "company": "Primoris Services Corp",
+   "jet": "N570PK",
+   "airport": "KICT",
+   "arrived_utc": "2026-11-12T01:34",
    "stance": "info"
   },
   {
@@ -1472,13 +1542,43 @@
    "stance": "info"
   },
   {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "CHEF",
+   "company": "Chefs' Warehouse, Inc.",
+   "jet": "N106EX",
+   "airport": "CYUL",
+   "arrived_utc": "2026-11-12T00:57",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "novel",
+   "ticker": "PPG",
+   "company": "PPG INDUSTRIES INC",
+   "jet": "N857GA",
+   "airport": "KMDW",
+   "arrived_utc": "2026-11-12T00:11",
+   "stance": "info"
+  },
+  {
    "date": "2026-11-10",
    "kind": "novel",
-   "ticker": "SNEX",
-   "company": "StoneX Group Inc.",
-   "jet": "N855A",
-   "airport": "KIAD",
-   "arrived_utc": "2026-11-10T19:49",
+   "ticker": "FDXF",
+   "company": "FedEx Freight Holding Company, Inc.",
+   "jet": "N21FE",
+   "airport": "KALN",
+   "arrived_utc": "2026-11-10T13:37",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "novel",
+   "ticker": "VMC",
+   "company": "Vulcan Materials CO",
+   "jet": "N957RC",
+   "airport": "KMDW",
+   "arrived_utc": "2026-11-10T19:14",
    "stance": "info"
   },
   {
@@ -1504,16 +1604,6 @@
   {
    "date": "2026-11-10",
    "kind": "novel",
-   "ticker": "AFL",
-   "company": "AFLAC INC",
-   "jet": "N280AF",
-   "airport": "KBDL",
-   "arrived_utc": "2026-11-10T16:48",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "novel",
    "ticker": "MGHL",
    "company": "MORGAN GROUP HOLDING CO",
    "jet": "N926TP",
@@ -1524,41 +1614,11 @@
   {
    "date": "2026-11-10",
    "kind": "novel",
-   "ticker": "NWL",
-   "company": "NEWELL BRANDS INC.",
-   "jet": "N904NB",
-   "airport": "CYYZ",
-   "arrived_utc": "2026-11-10T14:51",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "novel",
-   "ticker": "GPC",
-   "company": "GENUINE PARTS CO",
-   "jet": "N28GP",
-   "airport": "KLAX",
-   "arrived_utc": "2026-11-10T01:07",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "novel",
-   "ticker": "IBM",
-   "company": "INTERNATIONAL BUSINESS MACHINES CORP",
-   "jet": "N780TW",
-   "airport": "KMIA",
-   "arrived_utc": "2026-11-10T22:17",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "novel",
-   "ticker": "VMC",
-   "company": "Vulcan Materials CO",
-   "jet": "N957RC",
-   "airport": "KMDW",
-   "arrived_utc": "2026-11-10T19:14",
+   "ticker": "AFL",
+   "company": "AFLAC INC",
+   "jet": "N280AF",
+   "airport": "KBDL",
+   "arrived_utc": "2026-11-10T16:48",
    "stance": "info"
   },
   {
@@ -1574,31 +1634,51 @@
   {
    "date": "2026-11-10",
    "kind": "novel",
-   "ticker": "FDXF",
-   "company": "FedEx Freight Holding Company, Inc.",
-   "jet": "N21FE",
-   "airport": "KALN",
-   "arrived_utc": "2026-11-10T13:37",
+   "ticker": "GPC",
+   "company": "GENUINE PARTS CO",
+   "jet": "N28GP",
+   "airport": "KLAX",
+   "arrived_utc": "2026-11-10T01:07",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "novel",
+   "ticker": "NWL",
+   "company": "NEWELL BRANDS INC.",
+   "jet": "N904NB",
+   "airport": "CYYZ",
+   "arrived_utc": "2026-11-10T14:51",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "novel",
+   "ticker": "IBM",
+   "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+   "jet": "N780TW",
+   "airport": "KMIA",
+   "arrived_utc": "2026-11-10T22:17",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "novel",
+   "ticker": "SNEX",
+   "company": "StoneX Group Inc.",
+   "jet": "N855A",
+   "airport": "KIAD",
+   "arrived_utc": "2026-11-10T19:49",
    "stance": "info"
   },
   {
    "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "JKHY",
-   "company": "JACK HENRY & ASSOCIATES INC",
-   "jet": "N895JH",
-   "airport": "KTEB",
-   "arrived_utc": "2026-11-09T20:41",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "novel",
-   "ticker": "BKE",
-   "company": "BUCKLE INC",
-   "jet": "N379B",
-   "airport": "KJAN",
-   "arrived_utc": "2026-11-09T15:29",
+   "ticker": "BRO",
+   "company": "BROWN & BROWN, INC.",
+   "jet": "N394BB",
+   "airport": "KFXE",
+   "arrived_utc": "2026-11-09T04:11",
    "stance": "info"
   },
   {
@@ -1614,21 +1694,21 @@
   {
    "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "PCAR",
-   "company": "PACCAR INC",
-   "jet": NaN,
-   "airport": "KTYS",
-   "arrived_utc": "2026-11-09T19:15",
+   "ticker": "TKR",
+   "company": "TIMKEN CO",
+   "jet": "N78TC",
+   "airport": "KMDW",
+   "arrived_utc": "2026-11-09T21:55",
    "stance": "info"
   },
   {
    "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "PWR",
-   "company": "QUANTA SERVICES, INC.",
-   "jet": "N282QA",
-   "airport": "KAUS",
-   "arrived_utc": "2026-11-09T16:54",
+   "ticker": "BKE",
+   "company": "BUCKLE INC",
+   "jet": "N379B",
+   "airport": "KJAN",
+   "arrived_utc": "2026-11-09T15:29",
    "stance": "info"
   },
   {
@@ -1654,31 +1734,31 @@
   {
    "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "TKR",
-   "company": "TIMKEN CO",
-   "jet": "N78TC",
-   "airport": "KMDW",
-   "arrived_utc": "2026-11-09T21:55",
+   "ticker": "JKHY",
+   "company": "JACK HENRY & ASSOCIATES INC",
+   "jet": "N895JH",
+   "airport": "KTEB",
+   "arrived_utc": "2026-11-09T20:41",
    "stance": "info"
   },
   {
    "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "BRO",
-   "company": "BROWN & BROWN, INC.",
-   "jet": "N394BB",
-   "airport": "KATL",
-   "arrived_utc": "2026-11-09T00:31",
+   "ticker": "PWR",
+   "company": "QUANTA SERVICES, INC.",
+   "jet": "N282QA",
+   "airport": "KAUS",
+   "arrived_utc": "2026-11-09T16:54",
    "stance": "info"
   },
   {
-   "date": "2026-11-08",
+   "date": "2026-11-09",
    "kind": "novel",
-   "ticker": "CRK",
-   "company": "COMSTOCK RESOURCES INC",
-   "jet": "N400CR",
-   "airport": "KISM",
-   "arrived_utc": "2026-11-08T19:11",
+   "ticker": "PCAR",
+   "company": "PACCAR INC",
+   "jet": NaN,
+   "airport": "KTYS",
+   "arrived_utc": "2026-11-09T19:15",
    "stance": "info"
   },
   {
@@ -1694,11 +1774,21 @@
   {
    "date": "2026-11-08",
    "kind": "novel",
-   "ticker": "LVS",
-   "company": "LAS VEGAS SANDS CORP",
-   "jet": "N338LS",
-   "airport": "KMRY",
-   "arrived_utc": "2026-11-08T16:02",
+   "ticker": "QCOM",
+   "company": "QUALCOMM INC/DE",
+   "jet": "N882WT",
+   "airport": "EGSS",
+   "arrived_utc": "2026-11-08T09:21",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-08",
+   "kind": "novel",
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "jet": "N400CR",
+   "airport": "KISM",
+   "arrived_utc": "2026-11-08T19:11",
    "stance": "info"
   },
   {
@@ -1709,16 +1799,6 @@
    "jet": "N988F",
    "airport": "KFLL",
    "arrived_utc": "2026-11-08T15:28",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-08",
-   "kind": "novel",
-   "ticker": "QCOM",
-   "company": "QUALCOMM INC/DE",
-   "jet": "N882WT",
-   "airport": "EGSS",
-   "arrived_utc": "2026-11-08T09:21",
    "stance": "info"
   },
   {
@@ -1742,13 +1822,23 @@
    "stance": "info"
   },
   {
+   "date": "2026-11-08",
+   "kind": "novel",
+   "ticker": "LVS",
+   "company": "LAS VEGAS SANDS CORP",
+   "jet": "N889LS",
+   "airport": "RCTP",
+   "arrived_utc": "2026-11-08T20:18",
+   "stance": "info"
+  },
+  {
    "date": "2026-11-07",
    "kind": "novel",
-   "ticker": "CAT",
-   "company": "CATERPILLAR INC",
-   "jet": "N175CT",
-   "airport": "KAUO",
-   "arrived_utc": "2026-11-07T13:40",
+   "ticker": "WMT",
+   "company": "Walmart Inc.",
+   "jet": "N15DP",
+   "airport": "KSDL",
+   "arrived_utc": "2026-11-07T00:38",
    "stance": "info"
   },
   {
@@ -1764,11 +1854,11 @@
   {
    "date": "2026-11-07",
    "kind": "novel",
-   "ticker": "WMT",
-   "company": "Walmart Inc.",
-   "jet": "N15DP",
-   "airport": "KSDL",
-   "arrived_utc": "2026-11-07T00:38",
+   "ticker": "CAT",
+   "company": "CATERPILLAR INC",
+   "jet": "N175CT",
+   "airport": "KAUO",
+   "arrived_utc": "2026-11-07T13:40",
    "stance": "info"
   },
   {
@@ -1784,11 +1874,31 @@
   {
    "date": "2026-11-06",
    "kind": "novel",
+   "ticker": "APH",
+   "company": "AMPHENOL CORP /DE/",
+   "jet": "N289QS",
+   "airport": "KUNI",
+   "arrived_utc": "2026-11-06T21:58",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-06",
+   "kind": "novel",
+   "ticker": "FWONA",
+   "company": "Liberty Media Corp",
+   "jet": "N780LM",
+   "airport": "KSEA",
+   "arrived_utc": "2026-11-06T21:19",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-06",
+   "kind": "novel",
    "ticker": "LTH",
    "company": "Life Time Group Holdings, Inc.",
    "jet": "N890LT",
-   "airport": "KAFJ",
-   "arrived_utc": "2026-11-06T20:07",
+   "airport": "KMMU",
+   "arrived_utc": "2026-11-06T22:52",
    "stance": "info"
   },
   {
@@ -1807,28 +1917,8 @@
    "ticker": "MSI",
    "company": "Motorola Solutions, Inc.",
    "jet": "N513FX",
-   "airport": "CYYT",
-   "arrived_utc": "2026-11-06T14:10",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-06",
-   "kind": "novel",
-   "ticker": "WHR",
-   "company": "WHIRLPOOL CORP /DE/",
-   "jet": "N1911W",
-   "airport": "PHNL",
-   "arrived_utc": "2026-11-06T11:22",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-06",
-   "kind": "novel",
-   "ticker": "APH",
-   "company": "AMPHENOL CORP /DE/",
-   "jet": "N289QS",
-   "airport": "KUNI",
-   "arrived_utc": "2026-11-06T21:58",
+   "airport": "KBTR",
+   "arrived_utc": "2026-11-06T21:15",
    "stance": "info"
   },
   {
@@ -1844,21 +1934,11 @@
   {
    "date": "2026-11-06",
    "kind": "novel",
-   "ticker": "FWONA",
-   "company": "Liberty Media Corp",
-   "jet": "N780LM",
-   "airport": "KSEA",
-   "arrived_utc": "2026-11-06T21:19",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "novel",
-   "ticker": "WMB",
-   "company": "WILLIAMS COMPANIES, INC.",
-   "jet": "N281WC",
-   "airport": "KSHV",
-   "arrived_utc": "2026-11-05T13:14",
+   "ticker": "WHR",
+   "company": "WHIRLPOOL CORP /DE/",
+   "jet": "N1911W",
+   "airport": "PHNL",
+   "arrived_utc": "2026-11-06T11:22",
    "stance": "info"
   },
   {
@@ -1874,21 +1954,11 @@
   {
    "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "SYK",
-   "company": "STRYKER CORP",
-   "jet": "N625SC",
-   "airport": "KDFW",
-   "arrived_utc": "2026-11-05T15:26",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "novel",
-   "ticker": "CBRL",
-   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
-   "jet": "N68CB",
-   "airport": "KCPT",
-   "arrived_utc": "2026-11-05T14:45",
+   "ticker": "PNC",
+   "company": "PNC FINANCIAL SERVICES GROUP, INC.",
+   "jet": "N852DL",
+   "airport": "KSBN",
+   "arrived_utc": "2026-11-05T23:15",
    "stance": "info"
   },
   {
@@ -1904,16 +1974,6 @@
   {
    "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "BALL",
-   "company": "BALL Corp",
-   "jet": "N400BC",
-   "airport": "KSDF",
-   "arrived_utc": "2026-11-05T16:54",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "novel",
    "ticker": "HTH",
    "company": "Hilltop Holdings Inc.",
    "jet": "N824HH",
@@ -1924,21 +1984,21 @@
   {
    "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "PNC",
-   "company": "PNC FINANCIAL SERVICES GROUP, INC.",
-   "jet": "N852DL",
-   "airport": "KSBN",
-   "arrived_utc": "2026-11-05T23:15",
+   "ticker": "D",
+   "company": "DOMINION ENERGY, INC",
+   "jet": "N607D",
+   "airport": "KENW",
+   "arrived_utc": "2026-11-05T13:36",
    "stance": "info"
   },
   {
    "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "BJ",
-   "company": "BJ's Wholesale Club Holdings, Inc.",
-   "jet": "N496QS",
-   "airport": "KPVD",
-   "arrived_utc": "2026-11-05T17:54",
+   "ticker": "WMB",
+   "company": "WILLIAMS COMPANIES, INC.",
+   "jet": "N281WC",
+   "airport": "KSHV",
+   "arrived_utc": "2026-11-05T13:14",
    "stance": "info"
   },
   {
@@ -1954,31 +2014,41 @@
   {
    "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "D",
-   "company": "DOMINION ENERGY, INC",
-   "jet": "N607D",
-   "airport": "KENW",
-   "arrived_utc": "2026-11-05T13:36",
+   "ticker": "CBRL",
+   "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
+   "jet": "N68CB",
+   "airport": "KCPT",
+   "arrived_utc": "2026-11-05T14:45",
    "stance": "info"
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "GE",
-   "company": "GENERAL ELECTRIC CO",
-   "jet": "N120GE",
-   "airport": "KPHL",
-   "arrived_utc": "2026-11-04T00:10",
+   "ticker": "SYK",
+   "company": "STRYKER CORP",
+   "jet": "N625SC",
+   "airport": "KDFW",
+   "arrived_utc": "2026-11-05T15:26",
    "stance": "info"
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "kind": "novel",
-   "ticker": "GRC",
-   "company": "GORMAN RUPP CO",
-   "jet": "N19GR",
+   "ticker": "BALL",
+   "company": "BALL Corp",
+   "jet": "N400BC",
    "airport": "KSDF",
-   "arrived_utc": "2026-11-04T15:07",
+   "arrived_utc": "2026-11-05T16:54",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "novel",
+   "ticker": "BJ",
+   "company": "BJ's Wholesale Club Holdings, Inc.",
+   "jet": "N496QS",
+   "airport": "KYIP",
+   "arrived_utc": "2026-11-05T22:32",
    "stance": "info"
   },
   {
@@ -1994,21 +2064,11 @@
   {
    "date": "2026-11-04",
    "kind": "novel",
-   "ticker": "WOR",
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "jet": "N352W",
-   "airport": "KGYH",
-   "arrived_utc": "2026-11-04T18:23",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "novel",
-   "ticker": "SON",
-   "company": "SONOCO PRODUCTS CO",
-   "jet": "N251SP",
-   "airport": "KCAE",
-   "arrived_utc": "2026-11-04T14:32",
+   "ticker": "GE",
+   "company": "GENERAL ELECTRIC CO",
+   "jet": "N120GE",
+   "airport": "KPHL",
+   "arrived_utc": "2026-11-04T00:10",
    "stance": "info"
   },
   {
@@ -2024,16 +2084,6 @@
   {
    "date": "2026-11-04",
    "kind": "novel",
-   "ticker": "DG",
-   "company": "DOLLAR GENERAL CORP",
-   "jet": "N855DG",
-   "airport": "KSGJ",
-   "arrived_utc": "2026-11-04T21:55",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "novel",
    "ticker": "CR",
    "company": "Crane Co",
    "jet": "N300CR",
@@ -2044,11 +2094,41 @@
   {
    "date": "2026-11-04",
    "kind": "novel",
-   "ticker": "APD",
-   "company": "Air Products & Chemicals, Inc.",
-   "jet": "N987QS",
-   "airport": "KBLM",
-   "arrived_utc": "2026-11-04T19:10",
+   "ticker": "GRC",
+   "company": "GORMAN RUPP CO",
+   "jet": "N19GR",
+   "airport": "KSDF",
+   "arrived_utc": "2026-11-04T15:07",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "novel",
+   "ticker": "WOR",
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "jet": "N352W",
+   "airport": "KGYH",
+   "arrived_utc": "2026-11-04T18:23",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "novel",
+   "ticker": "DG",
+   "company": "DOLLAR GENERAL CORP",
+   "jet": "N855DG",
+   "airport": "KLZU",
+   "arrived_utc": "2026-11-04T14:27",
+   "stance": "info"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "novel",
+   "ticker": "SON",
+   "company": "SONOCO PRODUCTS CO",
+   "jet": "N351SP",
+   "airport": "KMOR",
+   "arrived_utc": "2026-11-04T16:09",
    "stance": "info"
   },
   {
@@ -2072,83 +2152,13 @@
    "stance": "info"
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-11-04",
    "kind": "novel",
-   "ticker": "SENEA",
-   "company": "Seneca Foods Corp",
-   "jet": "N447SF",
-   "airport": "KRSW",
-   "arrived_utc": "2026-11-03T21:19",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "PPG",
-   "company": "PPG INDUSTRIES INC",
-   "jet": "N857GA",
-   "airport": "KHND",
-   "arrived_utc": "2026-11-03T01:19",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "CHH",
-   "company": "CHOICE HOTELS INTERNATIONAL INC /DE",
-   "jet": "N472K",
-   "airport": "KTPA",
-   "arrived_utc": "2026-11-03T15:12",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "ASTE",
-   "company": "ASTEC INDUSTRIES INC",
-   "jet": "N12JK",
-   "airport": "KAUO",
-   "arrived_utc": "2026-11-03T17:49",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "BANC",
-   "company": "BANC OF CALIFORNIA, INC.",
-   "jet": "N319FS",
-   "airport": "KDAL",
-   "arrived_utc": "2026-11-03T19:47",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "JNJ",
-   "company": "JOHNSON & JOHNSON",
-   "jet": "N30QJ",
-   "airport": "EDDL",
-   "arrived_utc": "2026-11-03T18:06",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "GD",
-   "company": "GENERAL DYNAMICS CORP",
-   "jet": "N586G",
-   "airport": "LEMD",
-   "arrived_utc": "2026-11-03T11:08",
-   "stance": "info"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "novel",
-   "ticker": "NRXP",
-   "company": "NRX Pharmaceuticals, Inc.",
-   "jet": "N633AT",
-   "airport": "KILG",
-   "arrived_utc": "2026-11-03T22:30",
+   "ticker": "APD",
+   "company": "Air Products & Chemicals, Inc.",
+   "jet": "N987QS",
+   "airport": "KBLM",
+   "arrived_utc": "2026-11-04T19:10",
    "stance": "info"
   }
  ]
