@@ -1,15 +1,187 @@
 {
- "generated_at": "2026-12-06T00:33:29+00:00",
+ "generated_at": "2026-12-06T08:10:29+00:00",
  "window_days": 7,
  "counts": {
-  "gdelt": 150,
-  "nws": 25,
+  "gdelt": 148,
+  "nws": 34,
   "ofsi": 17,
-  "usgs": 9,
+  "usgs": 10,
   "eonet": 5,
   "ofac": 1
  },
  "items": [
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.5235c6e84df9d3b76d33e8b7c54cdc73ebaedbf7.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T01:39:00-06:00",
+   "title": "Tornado Watch issued December 6 at 1:39AM CST until December 6 at 5:00AM CST by NWS Tulsa OK",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Carroll, AR; Crawford, AR; Franklin, AR; Madison, AR; Sebastian, AR; Washington, AR; Choctaw, OK; Haskell, OK; Latimer, OK; Le Flore, OK; Pittsburg, OK; Pushmat",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5235c6e84df9d3b76d33e8b7c54cdc73ebaedbf7.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.31b3165c215c38ad9918977eda2d550d2d07f4c1.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T01:14:00-06:00",
+   "title": "Tornado Watch issued December 6 at 1:14AM CST until December 6 at 5:00AM CST by NWS Fort Worth TX",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Collin, TX; Delta, TX; Denton, TX; Fannin, TX; Grayson, TX; Hopkins, TX; Hunt, TX; Lamar, TX",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31b3165c215c38ad9918977eda2d550d2d07f4c1.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.c4dda00597e30e2320ffec3776b06182ab8cf150.001.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T00:56:00-06:00",
+   "title": "Tornado Watch issued December 6 at 12:56AM CST until December 6 at 8:00AM CST by NWS Shreveport LA",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Columbia, AR; Lafayette, AR; Nevada, AR; Union, AR; Bienville, LA; Bossier, LA; Caddo, LA; Caldwell, LA; Claiborne, LA; De Soto, LA; Grant, LA; Jackson, LA; La ",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4dda00597e30e2320ffec3776b06182ab8cf150.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.c4dda00597e30e2320ffec3776b06182ab8cf150.002.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T00:56:00-06:00",
+   "title": "Tornado Watch issued December 6 at 12:56AM CST until December 6 at 8:00AM CST by NWS Shreveport LA",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Hempstead, AR; Howard, AR; Little River, AR; Miller, AR; Sevier, AR; McCurtain, OK; Bowie, TX; Camp, TX; Cass, TX; Franklin, TX; Gregg, TX; Harrison, TX; Marion",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4dda00597e30e2320ffec3776b06182ab8cf150.002.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.001.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T00:48:00-06:00",
+   "title": "Tornado Watch issued December 6 at 12:48AM CST until December 6 at 4:00AM CST by NWS Little Rock AR",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Montgomery, AR; Pike, AR; Polk, AR; Scott, AR",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T00:48:00-06:00",
+   "title": "Tornado Watch issued December 6 at 12:48AM CST until December 6 at 4:00AM CST by NWS Little Rock AR",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Faulkner, AR; Logan, AR; Perry, AR; White, AR; Woodruff, AR; Yell, AR",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-06T00:48:00-06:00",
+   "title": "Tornado Watch issued December 6 at 12:48AM CST until December 6 at 4:00AM CST by NWS Little Rock AR",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Arkansas, AR; Bradley, AR; Calhoun, AR; Clark, AR; Cleveland, AR; Dallas, AR; Desha, AR; Drew, AR; Garland, AR; Grant, AR; Hot Spring, AR; Jefferson, AR; Lincol",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe5b2162dea27223712a4151a29d8716953f4655.003.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "usgs:us6000ug1q",
+   "source": "usgs",
+   "kind": "quake",
+   "ts": "2026-12-06T06:03:19+00:00",
+   "title": "M 5.6 - 108 km NNE of Bangkalan, Indonesia",
+   "magnitude": 5.6,
+   "lat": -6.1264,
+   "lon": 113.084,
+   "region": "108 km NNE of Bangkalan, Indonesia",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d86f6dd406c1a4658c2a8d13ef2e37043689c7e2.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-05T22:58:00-06:00",
+   "title": "Tornado Watch issued December 5 at 10:58PM CST until December 6 at 6:00AM CST by NWS Memphis TN",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Crittenden, AR; Lee, AR; Phillips, AR; St. Francis, AR; Benton, MS; Calhoun, MS; Coahoma, MS; DeSoto, MS; Lafayette, MS; Marshall, MS; Panola, MS; Quitman, MS; ",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d86f6dd406c1a4658c2a8d13ef2e37043689c7e2.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.19e58da976e930398d81f5db51c6237fdf64f589.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-05T22:58:00-06:00",
+   "title": "Tornado Watch issued December 5 at 10:58PM CST until December 6 at 6:00AM CST by NWS Jackson MS",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Ashley, AR; Chicot, AR; Catahoula, LA; Concordia, LA; East Carroll, LA; Franklin, LA; Madison, LA; Morehouse, LA; Richland, LA; Tensas, LA; West Carroll, LA; Ad",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.19e58da976e930398d81f5db51c6237fdf64f589.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "gdelt:ba34f12468e54404",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-06T04:15:00+00:00",
+   "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Uganda",
+   "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/",
+   "tickers": [],
+   "zones": [
+    "chimpreports.com"
+   ]
+  },
+  {
+   "id": "gdelt:b685bb060f002d14",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-06T04:15:00+00:00",
+   "title": "Collateral damage",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Sri Lanka",
+   "url": "https://www.sundaytimes.lk/261206/business-times/collateral-damage-665701.html",
+   "tickers": [],
+   "zones": [
+    "sundaytimes.lk"
+   ]
+  },
   {
    "id": "nws:urn:oid:2.49.0.1.840.0.e36bd677cf0feaec1858b54d66eb631d41d17e6c.001.1",
    "source": "nws",
@@ -151,20 +323,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.003.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-05T17:59:00-06:00",
-   "title": "Tornado Watch issued December 5 at 5:59PM CST until December 5 at 10:00PM CST by NWS Norman OK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Atoka, OK; Bryan, OK; Carter, OK; Cleveland, OK; Coal, OK; Comanche, OK; Cotton, OK; Garvin, OK; Grady, OK; Hughes, OK; Jefferson, OK; Johnston, OK; Love, OK; M",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.003.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.001.2",
    "source": "nws",
    "kind": "storm",
@@ -175,6 +333,20 @@
    "lon": null,
    "region": "Caddo, OK; Canadian, OK; Kiowa, OK; Lincoln, OK; Oklahoma, OK",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-05T17:59:00-06:00",
+   "title": "Tornado Watch issued December 5 at 5:59PM CST until December 5 at 10:00PM CST by NWS Norman OK",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Atoka, OK; Bryan, OK; Carter, OK; Cleveland, OK; Coal, OK; Comanche, OK; Cotton, OK; Garvin, OK; Grady, OK; Hughes, OK; Jefferson, OK; Johnston, OK; Love, OK; M",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6edfa8aba92fe7ab99687b456d0d4eb48348813a.003.1",
    "tickers": [],
    "zones": []
   },
@@ -207,20 +379,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-05T17:07:00-06:00",
-   "title": "Tornado Watch issued December 5 at 5:07PM CST until December 5 at 10:00PM CST by NWS Little Rock AR",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Polk, AR; Scott, AR",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.001.1",
    "source": "nws",
    "kind": "storm",
@@ -231,6 +389,20 @@
    "lon": null,
    "region": "Calhoun, AR; Clark, AR; Dallas, AR; Garland, AR; Grant, AR; Hot Spring, AR; Montgomery, AR; Ouachita, AR; Pike, AR; Saline, AR",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-05T17:07:00-06:00",
+   "title": "Tornado Watch issued December 5 at 5:07PM CST until December 5 at 10:00PM CST by NWS Little Rock AR",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Polk, AR; Scott, AR",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f882ca5ad6698976f0bdd4a60686676275680c70.002.1",
    "tickers": [],
    "zones": []
   },
@@ -249,19 +421,51 @@
    "zones": []
   },
   {
-   "id": "gdelt:2ab9e43dd2c7982d",
+   "id": "gdelt:df61cca16d3da352",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-sanctions",
    "ts": "2026-12-05T21:30:00+00:00",
-   "title": "Border Patrol Chief gives blunt response to Native American tribe fighting Trump wall in court",
+   "title": "Dont Blink on China Monstrous Crime . Pass This Bill Now . ",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://nypost.com/2026/12/05/us-news/border-patrol-chief-gives-blunt-response-to-native-american-tribe-fighting-trumps-wall-in-court/",
+   "url": "https://www.theepochtimes.com/opinion/dont-blink-on-chinas-monstrous-crime-pass-this-bill-now-6132613",
    "tickers": [],
    "zones": [
-    "nypost.com"
+    "theepochtimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:219742386ca9c445",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T21:30:00+00:00",
+   "title": "Living Nostradamus predicts terrifying 2027 Arctic war :  Laws of man will mean nothing  ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.aol.co.uk/articles/living-nostradamus-predicts-terrifying-2027-210000000.html",
+   "tickers": [],
+   "zones": [
+    "aol.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:93014fd41f7e5bec",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T21:30:00+00:00",
+   "title": "CRITICAL DECISION : UTJ Chairman To Meet Gedolei Yisrael Tonight As Eisenkot Government Hangs In Balance",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2632589/critical-decision-utj-chairman-to-meet-gedolei-yisrael-tonight-as-eisenkot-government-hangs-in-balance.html",
+   "tickers": [],
+   "zones": [
+    "theyeshivaworld.com"
    ]
   },
   {
@@ -281,18 +485,52 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-05T15:11:00-06:00",
-   "title": "Tornado Watch issued December 5 at 3:11PM CST until December 5 at 10:00PM CST by NWS Shreveport LA",
-   "magnitude": "Extreme",
+   "id": "gdelt:2ab9e43dd2c7982d",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-05T21:30:00+00:00",
+   "title": "Border Patrol Chief gives blunt response to Native American tribe fighting Trump wall in court",
+   "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Columbia, AR; Lafayette, AR; Nevada, AR; Union, AR; Bienville, LA; Bossier, LA; Caddo, LA; Claiborne, LA; De Soto, LA; Lincoln, LA; Natchitoches, LA; Red River,",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.001.1",
+   "region": "United States",
+   "url": "https://nypost.com/2026/12/05/us-news/border-patrol-chief-gives-blunt-response-to-native-american-tribe-fighting-trumps-wall-in-court/",
    "tickers": [],
-   "zones": []
+   "zones": [
+    "nypost.com"
+   ]
+  },
+  {
+   "id": "gdelt:e35d1d51dffa4984",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T21:30:00+00:00",
+   "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+   "tickers": [],
+   "zones": [
+    "theyeshivaworld.com"
+   ]
+  },
+  {
+   "id": "gdelt:86515548a7aa8786",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T21:30:00+00:00",
+   "title": "Living Nostradamus predicts major 2027 war :  Laws will mean nothing  ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.express.co.uk/life-style/life/2271587/living-nostradamus-predicts-arctic-war",
+   "tickers": [],
+   "zones": [
+    "express.co.uk"
+   ]
   },
   {
    "id": "nws:urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.002.1",
@@ -305,6 +543,20 @@
    "lon": null,
    "region": "Hempstead, AR; Howard, AR; Little River, AR; Miller, AR; Sevier, AR; McCurtain, OK; Bowie, TX; Camp, TX; Cass, TX; Franklin, TX; Gregg, TX; Harrison, TX; Marion",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-05T15:11:00-06:00",
+   "title": "Tornado Watch issued December 5 at 3:11PM CST until December 5 at 10:00PM CST by NWS Shreveport LA",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Columbia, AR; Lafayette, AR; Nevada, AR; Union, AR; Bienville, LA; Bossier, LA; Caddo, LA; Claiborne, LA; De Soto, LA; Lincoln, LA; Natchitoches, LA; Red River,",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a465be961b8b737de47e07c959c396a14d2e3f4.001.1",
    "tickers": [],
    "zones": []
   },
@@ -384,6 +636,38 @@
    ]
   },
   {
+   "id": "gdelt:bb59478d7001ea6b",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T12:30:00+00:00",
+   "title": "Streeting says Poland is right amid call to shoot down missiles over Ukraine",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.eadt.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/",
+   "tickers": [],
+   "zones": [
+    "eadt.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:f8ea3062756ba244",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-05T12:30:00+00:00",
+   "title": "Finland confirms explosion on Russian warship near its maritime border",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "",
+   "url": "https://www.helsinkitimes.com/world-int/29482-finland-confirms-explosion-on-russian-warship-near-its-maritime-border.html",
+   "tickers": [],
+   "zones": [
+    "helsinkitimes.com"
+   ]
+  },
+  {
    "id": "gdelt:f4cca3ebc07da819",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -397,22 +681,6 @@
    "tickers": [],
    "zones": [
     "aljazeera.com"
-   ]
-  },
-  {
-   "id": "gdelt:46d2fb957c2de0db",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-05T12:30:00+00:00",
-   "title": "December 5 , 2026 - Radio Romania International",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Romania",
-   "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-5-2026-id1091170.html",
-   "tickers": [],
-   "zones": [
-    "rri.ro"
    ]
   },
   {
@@ -432,7 +700,7 @@
    ]
   },
   {
-   "id": "gdelt:bb59478d7001ea6b",
+   "id": "gdelt:10be2faeedef6100",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-05T12:30:00+00:00",
@@ -441,44 +709,26 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.eadt.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/",
+   "url": "https://www.nwemail.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/",
    "tickers": [],
    "zones": [
-    "eadt.co.uk"
+    "nwemail.co.uk"
    ]
   },
   {
-   "id": "gdelt:b74ab5d781e4871f",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.gazetteherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "gazetteherald.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:93ac72b60480243d",
+   "id": "gdelt:46d2fb957c2de0db",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-05T12:30:00+00:00",
-   "title": "US F - 16 aircraft downed near Hormuz : What happened and how ? ",
+   "title": "December 5 , 2026 - Radio Romania International",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+   "region": "Romania",
+   "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-5-2026-id1091170.html",
    "tickers": [],
    "zones": [
-    "aljazeera.com"
+    "rri.ro"
    ]
   },
   {
@@ -530,19 +780,35 @@
    ]
   },
   {
-   "id": "gdelt:f8ea3062756ba244",
+   "id": "gdelt:93ac72b60480243d",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Finland confirms explosion on Russian warship near its maritime border",
+   "title": "US F - 16 aircraft downed near Hormuz : What happened and how ? ",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "",
-   "url": "https://www.helsinkitimes.com/world-int/29482-finland-confirms-explosion-on-russian-warship-near-its-maritime-border.html",
+   "region": "United States",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
    "tickers": [],
    "zones": [
-    "helsinkitimes.com"
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "gdelt:b4e945a3b26327ad",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-05T12:30:00+00:00",
+   "title": "Paul speaks on incoming Democratic majority , healthcare , presidential run",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://bgdailynews.com/2026/12/05/paul-speaks-on-incoming-democratic-majority-healthcare-presidential-run/",
+   "tickers": [],
+   "zones": [
+    "bgdailynews.com"
    ]
   },
   {
@@ -564,57 +830,23 @@
    ]
   },
   {
-   "id": "gdelt:10be2faeedef6100",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Streeting says Poland is right amid call to shoot down missiles over Ukraine",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.nwemail.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/",
-   "tickers": [],
-   "zones": [
-    "nwemail.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:60b5ba23dd7a46f7",
+   "id": "gdelt:c24ae379eb44cfbb",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.nwemail.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "nwemail.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:b4e945a3b26327ad",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Paul speaks on incoming Democratic majority , healthcare , presidential run",
+   "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://bgdailynews.com/2026/12/05/paul-speaks-on-incoming-democratic-majority-healthcare-presidential-run/",
+   "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
    "tickers": [],
    "zones": [
-    "bgdailynews.com"
+    "vox.com"
    ]
   },
   {
-   "id": "gdelt:bfd64d8fd8e0d1a9",
+   "id": "gdelt:b74ab5d781e4871f",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-05T12:30:00+00:00",
@@ -623,12 +855,30 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "url": "https://www.gazetteherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
    "tickers": [
     "NVDA"
    ],
    "zones": [
-    "eastlondonadvertiser.co.uk"
+    "gazetteherald.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:c2ad06676a468524",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-05T12:30:00+00:00",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.huntspost.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "huntspost.co.uk"
    ]
   },
   {
@@ -650,7 +900,7 @@
    ]
   },
   {
-   "id": "gdelt:c2ad06676a468524",
+   "id": "gdelt:bfd64d8fd8e0d1a9",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-05T12:30:00+00:00",
@@ -659,12 +909,30 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.huntspost.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
    "tickers": [
     "NVDA"
    ],
    "zones": [
-    "huntspost.co.uk"
+    "eastlondonadvertiser.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:60b5ba23dd7a46f7",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-05T12:30:00+00:00",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.nwemail.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "nwemail.co.uk"
    ]
   },
   {
@@ -717,22 +985,6 @@
    "tickers": [],
    "zones": [
     "ottawacitizen.com"
-   ]
-  },
-  {
-   "id": "gdelt:c24ae379eb44cfbb",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-05T12:30:00+00:00",
-   "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
-   "tickers": [],
-   "zones": [
-    "vox.com"
    ]
   },
   {
@@ -824,22 +1076,6 @@
    ]
   },
   {
-   "id": "gdelt:cd42eb95c66372d7",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-04T06:15:00+00:00",
-   "title": "Hong Kong activist Joshua Wong appeals against collusion sentence",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Malaysia",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/hong-kong-activist-joshua-wong-appeals-against-collusion-sentence",
-   "tickers": [],
-   "zones": [
-    "freemalaysiatoday.com"
-   ]
-  },
-  {
    "id": "gdelt:0236fe6bf5e6ca92",
    "source": "gdelt",
    "kind": "news-trade",
@@ -855,22 +1091,6 @@
    ],
    "zones": [
     "13wham.com"
-   ]
-  },
-  {
-   "id": "gdelt:dfc5f96c0f4f1ca4",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-04T06:15:00+00:00",
-   "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.niagarafallsreview.ca/news/world/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/article_7c770841-4095-5c13-84e4-5b55d8961bfd.html",
-   "tickers": [],
-   "zones": [
-    "niagarafallsreview.ca"
    ]
   },
   {
@@ -890,19 +1110,35 @@
    ]
   },
   {
-   "id": "gdelt:c2e1ee21d7d7d91a",
+   "id": "gdelt:cd42eb95c66372d7",
    "source": "gdelt",
    "kind": "news-sanctions",
-   "ts": "2026-12-04T04:30:00+00:00",
-   "title": "Tighten the screws on Russia shadow fleet , Ed Miliband to tell allies",
+   "ts": "2026-12-04T06:15:00+00:00",
+   "title": "Hong Kong activist Joshua Wong appeals against collusion sentence",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.bucksfreepress.co.uk/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies/",
+   "region": "Malaysia",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/hong-kong-activist-joshua-wong-appeals-against-collusion-sentence",
    "tickers": [],
    "zones": [
-    "bucksfreepress.co.uk"
+    "freemalaysiatoday.com"
+   ]
+  },
+  {
+   "id": "gdelt:dfc5f96c0f4f1ca4",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-04T06:15:00+00:00",
+   "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://www.niagarafallsreview.ca/news/world/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/article_7c770841-4095-5c13-84e4-5b55d8961bfd.html",
+   "tickers": [],
+   "zones": [
+    "niagarafallsreview.ca"
    ]
   },
   {
@@ -924,6 +1160,22 @@
    ]
   },
   {
+   "id": "gdelt:c2e1ee21d7d7d91a",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-04T04:30:00+00:00",
+   "title": "Tighten the screws on Russia shadow fleet , Ed Miliband to tell allies",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.bucksfreepress.co.uk/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies/",
+   "tickers": [],
+   "zones": [
+    "bucksfreepress.co.uk"
+   ]
+  },
+  {
    "id": "gdelt:ff93b4ec837621fd",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -937,22 +1189,6 @@
    "tickers": [],
    "zones": [
     "wmur.com"
-   ]
-  },
-  {
-   "id": "gdelt:b94e21a4b1bcfebf",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-04T03:30:00+00:00",
-   "title": "France , united kingdom to co - host talks with 40 nations regarding Russia  shadow fleet  ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html",
-   "tickers": [],
-   "zones": [
-    "hindustantimes.com"
    ]
   },
   {
@@ -972,77 +1208,23 @@
    ]
   },
   {
-   "id": "gdelt:79a9dd15475297e3",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "US Congress embraces oversight of Nvidia after years of deference to Trump",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump/articleshow/136437438.cms",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "economictimes.indiatimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:036fadffe93b3eb1",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "  Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://ktul.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "ktul.com"
-   ]
-  },
-  {
-   "id": "gdelt:bdb3f2b12516b504",
+   "id": "gdelt:b94e21a4b1bcfebf",
    "source": "gdelt",
    "kind": "news-sanctions",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "Tighten the screws on Russia shadow fleet , Ed Miliband to tell allies",
+   "ts": "2026-12-04T03:30:00+00:00",
+   "title": "France , united kingdom to co - host talks with 40 nations regarding Russia  shadow fleet  ",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.eadt.co.uk/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies/",
+   "region": "India",
+   "url": "https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html",
    "tickers": [],
    "zones": [
-    "eadt.co.uk"
+    "hindustantimes.com"
    ]
   },
   {
-   "id": "gdelt:5ca6cbbf2f3e790c",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "Rewriting ASEAN AI order after the Nvidia scandal - Academia",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Indonesia",
-   "url": "http://www.thejakartapost.com/opinion/2026/12/04/rewriting-aseans-ai-order-after-the-nvidia-scandal",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "thejakartapost.com"
-   ]
-  },
-  {
-   "id": "gdelt:52dcd64ae542e1a5",
+   "id": "gdelt:235f3350ff3a36c5",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-04T02:30:00+00:00",
@@ -1051,46 +1233,12 @@
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://turnto10.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
+   "url": "https://nbcmontana.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
    "tickers": [
     "NVDA"
    ],
    "zones": [
-    "turnto10.com"
-   ]
-  },
-  {
-   "id": "gdelt:d574763301c716dd",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "Jensen Huang Story Keeps Changing",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "tickers": [],
-   "zones": [
-    "wired.com"
-   ]
-  },
-  {
-   "id": "gdelt:211bfd0d28006f88",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-04T02:30:00+00:00",
-   "title": "Nvidia halted Megaspeed sales after chip checks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.prokerala.com/news/articles/a1844552.html",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "prokerala.com"
+    "nbcmontana.com"
    ]
   },
   {
@@ -1112,7 +1260,43 @@
    ]
   },
   {
-   "id": "gdelt:235f3350ff3a36c5",
+   "id": "gdelt:5ca6cbbf2f3e790c",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "Rewriting ASEAN AI order after the Nvidia scandal - Academia",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Indonesia",
+   "url": "http://www.thejakartapost.com/opinion/2026/12/04/rewriting-aseans-ai-order-after-the-nvidia-scandal",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "thejakartapost.com"
+   ]
+  },
+  {
+   "id": "gdelt:211bfd0d28006f88",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "Nvidia halted Megaspeed sales after chip checks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.prokerala.com/news/articles/a1844552.html",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "prokerala.com"
+   ]
+  },
+  {
+   "id": "gdelt:036fadffe93b3eb1",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-04T02:30:00+00:00",
@@ -1121,12 +1305,80 @@
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://nbcmontana.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
+   "url": "https://ktul.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
    "tickers": [
     "NVDA"
    ],
    "zones": [
-    "nbcmontana.com"
+    "ktul.com"
+   ]
+  },
+  {
+   "id": "gdelt:d574763301c716dd",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "Jensen Huang Story Keeps Changing",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "tickers": [],
+   "zones": [
+    "wired.com"
+   ]
+  },
+  {
+   "id": "gdelt:52dcd64ae542e1a5",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "  Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://turnto10.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "turnto10.com"
+   ]
+  },
+  {
+   "id": "gdelt:79a9dd15475297e3",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "US Congress embraces oversight of Nvidia after years of deference to Trump",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump/articleshow/136437438.cms",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "economictimes.indiatimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:bdb3f2b12516b504",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-04T02:30:00+00:00",
+   "title": "Tighten the screws on Russia shadow fleet , Ed Miliband to tell allies",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.eadt.co.uk/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies/",
+   "tickers": [],
+   "zones": [
+    "eadt.co.uk"
    ]
   },
   {
@@ -1218,22 +1470,6 @@
    ]
   },
   {
-   "id": "gdelt:08d17e9459825635",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-03T02:30:00+00:00",
-   "title": "Troubled fertility chain hit with data breach",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.singletonargus.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
-   "tickers": [],
-   "zones": [
-    "singletonargus.com.au"
-   ]
-  },
-  {
    "id": "gdelt:20f27b5c289674be",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1250,23 +1486,23 @@
    ]
   },
   {
-   "id": "gdelt:1e651481b72c93d8",
+   "id": "gdelt:08d17e9459825635",
    "source": "gdelt",
    "kind": "news-cyber",
-   "ts": "2026-12-03T01:30:00+00:00",
+   "ts": "2026-12-03T02:30:00+00:00",
    "title": "Troubled fertility chain hit with data breach",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "",
-   "url": "https://www.newcastleherald.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
+   "region": "Australia",
+   "url": "https://www.singletonargus.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
    "tickers": [],
    "zones": [
-    "newcastleherald.com.au"
+    "singletonargus.com.au"
    ]
   },
   {
-   "id": "gdelt:bfa4ea6e655ed8e6",
+   "id": "gdelt:e73e5b6d94e57039",
    "source": "gdelt",
    "kind": "news-cyber",
    "ts": "2026-12-03T01:30:00+00:00",
@@ -1275,26 +1511,10 @@
    "lat": null,
    "lon": null,
    "region": "Australia",
-   "url": "https://www.yasstribune.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
+   "url": "https://www.blayneychronicle.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
    "tickers": [],
    "zones": [
-    "yasstribune.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:72f2d60d4edc99a2",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-03T01:30:00+00:00",
-   "title": "Troubled fertility chain hit with data breach",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.theleader.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
-   "tickers": [],
-   "zones": [
-    "theleader.com.au"
+    "blayneychronicle.com.au"
    ]
   },
   {
@@ -1314,7 +1534,23 @@
    ]
   },
   {
-   "id": "gdelt:e73e5b6d94e57039",
+   "id": "gdelt:1e651481b72c93d8",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-03T01:30:00+00:00",
+   "title": "Troubled fertility chain hit with data breach",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "",
+   "url": "https://www.newcastleherald.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
+   "tickers": [],
+   "zones": [
+    "newcastleherald.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:72f2d60d4edc99a2",
    "source": "gdelt",
    "kind": "news-cyber",
    "ts": "2026-12-03T01:30:00+00:00",
@@ -1323,10 +1559,26 @@
    "lat": null,
    "lon": null,
    "region": "Australia",
-   "url": "https://www.blayneychronicle.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
+   "url": "https://www.theleader.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
    "tickers": [],
    "zones": [
-    "blayneychronicle.com.au"
+    "theleader.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:bfa4ea6e655ed8e6",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-03T01:30:00+00:00",
+   "title": "Troubled fertility chain hit with data breach",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.yasstribune.com.au/story/9402575/troubled-fertility-chain-hit-with-data-breach/",
+   "tickers": [],
+   "zones": [
+    "yasstribune.com.au"
    ]
   },
   {
@@ -1374,21 +1626,19 @@
    "zones": []
   },
   {
-   "id": "gdelt:8971d11d64d43816",
+   "id": "gdelt:e6d5b28cb058a9c9",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-02T06:30:00+00:00",
-   "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes : source",
+   "title": "  Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Singapore",
-   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source",
-   "tickers": [
-    "NVDA"
-   ],
+   "region": "India",
+   "url": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
+   "tickers": [],
    "zones": [
-    "businesstimes.com.sg"
+    "timesofindia.indiatimes.com"
    ]
   },
   {
@@ -1408,19 +1658,37 @@
    ]
   },
   {
-   "id": "gdelt:e6d5b28cb058a9c9",
+   "id": "gdelt:8971d11d64d43816",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-02T06:30:00+00:00",
-   "title": "  Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
+   "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes : source",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "India",
-   "url": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
+   "region": "Singapore",
+   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "businesstimes.com.sg"
+   ]
+  },
+  {
+   "id": "gdelt:d54abe2db8426c9e",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-02T04:30:00+00:00",
+   "title": "LAA projects compensation costs of up to \u00a3180m after cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.publictechnology.net/2026/12/02/public-order-justice-and-rights/laa-projects-compensation-costs-of-up-to-180m-after-cyberattack/",
    "tickers": [],
    "zones": [
-    "timesofindia.indiatimes.com"
+    "publictechnology.net"
    ]
   },
   {
@@ -1440,19 +1708,19 @@
    ]
   },
   {
-   "id": "gdelt:d54abe2db8426c9e",
+   "id": "gdelt:ea15e10680cf93df",
    "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-02T04:30:00+00:00",
-   "title": "LAA projects compensation costs of up to \u00a3180m after cyberattack",
+   "kind": "news-trade",
+   "ts": "2026-12-02T03:30:00+00:00",
+   "title": "Jensen Huang Faces Questions on Espionage , Chip Leaks Ahead of Hearings",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.publictechnology.net/2026/12/02/public-order-justice-and-rights/laa-projects-compensation-costs-of-up-to-180m-after-cyberattack/",
+   "region": "United States",
+   "url": "https://econotimes.com/Jensen-Huang-Faces-Questions-on-Espionage-Chip-Leaks-Ahead-of-Hearings-1782422",
    "tickers": [],
    "zones": [
-    "publictechnology.net"
+    "econotimes.com"
    ]
   },
   {
@@ -1487,22 +1755,6 @@
    "tickers": [
     "NVDA"
    ],
-   "zones": [
-    "econotimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:ea15e10680cf93df",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-02T03:30:00+00:00",
-   "title": "Jensen Huang Faces Questions on Espionage , Chip Leaks Ahead of Hearings",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://econotimes.com/Jensen-Huang-Faces-Questions-on-Espionage-Chip-Leaks-Ahead-of-Hearings-1782422",
-   "tickers": [],
    "zones": [
     "econotimes.com"
    ]
@@ -1572,22 +1824,6 @@
    ]
   },
   {
-   "id": "gdelt:4b7e04ed4ffa9f8f",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-02T02:15:00+00:00",
-   "title": "Seaspan buys Hamilton - based Ontario Shipyards , says  no change to  existing skilled workforce  ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.cbc.ca/news/canada/hamilton/seaspan-ontario-shipyards-st-catharines-ontario-9.7443570",
-   "tickers": [],
-   "zones": [
-    "cbc.ca"
-   ]
-  },
-  {
    "id": "gdelt:d10a0e6cee1dbada",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1601,6 +1837,22 @@
    "tickers": [],
    "zones": [
     "kcbd.com"
+   ]
+  },
+  {
+   "id": "gdelt:4b7e04ed4ffa9f8f",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-02T02:15:00+00:00",
+   "title": "Seaspan buys Hamilton - based Ontario Shipyards , says  no change to  existing skilled workforce  ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://www.cbc.ca/news/canada/hamilton/seaspan-ontario-shipyards-st-catharines-ontario-9.7443570",
+   "tickers": [],
+   "zones": [
+    "cbc.ca"
    ]
   },
   {
@@ -1636,11 +1888,11 @@
    ]
   },
   {
-   "id": "ofsi:RUS3822",
+   "id": "ofsi:RUS3827",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates BUREAU 1440 LIMITED LIABILITY COMPANY (Entity, The Russia)",
+   "title": "UK designates LIMITED LIABILITY COMPANY ENTERPRISE ELTEX (Entity, The Russia)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1664,151 +1916,11 @@
    "zones": []
   },
   {
-   "id": "ofsi:RUS3827",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates LIMITED LIABILITY COMPANY ENTERPRISE ELTEX (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3826",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates JOINT STOCK COMPANY \"VREMYA-CH\" (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3825",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates JOINT STOCK COMPANY FAB RASSVET (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3824",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3823",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates LIMITED LIABILITY COMPANY 5S GROUP (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3814",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3821",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3816",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates JOINT STOCK COMPANY URALREDMET (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3813",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "ofsi:RUS3820",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-12-02T00:00:00+00:00",
    "title": "UK designates MAUNDER MASCHINEN LIMITED LIABILITY COMPANY (Entity, The Russia)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "The Russia",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofsi:RUS3815",
-   "source": "ofsi",
-   "kind": "sanction",
-   "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates FILCHENKOV (Individual, The Russia)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1832,11 +1944,53 @@
    "zones": []
   },
   {
-   "id": "ofsi:RUS3817",
+   "id": "ofsi:RUS3813",
    "source": "ofsi",
    "kind": "sanction",
    "ts": "2026-12-02T00:00:00+00:00",
-   "title": "UK designates JOINT STOCK COMPANY GEOFIZIKA COSMOS (Entity, The Russia)",
+   "title": "UK designates LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3814",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3815",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates FILCHENKOV (Individual, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3816",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates JOINT STOCK COMPANY URALREDMET (Entity, The Russia)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1865,6 +2019,104 @@
    "kind": "sanction",
    "ts": "2026-12-02T00:00:00+00:00",
    "title": "UK designates LIMITED LIABILITY COMPANY ERSTVAK (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3817",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates JOINT STOCK COMPANY GEOFIZIKA COSMOS (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3821",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3822",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates BUREAU 1440 LIMITED LIABILITY COMPANY (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3823",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates LIMITED LIABILITY COMPANY 5S GROUP (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3824",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3825",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates JOINT STOCK COMPANY FAB RASSVET (Entity, The Russia)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "The Russia",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofsi:RUS3826",
+   "source": "ofsi",
+   "kind": "sanction",
+   "ts": "2026-12-02T00:00:00+00:00",
+   "title": "UK designates JOINT STOCK COMPANY \"VREMYA-CH\" (Entity, The Russia)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1972,22 +2224,6 @@
    ]
   },
   {
-   "id": "gdelt:3c3d55566c26a7fe",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-01T11:30:00+00:00",
-   "title": "Wider Europe Briefing : Why Expectations Are Low For NATO And OSCE Talks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Russia",
-   "url": "https://www.rferl.org/a/nato-osce-ministerial-meetings-brussels-lugano/33909090.html",
-   "tickers": [],
-   "zones": [
-    "rferl.org"
-   ]
-  },
-  {
    "id": "gdelt:d2632884f93c2533",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -2001,6 +2237,22 @@
    "tickers": [],
    "zones": [
     "koreatimes.co.kr"
+   ]
+  },
+  {
+   "id": "gdelt:84ac3ec68f3c1c65",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-01T11:30:00+00:00",
+   "title": "Kim Jong Un meets Xi Jinping in Beijing as nuclear talks , Trump message , and anti - Western alliance take center stage",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Greece",
+   "url": "https://www.bankingnews.gr/diethni/articles/914273/kim-jong-un-meets-xi-jinping-in-beijing-as-nuclear-talks-trump-message-and-anti-western-alliance-take-center-stage",
+   "tickers": [],
+   "zones": [
+    "bankingnews.gr"
    ]
   },
   {
@@ -2020,19 +2272,19 @@
    ]
   },
   {
-   "id": "gdelt:84ac3ec68f3c1c65",
+   "id": "gdelt:3c3d55566c26a7fe",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-01T11:30:00+00:00",
-   "title": "Kim Jong Un meets Xi Jinping in Beijing as nuclear talks , Trump message , and anti - Western alliance take center stage",
+   "title": "Wider Europe Briefing : Why Expectations Are Low For NATO And OSCE Talks",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Greece",
-   "url": "https://www.bankingnews.gr/diethni/articles/914273/kim-jong-un-meets-xi-jinping-in-beijing-as-nuclear-talks-trump-message-and-anti-western-alliance-take-center-stage",
+   "region": "Russia",
+   "url": "https://www.rferl.org/a/nato-osce-ministerial-meetings-brussels-lugano/33909090.html",
    "tickers": [],
    "zones": [
-    "bankingnews.gr"
+    "rferl.org"
    ]
   },
   {
@@ -2121,35 +2373,19 @@
    ]
   },
   {
-   "id": "gdelt:09b84bba5581942c",
+   "id": "gdelt:c5ddf045c2780d4e",
    "source": "gdelt",
-   "kind": "news-sanctions",
+   "kind": "news-trade",
    "ts": "2026-12-01T04:30:00+00:00",
-   "title": "BCSC imposes millions in penalties and market restrictions for pump - and - dump scheme",
+   "title": "Why toy prices are rising at an unusually high rate",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Canada",
-   "url": "https://www.thewhig.com/press-releases/pr-newswire/bcsc-imposes-millions-in-penalties-and-market-restrictions-for-pump-and-dump-scheme/",
+   "region": "United States",
+   "url": "https://www.koco.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
    "tickers": [],
    "zones": [
-    "thewhig.com"
-   ]
-  },
-  {
-   "id": "gdelt:6c1fdda85004d5f7",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-01T04:30:00+00:00",
-   "title": "Duterte led  slaughter of civilian , prosecutors say at ICC trial opening",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Philippines",
-   "url": "https://interaksyon.philstar.com/politics-issues/2026/12/01/322764/duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening/",
-   "tickers": [],
-   "zones": [
-    "interaksyon.philstar.com"
+    "koco.com"
    ]
   },
   {
@@ -2166,6 +2402,38 @@
    "tickers": [],
    "zones": [
     "trinidadexpress.com"
+   ]
+  },
+  {
+   "id": "gdelt:7573192b164f9e3b",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-01T04:30:00+00:00",
+   "title": "Trump Admin Warns US Businesses of Growing Risks in China",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.theepochtimes.com/china/trump-admin-warns-us-businesses-of-growing-risks-in-china-over-new-decrees-6131261",
+   "tickers": [],
+   "zones": [
+    "theepochtimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:6c1fdda85004d5f7",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-01T04:30:00+00:00",
+   "title": "Duterte led  slaughter of civilian , prosecutors say at ICC trial opening",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Philippines",
+   "url": "https://interaksyon.philstar.com/politics-issues/2026/12/01/322764/duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening/",
+   "tickers": [],
+   "zones": [
+    "interaksyon.philstar.com"
    ]
   },
   {
@@ -2201,19 +2469,19 @@
    ]
   },
   {
-   "id": "gdelt:c5ddf045c2780d4e",
+   "id": "gdelt:09b84bba5581942c",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-sanctions",
    "ts": "2026-12-01T04:30:00+00:00",
-   "title": "Why toy prices are rising at an unusually high rate",
+   "title": "BCSC imposes millions in penalties and market restrictions for pump - and - dump scheme",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.koco.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
+   "region": "Canada",
+   "url": "https://www.thewhig.com/press-releases/pr-newswire/bcsc-imposes-millions-in-penalties-and-market-restrictions-for-pump-and-dump-scheme/",
    "tickers": [],
    "zones": [
-    "koco.com"
+    "thewhig.com"
    ]
   },
   {
@@ -2265,22 +2533,6 @@
    ]
   },
   {
-   "id": "gdelt:7573192b164f9e3b",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-01T04:30:00+00:00",
-   "title": "Trump Admin Warns US Businesses of Growing Risks in China",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.theepochtimes.com/china/trump-admin-warns-us-businesses-of-growing-risks-in-china-over-new-decrees-6131261",
-   "tickers": [],
-   "zones": [
-    "theepochtimes.com"
-   ]
-  },
-  {
    "id": "gdelt:d58797bb7530f8fc",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -2329,24 +2581,6 @@
    ]
   },
   {
-   "id": "gdelt:2ecef7684aba3b3a",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-30T22:30:00+00:00",
-   "title": "IZIPAY Crypto Card Review : Everyday Spending With Apple Pay",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.openpr.com/news/4703779/izipay-crypto-card-review-everyday-spending-with-apple-pay",
-   "tickers": [
-    "AAPL"
-   ],
-   "zones": [
-    "openpr.com"
-   ]
-  },
-  {
    "id": "gdelt:c6324a2916127d7a",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2379,19 +2613,21 @@
    ]
   },
   {
-   "id": "gdelt:a9dcd9a33516af92",
+   "id": "gdelt:2ecef7684aba3b3a",
    "source": "gdelt",
    "kind": "news-sanctions",
-   "ts": "2026-11-30T21:45:00+00:00",
-   "title": "How Turkey Rapidly Built Its Domestic Defence Industry , And What Bangladesh Can Learn - OpEd",
+   "ts": "2026-11-30T22:30:00+00:00",
+   "title": "IZIPAY Crypto Card Review : Everyday Spending With Apple Pay",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.eurasiareview.com/30112026-how-turkey-rapidly-built-its-domestic-defence-industry-and-what-bangladesh-can-learn-oped/",
-   "tickers": [],
+   "url": "https://www.openpr.com/news/4703779/izipay-crypto-card-review-everyday-spending-with-apple-pay",
+   "tickers": [
+    "AAPL"
+   ],
    "zones": [
-    "eurasiareview.com"
+    "openpr.com"
    ]
   },
   {
@@ -2411,19 +2647,19 @@
    ]
   },
   {
-   "id": "gdelt:a0957182c9703fa4",
+   "id": "gdelt:a9dcd9a33516af92",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-sanctions",
    "ts": "2026-11-30T21:45:00+00:00",
-   "title": "College Board says AI tools may have been used in cyberattack",
+   "title": "How Turkey Rapidly Built Its Domestic Defence Industry , And What Bangladesh Can Learn - OpEd",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.fox10tv.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+   "url": "https://www.eurasiareview.com/30112026-how-turkey-rapidly-built-its-domestic-defence-industry-and-what-bangladesh-can-learn-oped/",
    "tickers": [],
    "zones": [
-    "fox10tv.com"
+    "eurasiareview.com"
    ]
   },
   {
@@ -2456,6 +2692,22 @@
    "tickers": [],
    "zones": [
     "katu.com"
+   ]
+  },
+  {
+   "id": "gdelt:a0957182c9703fa4",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-30T21:45:00+00:00",
+   "title": "College Board says AI tools may have been used in cyberattack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.fox10tv.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+   "tickers": [],
+   "zones": [
+    "fox10tv.com"
    ]
   },
   {
@@ -2523,6 +2775,56 @@
    ]
   },
   {
+   "id": "gdelt:d44e3972578dc838",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-30T05:15:00+00:00",
+   "title": "US Treasury Secretary Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
+   "tickers": [],
+   "zones": [
+    "economictimes.indiatimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:ffd4113249e7838e",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-11-30T05:15:00+00:00",
+   "title": "Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://news.webindia123.com/news/Articles/World/20261130/4526235.html",
+   "tickers": [],
+   "zones": [
+    "news.webindia123.com"
+   ]
+  },
+  {
+   "id": "gdelt:f1ad643ba85e26ba",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-11-30T05:15:00+00:00",
+   "title": "Trump says Nvidia CEO Jensen Huang to launch 2 new chips that will make advanced Blackwell obsolete , 2 days after Chinese data centre was found using the banned chips",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://economictimes.indiatimes.com/news/new-updates/trump-says-nvidia-ceo-jensen-huang-to-launch-2-new-chips-that-will-make-advanced-blackwell-obsolete-2-days-after-chinese-data-centre-was-found-using-the-banned-chips/articleshow/136281184.cms",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "economictimes.indiatimes.com"
+   ]
+  },
+  {
    "id": "gdelt:7767e5dc17a36b35",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -2555,53 +2857,19 @@
    ]
   },
   {
-   "id": "gdelt:ffd4113249e7838e",
+   "id": "gdelt:f39fcfd88c871902",
    "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-30T05:15:00+00:00",
-   "title": "Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
+   "kind": "news-cyber",
+   "ts": "2026-11-30T04:45:00+00:00",
+   "title": "How to protect yourself : Eskenazi Health data breach affects more than 17 , 000 patients",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "India",
-   "url": "https://news.webindia123.com/news/Articles/World/20261130/4526235.html",
+   "region": "United States",
+   "url": "https://www.wishtv.com/news/local-news/how-to-protect-yourself-eskenazi-health-data-breach-affects-more-than-17000-patients/",
    "tickers": [],
    "zones": [
-    "news.webindia123.com"
-   ]
-  },
-  {
-   "id": "gdelt:d44e3972578dc838",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-30T05:15:00+00:00",
-   "title": "US Treasury Secretary Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
-   "tickers": [],
-   "zones": [
-    "economictimes.indiatimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:f1ad643ba85e26ba",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-11-30T05:15:00+00:00",
-   "title": "Trump says Nvidia CEO Jensen Huang to launch 2 new chips that will make advanced Blackwell obsolete , 2 days after Chinese data centre was found using the banned chips",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/news/new-updates/trump-says-nvidia-ceo-jensen-huang-to-launch-2-new-chips-that-will-make-advanced-blackwell-obsolete-2-days-after-chinese-data-centre-was-found-using-the-banned-chips/articleshow/136281184.cms",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "economictimes.indiatimes.com"
+    "wishtv.com"
    ]
   },
   {
@@ -2621,19 +2889,19 @@
    ]
   },
   {
-   "id": "gdelt:f39fcfd88c871902",
+   "id": "gdelt:0f3e912acac60167",
    "source": "gdelt",
    "kind": "news-cyber",
-   "ts": "2026-11-30T04:45:00+00:00",
-   "title": "How to protect yourself : Eskenazi Health data breach affects more than 17 , 000 patients",
+   "ts": "2026-11-30T04:30:00+00:00",
+   "title": "7 Days On , No Data Findings Turnitin Cyberattack",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.wishtv.com/news/local-news/how-to-protect-yourself-eskenazi-health-data-breach-affects-more-than-17000-patients/",
+   "region": "Lebanon",
+   "url": "https://cedarnews.net/newstasks/1214422/7-days-no-data-findings-turnitin-cyberattack/",
    "tickers": [],
    "zones": [
-    "wishtv.com"
+    "cedarnews.net"
    ]
   },
   {
@@ -2650,22 +2918,6 @@
    "tickers": [],
    "zones": [
     "abc30.com"
-   ]
-  },
-  {
-   "id": "gdelt:0f3e912acac60167",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-30T04:30:00+00:00",
-   "title": "7 Days On , No Data Findings Turnitin Cyberattack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Lebanon",
-   "url": "https://cedarnews.net/newstasks/1214422/7-days-no-data-findings-turnitin-cyberattack/",
-   "tickers": [],
-   "zones": [
-    "cedarnews.net"
    ]
   },
   {
@@ -2743,6 +2995,24 @@
    "zones": []
   },
   {
+   "id": "gdelt:2dcc8c080b98fe25",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-11-30T02:45:00+00:00",
+   "title": "Trump backs Nvidia chief , vows to protect US chips",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.siasat.com/trump-backs-nvidia-chief-vows-to-protect-us-chips-3589936/",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "siasat.com"
+   ]
+  },
+  {
    "id": "gdelt:f279186d2fb8a942",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2774,24 +3044,6 @@
    "tickers": [],
    "zones": [
     "eurasiareview.com"
-   ]
-  },
-  {
-   "id": "gdelt:2dcc8c080b98fe25",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-11-30T02:45:00+00:00",
-   "title": "Trump backs Nvidia chief , vows to protect US chips",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.siasat.com/trump-backs-nvidia-chief-vows-to-protect-us-chips-3589936/",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "siasat.com"
    ]
   },
   {
@@ -2895,22 +3147,6 @@
    ]
   },
   {
-   "id": "gdelt:79b795b20abde6a1",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-30T00:45:00+00:00",
-   "title": "Binance steps up hunt for child abuse payments with united kingdom watchdog",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Malaysia",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/binance-steps-up-hunt-for-child-abuse-payments-with-uk-watchdog",
-   "tickers": [],
-   "zones": [
-    "thestar.com.my"
-   ]
-  },
-  {
    "id": "gdelt:4c290c2a60940e69",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -2924,6 +3160,22 @@
    "tickers": [],
    "zones": [
     "kenya-today.com"
+   ]
+  },
+  {
+   "id": "gdelt:79b795b20abde6a1",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-30T00:45:00+00:00",
+   "title": "Binance steps up hunt for child abuse payments with united kingdom watchdog",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Malaysia",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/binance-steps-up-hunt-for-child-abuse-payments-with-uk-watchdog",
+   "tickers": [],
+   "zones": [
+    "thestar.com.my"
    ]
   },
   {
@@ -2943,19 +3195,19 @@
    ]
   },
   {
-   "id": "gdelt:0fe5e13572b74876",
+   "id": "gdelt:fc24f079dda8be2a",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-11-29T21:15:00+00:00",
-   "title": "Khanna Says He Will Press Huang On AI Chips",
+   "title": "Khanna Says He Will Press Huang On AI Chips | Talk Radio 105 . 9",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://wjdx.iheart.com/content/2026-11-29-khanna-says-he-will-press-huang-on-ai-chips/",
+   "url": "https://knrs.iheart.com/content/2026-11-29-khanna-says-he-will-press-huang-on-ai-chips/",
    "tickers": [],
    "zones": [
-    "wjdx.iheart.com"
+    "knrs.iheart.com"
    ]
   },
   {
@@ -2975,22 +3227,6 @@
    ]
   },
   {
-   "id": "gdelt:fc24f079dda8be2a",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-11-29T21:15:00+00:00",
-   "title": "Khanna Says He Will Press Huang On AI Chips | Talk Radio 105 . 9",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://knrs.iheart.com/content/2026-11-29-khanna-says-he-will-press-huang-on-ai-chips/",
-   "tickers": [],
-   "zones": [
-    "knrs.iheart.com"
-   ]
-  },
-  {
    "id": "gdelt:49c7d222c7ea9928",
    "source": "gdelt",
    "kind": "news-trade",
@@ -3004,6 +3240,22 @@
    "tickers": [],
    "zones": [
     "570wkbn.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:0fe5e13572b74876",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-11-29T21:15:00+00:00",
+   "title": "Khanna Says He Will Press Huang On AI Chips",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wjdx.iheart.com/content/2026-11-29-khanna-says-he-will-press-huang-on-ai-chips/",
+   "tickers": [],
+   "zones": [
+    "wjdx.iheart.com"
    ]
   },
   {
@@ -3039,22 +3291,6 @@
    ]
   },
   {
-   "id": "gdelt:73fefebade0bd1c1",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-29T14:45:00+00:00",
-   "title": "UK hit by cyberattack -- welfare systems pulled offline",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://nypost.com/2026/11/29/world-news/uk-hit-by-cyberattack-welfare-systems-pulled-offline/",
-   "tickers": [],
-   "zones": [
-    "nypost.com"
-   ]
-  },
-  {
    "id": "gdelt:050c6789944f60a0",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3071,6 +3307,22 @@
    ]
   },
   {
+   "id": "gdelt:73fefebade0bd1c1",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T14:45:00+00:00",
+   "title": "UK hit by cyberattack -- welfare systems pulled offline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://nypost.com/2026/11/29/world-news/uk-hit-by-cyberattack-welfare-systems-pulled-offline/",
+   "tickers": [],
+   "zones": [
+    "nypost.com"
+   ]
+  },
+  {
    "id": "gdelt:455220223374a0be",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -3084,6 +3336,22 @@
    "tickers": [],
    "zones": [
     "dailysabah.com"
+   ]
+  },
+  {
+   "id": "gdelt:97767eefa4557f8a",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-11-29T10:15:00+00:00",
+   "title": "UK pensions dept says cyberattack hit services",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://tribune.com.pk/story/2642912/uk-pensions-dept-says-cyberattack-hit-services",
+   "tickers": [],
+   "zones": [
+    "tribune.com.pk"
    ]
   },
   {
@@ -3116,166 +3384,6 @@
    "tickers": [],
    "zones": [
     "moneycontrol.com"
-   ]
-  },
-  {
-   "id": "gdelt:97767eefa4557f8a",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-29T10:15:00+00:00",
-   "title": "UK pensions dept says cyberattack hit services",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Pakistan",
-   "url": "https://tribune.com.pk/story/2642912/uk-pensions-dept-says-cyberattack-hit-services",
-   "tickers": [],
-   "zones": [
-    "tribune.com.pk"
-   ]
-  },
-  {
-   "id": "gdelt:0c3711cd4371fb80",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-29T07:15:00+00:00",
-   "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
-   "tickers": [],
-   "zones": [
-    "thehindubusinessline.com"
-   ]
-  },
-  {
-   "id": "gdelt:7e79cd4c1d8ea40b",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-29T07:15:00+00:00",
-   "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Pakistan",
-   "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-   "tickers": [],
-   "zones": [
-    "arynews.tv"
-   ]
-  },
-  {
-   "id": "gdelt:ab05a47b99f5e7e4",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-29T06:30:00+00:00",
-   "title": "India Russian oil imports slide as Middle East\u00a0 supplies recover , refiners diversify crude sourcing",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-   "tickers": [],
-   "zones": [
-    "dailyexcelsior.com"
-   ]
-  },
-  {
-   "id": "gdelt:1fbd72ee915d3726",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-29T06:30:00+00:00",
-   "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Singapore",
-   "url": "https://www.asiaone.com/digital/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
-   "tickers": [],
-   "zones": [
-    "asiaone.com"
-   ]
-  },
-  {
-   "id": "gdelt:d126a56f19f0f968",
-   "source": "gdelt",
-   "kind": "news-supply",
-   "ts": "2026-11-29T05:45:00+00:00",
-   "title": "Four dead in house fire in Delhi Vishwas Nagar",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.orissapost.com/four-dead-in-house-fire-in-delhis-vishwas-nagar/",
-   "tickers": [],
-   "zones": [
-    "orissapost.com"
-   ]
-  },
-  {
-   "id": "gdelt:1ef24756367fd31f",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-29T05:45:00+00:00",
-   "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Singapore",
-   "url": "https://www.asiaone.com:443/digital/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
-   "tickers": [],
-   "zones": [
-    "asiaone.com"
-   ]
-  },
-  {
-   "id": "gdelt:ab61dc3b9f567858",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-29T05:45:00+00:00",
-   "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
-   "tickers": [],
-   "zones": [
-    "business-standard.com"
-   ]
-  },
-  {
-   "id": "gdelt:850583c7f1f08a18",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-11-29T04:15:00+00:00",
-   "title": "International Business : Iran currency plunges to record low",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
-   "tickers": [],
-   "zones": [
-    "gdnonline.com"
-   ]
-  },
-  {
-   "id": "gdelt:df6a610fab0bf733",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-11-29T04:15:00+00:00",
-   "title": "World News : Cyberattack hits British pensions department",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.gdnonline.com:443/Details/1414275/Cyberattack-hits-British-pensions-department",
-   "tickers": [],
-   "zones": [
-    "gdnonline.com"
    ]
   }
  ]
