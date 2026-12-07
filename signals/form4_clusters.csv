@@ -8,5 +8,6 @@ issuer_cik,window_start,signal_date,ticker,issuer,n_insiders,total_value,insider
 0001425287,2026-11-25,2026-11-27,WKHS,Workhorse Group Inc.,2,159904.23,Savoie Paul Timothy (Director); MAGNESS GARY D (10% owner),2.05,22403599,3.35,,,,,2026-12-01
 0001530804,2026-11-24,2026-12-01,TROX,Tronox Holdings plc,2,158592.96,"Romano John D (CEO and Director, Director); Engle Jeffrey A. (SVP, Chief Commercial Officer)",2.24,357738443,2.37,,,,,2026-12-02
 0001309402,2026-12-02,2026-12-02,GPRE,Green Plains Inc.,5,346773.22,"GRASSI CARL J. (Director); Havasi Imre (SVP Trading and Commercial Ops); Reis Ann (Chief Financial Officer); Osowski Chris (President and CEO, Director); Anderson James D (Director)",11.87,838253323,12.44,,,,,2026-12-03
-0001791942,2026-12-01,2026-12-01,JBS,JBS N.V.,2,9492210.0,Batista Wesley Mendonca (Director); Batista Joesley Mendonca (Director),12.35,,,,,,,2026-12-04
-0001127371,2026-11-30,2026-12-03,CWBC,Community West Bancshares,3,170561.25,CAGLE DAWN M (EXECUTIVE VICE PRESIDENT); LIVINGSTON SHANNON R (EXECUTIVE VICE PRESIDENT); BARTLEIN ROBERT (Director),23.3,632320200,,,,,,2026-12-04
+0001791942,2026-12-01,2026-12-01,JBS,JBS N.V.,2,9492210.0,Batista Wesley Mendonca (Director); Batista Joesley Mendonca (Director),12.35,,12.95,,,,,2026-12-04
+0001127371,2026-11-30,2026-12-03,CWBC,Community West Bancshares,3,170561.25,CAGLE DAWN M (EXECUTIVE VICE PRESIDENT); LIVINGSTON SHANNON R (EXECUTIVE VICE PRESIDENT); BARTLEIN ROBERT (Director),23.3,632320200,23.0,,,,,2026-12-04
+0001798562,2026-11-24,2026-12-04,TMC,TMC the metals Co Inc.,2,920475.0,"Karkar Andrei (Director, 10% owner); Mallon Liam M (Director)",2.3095,1019162775,,,,,,2026-12-07
