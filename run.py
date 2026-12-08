@@ -1,7 +1,7 @@
 """Entry point: python run.py form4|fca|combo|all"""
 import sys
 
-USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | oil-tanks-multi | oil-tanks-global | energy-combo | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study | energy-followup | wacky-fetch | wacky-study | flu-log | wacky-fetch2 | wacky-study2 | wacky-fetch3 | wacky-study3 | wacky-fetch4 | wacky-study4 | wacky-fetch5 | wacky-study5 | wacky-fetch6 | wacky-study6 | wacky-fetch7 | wacky-study7 | latefile-log | wacky-fetch8 | wacky-study8 | wacky-fetch9 | wacky-study9"
+USAGE = "usage: python run.py form4|fca|combo|feed|all | backtest START_YEAR END_YEAR | opportunistic FIRST_YEAR LAST_YEAR | fca-study | pead-study | momentum | frontier | trend | carry [--refresh] | letf [--refresh] | reversal | ml-rank | quality-value | oil-tanks | oil-tanks-multi | oil-tanks-global | energy-combo | satellite-study | risk | dashboard | ufc PATH | jobs | jobs-study | jobs-deep | text-study | call-study | products | combine | jets-watchlist | jets-history START END [SHARD N] | jets-study | jets | events | energy | energy-study | energy-followup | energy-gefs | wacky-fetch | wacky-study | flu-log | wacky-fetch2 | wacky-study2 | wacky-fetch3 | wacky-study3 | wacky-fetch4 | wacky-study4 | wacky-fetch5 | wacky-study5 | wacky-fetch6 | wacky-study6 | wacky-fetch7 | wacky-study7 | latefile-log | wacky-fetch8 | wacky-study8 | wacky-fetch9 | wacky-study9"
 
 
 def study_runner(what: str, argv: list[str]):
@@ -129,6 +129,9 @@ def study_runner(what: str, argv: list[str]):
     if what == "energy-followup":
         from edge.energy import followup
         return followup.main
+    if what == "energy-gefs":
+        from edge.energy import gefs_study
+        return gefs_study.main
     if what == "energy":
         from edge.energy import daily
         return daily.main
