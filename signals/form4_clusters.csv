@@ -6,13 +6,14 @@ issuer_cik,window_start,signal_date,ticker,issuer,n_insiders,total_value,insider
 0001436425,2026-11-20,2026-11-23,HBCP,"HOME BANCORP, INC.",2,345638.35,Hill Darren M (Chief Risk Officer); RADER CHRIS P (Director),61.25,476471222,61.45,-0.0456,,0.0073,,2026-11-26
 0001859392,2026-11-25,2026-11-25,GLXY,Galaxy Digital Inc.,2,1223971.52,"Novogratz Michael (Chief Executive Officer, Director, 10% owner); Paquette Anthony (Chief Financial Officer)",10.738,,11.69,-0.1138,,0.0073,,2026-11-26
 0001425287,2026-11-25,2026-11-27,WKHS,Workhorse Group Inc.,2,159904.23,Savoie Paul Timothy (Director); MAGNESS GARY D (10% owner),2.05,22403599,3.35,-0.2149,,-0.0164,,2026-12-01
-0001530804,2026-11-24,2026-12-01,TROX,Tronox Holdings plc,2,158592.96,"Romano John D (CEO and Director, Director); Engle Jeffrey A. (SVP, Chief Commercial Officer)",2.24,357738443,2.37,,,,,2026-12-02
+0001530804,2026-11-24,2026-12-01,TROX,Tronox Holdings plc,2,158592.96,"Romano John D (CEO and Director, Director); Engle Jeffrey A. (SVP, Chief Commercial Officer)",2.24,357738443,2.37,-0.1983,,-0.0455,,2026-12-02
 0001309402,2026-12-02,2026-12-02,GPRE,Green Plains Inc.,5,346773.22,"GRASSI CARL J. (Director); Havasi Imre (SVP Trading and Commercial Ops); Reis Ann (Chief Financial Officer); Osowski Chris (President and CEO, Director); Anderson James D (Director)",11.87,838253323,12.44,,,,,2026-12-03
 0001791942,2026-12-01,2026-12-01,JBS,JBS N.V.,2,9492210.0,Batista Wesley Mendonca (Director); Batista Joesley Mendonca (Director),12.35,,12.95,,,,,2026-12-04
 0001127371,2026-11-30,2026-12-03,CWBC,Community West Bancshares,3,170561.25,CAGLE DAWN M (EXECUTIVE VICE PRESIDENT); LIVINGSTON SHANNON R (EXECUTIVE VICE PRESIDENT); BARTLEIN ROBERT (Director),23.3,632320200,23.0,,,,,2026-12-04
 0001798562,2026-11-24,2026-12-04,TMC,TMC the metals Co Inc.,2,920475.0,"Karkar Andrei (Director, 10% owner); Mallon Liam M (Director)",2.3095,1019162775,2.24,,,,,2026-12-07
 0000040417,2026-12-01,2026-12-07,GAM,GENERAL AMERICAN INVESTORS CO INC,2,436500.0,DAVIDSON SPENCER (Other); Stark Eugene S (VP Administration),21.65,,55.07,,,,,2026-12-08
-0002048951,2026-11-24,2026-12-04,TMS,Teamshares Inc,2,149338.73,Moore Evan Charles (Director); Shiiba Kevin Rikio (Chief Technology Officer),4.23,306668498,,,,,,2026-12-09
+0002048951,2026-11-24,2026-12-04,TMS,Teamshares Inc,2,149338.73,Moore Evan Charles (Director); Shiiba Kevin Rikio (Chief Technology Officer),4.23,306668498,3.48,,,,,2026-12-09
 0001318484,2026-12-04,2026-12-04,CTRN,Citi Trends Inc,2,222939.1,Heath David A (Director); Faw Benjamin Taylor (Director),37.0,308499895,,,,,,2026-12-10
 0001384195,2026-12-07,2026-12-09,REI,"RING ENERGY, INC.",2,252482.97,"Petrelli Anthony Benedict (Director); Johl Sundip Singh (EVP, Chief Financial Officer)",1.0053,261920467,,,,,,2026-12-10
 0001979414,2026-12-04,2026-12-07,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",2,121428.37,"Heshmatpour Amir F (CEO, President, Director, 10% owner); CHEN THOMAS C (CMO, Director, 10% owner)",2.47,71260952,,,,,,2026-12-10
+0001838406,2026-12-09,2026-12-09,BKV,BKV Corp,2,1083323.36,"Kalnin Christopher P (Chief Executive Officer, Director); MILLER CHARLES C III (Director)",11.6443,1257487799,,,,,,2026-12-11
