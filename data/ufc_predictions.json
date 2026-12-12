@@ -2,520 +2,317 @@
  "schema": 1,
  "public": true,
  "source": "ufcmodel (ArmaanF-dot/MMA-betting)",
- "generated_at": "2026-11-26T02:36:55+00:00",
- "model_as_of": "2026-11-26T02:35",
+ "generated_at": "2026-12-12T22:15:44+00:00",
+ "model_as_of": "2026-12-12T22:15",
  "events": [
   {
-   "name": "UFC SAUDI ARABIA",
+   "name": "UFC 335",
    "dates": [
-    "2026-12-05"
+    "2026-12-12",
+    "2026-12-13"
    ],
-   "days_to_go": 9,
-   "n_fights": 14,
-   "last_data": "2026-11-21",
+   "days_to_go": 0,
+   "n_fights": 13,
+   "last_data": "2026-12-05",
    "fights": [
     {
-     "a": "Israel Adesanya",
-     "b": "Shara Magomedov",
-     "weight_class": "Middleweight",
+     "a": "Jared Gordon",
+     "b": "King Green",
+     "weight_class": "Lightweight",
      "rounds": 5,
-     "p_a": 0.5069,
-     "p_elo_a": 0.5415,
-     "p_distance": 0.4298,
-     "pick": "Israel Adesanya",
-     "pick_side": "A",
-     "confidence": 0.5069,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "strength of schedule",
-       10.4
-      ],
-      [
-       "best win (opponent rating)",
-       4.7
-      ],
-      [
-       "fights vs top opponents",
-       -4.7
-      ]
-     ],
-     "flags": [],
-     "thin_data": false
-    },
-    {
-     "a": "Ian Machado Garry",
-     "b": "Yaroslav Amosov",
-     "weight_class": "Welterweight",
-     "rounds": 3,
-     "p_a": 0.6578,
-     "p_elo_a": 0.7127,
-     "p_distance": 0.5045,
-     "pick": "Ian Machado Garry",
-     "pick_side": "A",
-     "confidence": 0.6578,
+     "p_a": 0.3541,
+     "p_elo_a": 0.3552,
+     "p_distance": 0.2655,
+     "pick": "King Green",
+     "pick_side": "B",
+     "confidence": 0.6459,
      "confidence_label": "Moderate",
      "tier": null,
      "drivers": [
       [
-       "adjusted takedowns per 15 min",
-       -6.5
-      ],
-      [
-       "average fight length",
-       4.6
-      ],
-      [
-       "decision win rate",
-       -3.9
-      ]
-     ],
-     "flags": [
-      "Yaroslav Amosov: only 2 bout(s) in the data"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Mario Pinto",
-     "b": "Serghei Spivac",
-     "weight_class": "Heavyweight",
-     "rounds": 3,
-     "p_a": 0.7101,
-     "p_elo_a": 0.555,
-     "p_distance": 0.53,
-     "pick": "Mario Pinto",
-     "pick_side": "A",
-     "confidence": 0.7101,
-     "confidence_label": "Good",
-     "tier": "70-80",
-     "drivers": [
-      [
-       "striking accuracy (opponent-adjusted)",
-       5.2
-      ],
-      [
-       "takedown defence (opponent-adjusted)",
-       4.4
-      ],
-      [
-       "strength of schedule",
-       -3.2
-      ]
-     ],
-     "flags": [],
-     "thin_data": false
-    },
-    {
-     "a": "Islam Dulatov",
-     "b": "Levan Chokheli",
-     "weight_class": "Welterweight",
-     "rounds": 3,
-     "p_a": 0.5565,
-     "p_elo_a": 0.5013,
-     "p_distance": 0.4338,
-     "pick": "Islam Dulatov",
-     "pick_side": "A",
-     "confidence": 0.5565,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "reach",
-       1.8
-      ],
-      [
-       "takedown defence (opponent-adjusted)",
-       1.6
-      ],
-      [
-       "head damage taken",
-       -1.3
-      ]
-     ],
-     "flags": [
-      "Islam Dulatov: only 1 bout(s) in the data",
-      "Levan Chokheli: only 1 bout(s) in the data"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Akbar Abdullaev",
-     "b": "Mairon Santos",
-     "weight_class": "Featherweight",
-     "rounds": 3,
-     "p_a": 0.2622,
-     "p_elo_a": 0.3232,
-     "p_distance": 0.535,
-     "pick": "Mairon Santos",
-     "pick_side": "B",
-     "confidence": 0.7378,
-     "confidence_label": "Good",
-     "tier": "70-80",
-     "drivers": [
-      [
-       "debut status",
-       -3.9
-      ],
-      [
-       "best win (opponent rating)",
-       -3.0
-      ],
-      [
-       "Elo2 rating",
-       -3.0
-      ]
-     ],
-     "flags": [
-      "Akbar Abdullaev: not in the data (treated as a debutant)",
-      "Akbar Abdullaev: age unknown"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Ion Cutelaba",
-     "b": "Magomed Tuchalov",
-     "weight_class": "Light Heavyweight",
-     "rounds": 3,
-     "p_a": 0.4677,
-     "p_elo_a": 0.4843,
-     "p_distance": 0.4178,
-     "pick": "Magomed Tuchalov",
-     "pick_side": "B",
-     "confidence": 0.5323,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "strength of schedule",
-       4.7
-      ],
-      [
-       "age x distance striking",
-       -3.1
-      ],
-      [
-       "best win (opponent rating)",
-       3.0
-      ]
-     ],
-     "flags": [
-      "Magomed Tuchalov: only 1 bout(s) in the data"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Gabriel Santos",
-     "b": "Luke Riley",
-     "weight_class": "Featherweight",
-     "rounds": 3,
-     "p_a": 0.3681,
-     "p_elo_a": 0.3994,
-     "p_distance": 0.4532,
-     "pick": "Luke Riley",
-     "pick_side": "B",
-     "confidence": 0.6319,
-     "confidence_label": "Moderate",
-     "tier": null,
-     "drivers": [
-      [
-       "takedown defence (opponent-adjusted)",
-       4.8
-      ],
-      [
-       "long layoff",
-       -4.5
-      ],
-      [
-       "untested against top opposition",
-       2.8
-      ]
-     ],
-     "flags": [
-      "Gabriel Santos: layoff of 665 days (capped at 1500)"
-     ],
-     "thin_data": false
-    },
-    {
-     "a": "Bruno Silva",
-     "b": "Jafel Filho",
-     "weight_class": "Flyweight",
-     "rounds": 3,
-     "p_a": 0.5022,
-     "p_elo_a": 0.3914,
-     "p_distance": 0.5092,
-     "pick": "Bruno Silva",
-     "pick_side": "A",
-     "confidence": 0.5022,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "takedown accuracy",
-       6.2
-      ],
-      [
-       "takedown defence (opponent-adjusted)",
-       5.3
-      ],
-      [
-       "striking accuracy (opponent-adjusted)",
-       4.0
-      ]
-     ],
-     "flags": [
-      "Bruno Silva: age unknown"
-     ],
-     "thin_data": false
-    },
-    {
-     "a": "Junyong Park",
-     "b": "Marco Tulio",
-     "weight_class": "Middleweight",
-     "rounds": 3,
-     "p_a": 0.448,
-     "p_elo_a": 0.6607,
-     "p_distance": 0.4615,
-     "pick": "Marco Tulio",
-     "pick_side": "B",
-     "confidence": 0.552,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "decision win rate",
-       -3.6
-      ],
-      [
-       "Elo rating",
-       2.5
-      ],
-      [
-       "age x head damage taken",
-       -2.3
-      ]
-     ],
-     "flags": [],
-     "thin_data": false
-    },
-    {
-     "a": "Mahammadali Osmanli",
-     "b": "Pavel Andrusca",
-     "weight_class": "Bantamweight",
-     "rounds": 3,
-     "p_a": 0.2678,
-     "p_elo_a": 0.3875,
-     "p_distance": 0.5513,
-     "pick": "Pavel Andrusca",
-     "pick_side": "B",
-     "confidence": 0.7322,
-     "confidence_label": "Good",
-     "tier": "70-80",
-     "drivers": [
-      [
-       "best win (opponent rating)",
-       -4.8
-      ],
-      [
-       "adjusted takedowns per 15 min",
-       -3.3
-      ],
-      [
-       "strength of schedule",
-       -3.3
-      ]
-     ],
-     "flags": [
-      "Mahammadali Osmanli: only 1 bout(s) in the data",
-      "Mahammadali Osmanli: age unknown",
-      "Pavel Andrusca: only 1 bout(s) in the data"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Matthieu Duclos",
-     "b": "Modestino Rodrigues",
-     "weight_class": "Middleweight",
-     "rounds": 3,
-     "p_a": 0.6126,
-     "p_elo_a": 0.5501,
-     "p_distance": 0.457,
-     "pick": "Matthieu Duclos",
-     "pick_side": "A",
-     "confidence": 0.6126,
-     "confidence_label": "Moderate",
-     "tier": null,
-     "drivers": [
-      [
-       "debut status",
-       4.5
-      ],
-      [
-       "head damage taken",
-       -2.0
-      ],
-      [
-       "best win (opponent rating)",
-       1.8
-      ]
-     ],
-     "flags": [
-      "Matthieu Duclos: only 1 bout(s) in the data",
-      "Modestino Rodrigues: not in the data (treated as a debutant)",
-      "Modestino Rodrigues: age unknown"
-     ],
-     "thin_data": true
-    },
-    {
-     "a": "Abdul Hussein",
-     "b": "Hecher Sosa",
-     "weight_class": "Bantamweight",
-     "rounds": 3,
-     "p_a": 0.5805,
-     "p_elo_a": 0.4928,
-     "p_distance": 0.4898,
-     "pick": "Abdul Hussein",
-     "pick_side": "A",
-     "confidence": 0.5805,
-     "confidence_label": "Toss-up",
-     "tier": null,
-     "drivers": [
-      [
-       "submission attempts faced",
+       "striking offence vs opponent's defence",
        -4.3
       ],
       [
-       "striking accuracy (opponent-adjusted)",
+       "takedown accuracy",
        4.1
       ],
       [
-       "sm_2_3",
-       2.8
+       "striking accuracy (opponent-adjusted)",
+       -3.3
+      ]
+     ],
+     "flags": [],
+     "thin_data": false
+    },
+    {
+     "a": "Chris Ewert",
+     "b": "Damian Pinas",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "p_a": 0.3396,
+     "p_elo_a": 0.3794,
+     "p_distance": 0.4185,
+     "pick": "Damian Pinas",
+     "pick_side": "B",
+     "confidence": 0.6604,
+     "confidence_label": "Moderate",
+     "tier": null,
+     "drivers": [
+      [
+       "debut status",
+       -4.2
+      ],
+      [
+       "striking accuracy (opponent-adjusted)",
+       -3.3
+      ],
+      [
+       "knockdown power",
+       -3.0
       ]
      ],
      "flags": [
-      "Abdul Hussein: only 1 bout(s) in the data",
-      "Hecher Sosa: only 1 bout(s) in the data"
+      "Chris Ewert: not in the data (treated as a debutant)",
+      "Chris Ewert: age unknown"
      ],
      "thin_data": true
     },
     {
-     "a": "Ivan Gnizditskiy",
-     "b": "Uran Satybaldiev",
+     "a": "Chase Hooper",
+     "b": "Chris Padilla",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "p_a": 0.413,
+     "p_elo_a": 0.4068,
+     "p_distance": 0.4195,
+     "pick": "Chris Padilla",
+     "pick_side": "B",
+     "confidence": 0.587,
+     "confidence_label": "Toss-up",
+     "tier": null,
+     "drivers": [
+      [
+       "striking accuracy (opponent-adjusted)",
+       -3.9
+      ],
+      [
+       "takedown defence (opponent-adjusted)",
+       -3.3
+      ],
+      [
+       "leg-kick share",
+       3.0
+      ]
+     ],
+     "flags": [],
+     "thin_data": false
+    },
+    {
+     "a": "Chris Gutierrez",
+     "b": "Cody Haddon",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "p_a": 0.4037,
+     "p_elo_a": 0.6127,
+     "p_distance": 0.5815,
+     "pick": "Cody Haddon",
+     "pick_side": "B",
+     "confidence": 0.5963,
+     "confidence_label": "Toss-up",
+     "tier": null,
+     "drivers": [
+      [
+       "leg-kick share",
+       -6.0
+      ],
+      [
+       "age x distance striking",
+       -4.2
+      ],
+      [
+       "strength of schedule",
+       3.9
+      ]
+     ],
+     "flags": [
+      "Cody Haddon: only 2 bout(s) in the data"
+     ],
+     "thin_data": true
+    },
+    {
+     "a": "Junior Tafa",
+     "b": "Quentin Pasley",
      "weight_class": "Light Heavyweight",
      "rounds": 3,
-     "p_a": 0.4597,
-     "p_elo_a": 0.4896,
-     "p_distance": 0.3733,
-     "pick": "Uran Satybaldiev",
+     "p_a": 0.4803,
+     "p_elo_a": 0.4105,
+     "p_distance": 0.3615,
+     "pick": "Quentin Pasley",
      "pick_side": "B",
-     "confidence": 0.5403,
+     "confidence": 0.5197,
      "confidence_label": "Toss-up",
      "tier": null,
      "drivers": [
       [
        "debut status",
-       -4.6
-      ],
-      [
-       "striking accuracy (opponent-adjusted)",
-       4.0
+       4.7
       ],
       [
        "head damage taken",
-       2.5
+       -3.5
+      ],
+      [
+       "cage time",
+       3.3
       ]
      ],
      "flags": [
-      "Ivan Gnizditskiy: not in the data (treated as a debutant)",
-      "Ivan Gnizditskiy: age unknown",
-      "Uran Satybaldiev: only 2 bout(s) in the data"
+      "Quentin Pasley: not in the data (treated as a debutant)",
+      "Quentin Pasley: age unknown"
      ],
      "thin_data": true
     },
     {
-     "a": "Elves Brener",
-     "b": "Mateusz Rebecki",
-     "weight_class": "Lightweight",
+     "a": "Jacqueline Cavalcanti",
+     "b": "Michelle Montague",
+     "weight_class": "Women's Bantamweight",
      "rounds": 3,
-     "p_a": 0.5511,
-     "p_elo_a": 0.4836,
-     "p_distance": 0.435,
-     "pick": "Elves Brener",
+     "p_a": 0.6748,
+     "p_elo_a": 0.5547,
+     "p_distance": 0.6208,
+     "pick": "Jacqueline Cavalcanti",
      "pick_side": "A",
-     "confidence": 0.5511,
-     "confidence_label": "Toss-up",
+     "confidence": 0.6748,
+     "confidence_label": "Moderate",
      "tier": null,
      "drivers": [
       [
-       "takedown accuracy",
-       4.5
-      ],
-      [
-       "reach",
+       "takedown defence (opponent-adjusted)",
        3.5
       ],
       [
        "adjusted takedowns per 15 min",
-       -3.1
+       -3.2
+      ],
+      [
+       "distance striking share",
+       2.7
+      ]
+     ],
+     "flags": [
+      "Michelle Montague: only 2 bout(s) in the data"
+     ],
+     "thin_data": true
+    },
+    {
+     "a": "John Yannis",
+     "b": "Malcolm Wellmaker",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "p_a": 0.621,
+     "p_elo_a": 0.5355,
+     "p_distance": 0.575,
+     "pick": "John Yannis",
+     "pick_side": "A",
+     "confidence": 0.621,
+     "confidence_label": "Moderate",
+     "tier": null,
+     "drivers": [
+      [
+       "takedown defence (opponent-adjusted)",
+       3.4
+      ],
+      [
+       "untested against top opposition",
+       2.8
+      ],
+      [
+       "takedown accuracy",
+       -1.8
       ]
      ],
      "flags": [],
      "thin_data": false
-    }
-   ]
-  },
-  {
-   "name": "UFC 335",
-   "dates": [
-    "2026-12-13"
-   ],
-   "days_to_go": 17,
-   "n_fights": 2,
-   "last_data": "2026-11-21",
-   "fights": [
+    },
     {
-     "a": "Alex Pereira",
-     "b": "Sergei Pavlovich",
-     "weight_class": "Heavyweight",
-     "rounds": 5,
-     "p_a": 0.4662,
-     "p_elo_a": 0.5544,
-     "p_distance": 0.344,
-     "pick": "Sergei Pavlovich",
+     "a": "Angela Hill",
+     "b": "Shanelle Dyer",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "p_a": 0.1693,
+     "p_elo_a": 0.4709,
+     "p_distance": 0.5633,
+     "pick": "Shanelle Dyer",
      "pick_side": "B",
-     "confidence": 0.5338,
+     "confidence": 0.8307,
+     "confidence_label": "High",
+     "tier": "80+",
+     "drivers": [
+      [
+       "age x head damage taken",
+       -5.4
+      ],
+      [
+       "age x distance striking",
+       -4.7
+      ],
+      [
+       "minutes with stats",
+       -3.4
+      ]
+     ],
+     "flags": [
+      "Shanelle Dyer: only 2 bout(s) in the data"
+     ],
+     "thin_data": true
+    },
+    {
+     "a": "Nilson Rojas",
+     "b": "Roque Conceicao",
+     "weight_class": "Flyweight",
+     "rounds": 3,
+     "p_a": 0.4222,
+     "p_elo_a": 0.4541,
+     "p_distance": 0.538,
+     "pick": "Roque Conceicao",
+     "pick_side": "B",
+     "confidence": 0.5778,
      "confidence_label": "Toss-up",
      "tier": null,
      "drivers": [
       [
-       "striking accuracy (opponent-adjusted)",
-       5.8
+       "debut status",
+       4.7
       ],
       [
-       "strength of schedule",
-       5.0
+       "head damage taken",
+       -2.6
       ],
       [
-       "average fight length",
-       3.7
+       "KO loss rate",
+       -2.3
       ]
      ],
-     "flags": [],
-     "thin_data": false
+     "flags": [
+      "Nilson Rojas: only 1 bout(s) in the data",
+      "Roque Conceicao: not in the data (treated as a debutant)",
+      "Roque Conceicao: age unknown"
+     ],
+     "thin_data": true
     },
     {
      "a": "Charles Oliveira",
      "b": "Diego Lopes",
      "weight_class": "Lightweight",
-     "rounds": 3,
-     "p_a": 0.3981,
+     "rounds": 5,
+     "p_a": 0.4018,
      "p_elo_a": 0.7017,
-     "p_distance": 0.4783,
+     "p_distance": 0.3892,
      "pick": "Diego Lopes",
      "pick_side": "B",
-     "confidence": 0.6019,
-     "confidence_label": "Moderate",
+     "confidence": 0.5982,
+     "confidence_label": "Toss-up",
      "tier": null,
      "drivers": [
       [
@@ -533,6 +330,98 @@
      ],
      "flags": [],
      "thin_data": false
+    },
+    {
+     "a": "Alex Pereira",
+     "b": "Sergei Pavlovich",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "p_a": 0.4602,
+     "p_elo_a": 0.5544,
+     "p_distance": 0.4485,
+     "pick": "Sergei Pavlovich",
+     "pick_side": "B",
+     "confidence": 0.5398,
+     "confidence_label": "Toss-up",
+     "tier": null,
+     "drivers": [
+      [
+       "striking accuracy (opponent-adjusted)",
+       5.8
+      ],
+      [
+       "strength of schedule",
+       4.9
+      ],
+      [
+       "average fight length",
+       3.7
+      ]
+     ],
+     "flags": [],
+     "thin_data": false
+    },
+    {
+     "a": "Brandon Moreno",
+     "b": "Charles Johnson",
+     "weight_class": "Flyweight",
+     "rounds": 3,
+     "p_a": 0.6645,
+     "p_elo_a": 0.6027,
+     "p_distance": 0.5915,
+     "pick": "Brandon Moreno",
+     "pick_side": "A",
+     "confidence": 0.6645,
+     "confidence_label": "Moderate",
+     "tier": null,
+     "drivers": [
+      [
+       "strength of schedule",
+       5.7
+      ],
+      [
+       "takedown accuracy",
+       -3.7
+      ],
+      [
+       "best win (opponent rating)",
+       3.4
+      ]
+     ],
+     "flags": [],
+     "thin_data": false
+    },
+    {
+     "a": "Ethyn Ewing",
+     "b": "Kyler Phillips",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "p_a": 0.6214,
+     "p_elo_a": 0.5422,
+     "p_distance": 0.5597,
+     "pick": "Ethyn Ewing",
+     "pick_side": "A",
+     "confidence": 0.6214,
+     "confidence_label": "Moderate",
+     "tier": null,
+     "drivers": [
+      [
+       "striking accuracy (opponent-adjusted)",
+       4.9
+      ],
+      [
+       "takedown defence (opponent-adjusted)",
+       2.8
+      ],
+      [
+       "adjusted strikes absorbed per 15 min",
+       -1.8
+      ]
+     ],
+     "flags": [
+      "Ethyn Ewing: only 2 bout(s) in the data"
+     ],
+     "thin_data": true
     }
    ]
   }
