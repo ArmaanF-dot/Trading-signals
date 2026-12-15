@@ -2,7 +2,7 @@
 
 Info only. Companies that file a late-filing notice (NT 10-K/10-Q) within a year of an SEC comment letter lagged the typical small filer by ~6% over 60 trading days in the 2014-26 hold-out (reports/wacky_study_5.md). Shorting them needs hard-to-borrow small caps, so this log only checks whether the pattern keeps working. Negative 'vs IWM' = the idea worked.
 
-Events logged: 14. Completed 60 days: 0.
+Events logged: 16. Completed 60 days: 0.
 
 | filed | form | ticker | entry | price | letter | 60d vs IWM |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,8 @@ Events logged: 14. Completed 60 days: 0.
 | 2026-11-17 | NT 10-Q | LIMN | 2026-11-18 | 2.68 | 2026-01-06 |  |
 | 2026-11-17 | NT 10-Q | MNTS | 2026-11-18 | 1.96 | 2026-06-01 |  |
 | 2026-11-17 | NT 10-Q | ISPC | 2026-11-18 | 3.20 | 2026-06-15 |  |
+| 2026-11-16 | NT 10-Q | CENN | 2026-11-17 | 3.56 | 2026-01-29 |  |
+| 2026-11-16 | NT 10-Q | IVHI | 2026-11-18 | 16.00 | 2026-04-08 |  |
 | 2026-11-16 | NT 10-Q | ASBP | 2026-11-17 | 8.30 | 2026-02-24 |  |
 | 2026-11-16 | NT 10-Q | ZSTK | 2026-11-17 | 2.94 | 2026-01-27 |  |
 | 2026-11-16 | NT 10-Q | VBIO | 2026-11-17 | 2.17 | 2026-04-09 |  |
