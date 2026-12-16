@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "lookback_days": 30,
   "disclaimer": "Research signals, not advice. Backtests found no standalone edge after costs; use as inputs only and paper trade first.",
   "signals": [
@@ -960,6 +960,21 @@
         "n_insiders": 2,
         "total_value": 108759.0,
         "market_cap": 560782986.0
+      },
+      "evidence": "Backtest 2023-25: no net edge (about -1% to -2% excess vs IWM after costs). Watchlist input only."
+    },
+    {
+      "id": "form4:0001861657:2026-12-11",
+      "symbol": "CNTN",
+      "market": "US",
+      "signal": "form4_cluster",
+      "stance": "watch",
+      "date": "2026-12-15",
+      "summary": "2 insiders bought $112,369 (window from 2026-12-11): Wendland Mark Paul (Chairman and CEO, Director); Radkowski Angela Dominy (Chief Operating Officer)",
+      "metrics": {
+        "n_insiders": 2,
+        "total_value": 112369.46,
+        "market_cap": 101313683.0
       },
       "evidence": "Backtest 2023-25: no net edge (about -1% to -2% excess vs IWM after costs). Watchlist input only."
     },

@@ -4,7 +4,7 @@ Live signals only, measured from the first close after they became public. Costs
 
 ### Form 4 clusters
 
-Signals logged: 19. With a 20-day return: 0.
+Signals logged: 20. With a 20-day return: 0.
 Too few to read anything into (need 30).
 
 ### FCA short changes

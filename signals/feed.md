@@ -1,4 +1,4 @@
-# Signal feed (2026-12-15)
+# Signal feed (2026-12-16)
 
 _Research signals, not advice. Backtests found no standalone edge after costs; use as inputs only and paper trade first._
 
@@ -71,6 +71,7 @@ _Research signals, not advice. Backtests found no standalone edge after costs; u
 - **REI** (US, form4_cluster, 2026-12-09): 2 insiders bought $252,483 (window from 2026-12-07): Petrelli Anthony Benedict (Director); Johl Sundip Singh (EVP, Chief Financial Officer)
 - **BKV** (US, form4_cluster, 2026-12-09): 2 insiders bought $1,083,323 (window from 2026-12-09): Kalnin Christopher P (Chief Executive Officer, Director); MILLER CHARLES C III (Director)
 - **BZUN** (US, form4_cluster, 2026-12-11): 2 insiders bought $108,759 (window from 2026-12-01): Wu Junhua (Chief Strategy Officer, Director); Qiu Wenbin (Chief Executive Officer, Director)
+- **CNTN** (US, form4_cluster, 2026-12-15): 2 insiders bought $112,369 (window from 2026-12-11): Wendland Mark Paul (Chairman and CEO, Director); Radkowski Angela Dominy (Chief Operating Officer)
 
 ## Info
 
