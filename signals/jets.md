@@ -1,6 +1,6 @@
 # Corporate jet flags
 
-Updated 2026-12-16 02:59 UTC. Information only; see reports/jets_study.md for whether these have predicted anything.
+Updated 2026-12-16 18:06 UTC. Information only; see reports/jets_study.md for whether these have predicted anything.
 
 | Date | Flag | Company | Jet | Airport |
 |---|---|---|---|---|
