@@ -931,3 +931,7 @@ accession,form_type,issuer_cik,issuer,ticker,owner_cik,owner,role,is_director,is
 0001437749-26-040073,4,0001786248,"NexPoint Real Estate Finance, Inc.",NREF,0001636187,McGraner Matt,See Remarks,False,True,See Remarks,False,2026-12-16,10000.0,9.0,90000.0,2026-12-17
 0001213900-26-130219,4,0001892704,"First Breach, Inc.",FBDT,0002153293,LOW JORDAN ZACHARY,"Pres., COO, Director",True,True,"Pres., COO",False,2026-12-15,10000.0,0.92,9200.0,2026-12-17
 0000912282-26-001684,4,0000948320,"LifeMD, Inc.",LFMD,0001961270,LAROVERE JOAN,Director,True,False,,False,2026-12-14,5000.0,1.25,6250.0,2026-12-17
+0001193125-26-500273,4,0001819580,Yatsen Holding Ltd,YSG,0001501343,Yang Donghao,"Chief Financial Officer, Director",True,True,Chief Financial Officer,False,2026-12-15,706640.0,0.1254,88612.66,2026-12-17
+0001193125-26-500273,4,0001819580,Yatsen Holding Ltd,YSG,0001501343,Yang Donghao,"Chief Financial Officer, Director",True,True,Chief Financial Officer,False,2026-12-16,706640.0,0.127,89743.28,2026-12-17
+0001458423-26-000014,4,0001970622,"USA Rare Earth, Inc.",USAR,0001458423,BLITZER MICHAEL,Director,True,False,,False,2026-12-16,600000.0,4.66,2796000.0,2026-12-17
+0001213900-26-130243,4,0001529113,"XTI Aerospace, Inc.",XTIA,0001840143,Evans Allan Thomas,Director,True,False,,False,2026-12-16,100000.0,0.62,62000.0,2026-12-17
