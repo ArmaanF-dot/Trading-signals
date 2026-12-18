@@ -985,3 +985,7 @@ accession,form_type,issuer_cik,issuer,ticker,owner_cik,owner,role,is_director,is
 0001193125-26-502097,4,0002042347,"Seaport Therapeutics, Inc.",SPTX,0002127496,Gladstein Lana,General Counsel,False,True,General Counsel,False,2026-05-04,11111.0,18.0,199998.0,2026-12-18
 0001104659-26-138835,4,0001625414,Baozun Inc.,BZUN,0001975717,Qiu Wenbin,"Chief Executive Officer, Director",True,True,Chief Executive Officer,False,2026-12-16,6250.0,3.18,19875.0,2026-12-18
 0001104659-26-138835,4,0001625414,Baozun Inc.,BZUN,0001975717,Qiu Wenbin,"Chief Executive Officer, Director",True,True,Chief Executive Officer,False,2026-12-17,6200.0,3.18,19716.0,2026-12-18
+0002156859-26-000006,4,0001368265,Clean Energy Fuels Corp.,CLNE,0002156859,Armstrong Jason J.,Chief Financial Officer,False,True,Chief Financial Officer,False,2026-12-18,10000.0,1.16,11600.0,2026-12-18
+0002138285-26-000006,4,0001368265,Clean Energy Fuels Corp.,CLNE,0002138285,Frabotta Bartolomeo A.,Chief Operating Officer,False,True,Chief Operating Officer,False,2026-12-18,15000.0,1.1299,16948.5,2026-12-18
+0001628280-26-080305,4,0001715497,Borr Drilling Ltd,BORR,0002116137,Snowling Harvey Edward,Chief Operating Officer,False,True,Chief Operating Officer,False,2026-12-17,150000.0,1.66,249000.0,2026-12-18
+0001045463-26-000031,4,0001559053,PROTHENA CORP PUBLIC LTD CO,PRTA,0001045463,SCULLY WILLIAM P,10% owner,False,False,,True,2026-12-16,131000.0,7.8429,1027419.9,2026-12-18
