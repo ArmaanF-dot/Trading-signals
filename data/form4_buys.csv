@@ -969,3 +969,10 @@ accession,form_type,issuer_cik,issuer,ticker,owner_cik,owner,role,is_director,is
 0001213900-26-130578,4,0001841330,Pasithea Therapeutics Corp.,KTTA,0001565536,Schneiderman Daniel H,Chief Financial Officer,False,True,Chief Financial Officer,False,2026-12-16,40000.0,0.3364,13456.0,2026-12-17
 0001213900-26-130577,4,0001841330,Pasithea Therapeutics Corp.,KTTA,0001875240,Marques Tiago,"Chief Executive Officer, Director",True,True,Chief Executive Officer,False,2026-12-15,45000.0,0.3433,15448.5,2026-12-17
 0001872564-26-000016,4,0001806540,"Lycia Therapeutics, Inc.",LYCA,0001872564,Burroughs Amy L.,Director,True,False,,False,2026-12-15,11325.0,44.5,503962.5,2026-12-17
+0001193125-26-501828,4,0001415921,Navios Maritime Partners L.P.,NMM,0001310495,Frangou Angeliki,"See Remarks, Director, 10% owner",True,True,See Remarks,True,2026-12-15,10688.0,84.7314,905609.2,2026-12-18
+0001104659-26-138684,4,0002087398,Metals Royalty Co Inc.,TMCR,0002122768,O'Neill Brian Thomas,Director,True,False,,False,2026-12-16,30000.0,1.8202,54606.0,2026-12-18
+0001104659-26-138682,4,0002087398,Metals Royalty Co Inc.,TMCR,0002122616,Paes-Braga Brian,"Chairman & CEO, Director, 10% owner",True,True,Chairman & CEO,True,2026-12-16,50019.0,1.4943,74743.39,2026-12-18
+0001104659-26-138682,4,0002087398,Metals Royalty Co Inc.,TMCR,0002122616,Paes-Braga Brian,"Chairman & CEO, Director, 10% owner",True,True,Chairman & CEO,True,2026-12-17,50391.0,2.6992,136015.39,2026-12-18
+0000905148-26-005387,4,0001818416,First Eagle Credit Opportunities Fund,FECOF,0001325447,"First Eagle Investment Management, LLC",Other,False,False,,False,2020-12-02,39761.431,25.15,999999.99,2026-12-18
+0000905148-26-005387,4,0001818416,First Eagle Credit Opportunities Fund,FECOF,0001325447,"First Eagle Investment Management, LLC",Other,False,False,,False,2022-05-31,4009.623,24.94,100000.0,2026-12-18
+0000905148-26-005387,4,0001818416,First Eagle Credit Opportunities Fund,FECOF,0001325447,"First Eagle Investment Management, LLC",Other,False,False,,False,2025-04-17,398306.53,22.32,8890201.75,2026-12-18
