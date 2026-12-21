@@ -6,7 +6,7 @@
    "signal": "Form 4 clusters",
    "side": "long",
    "cost": 0.025,
-   "logged": 22,
+   "logged": 23,
    "priced": 0,
    "ready": false,
    "sizing": {
@@ -18,7 +18,7 @@
    "signal": "FCA short rises, shorted",
    "side": "short",
    "cost": 0.017,
-   "logged": 626,
+   "logged": 667,
    "priced": 0,
    "ready": false,
    "sizing": {
