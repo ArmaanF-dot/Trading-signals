@@ -1,15 +1,200 @@
 {
- "generated_at": "2026-12-20T21:55:32+00:00",
+ "generated_at": "2026-12-21T06:18:30+00:00",
  "window_days": 7,
  "counts": {
   "gdelt": 131,
-  "nws": 65,
+  "nws": 75,
   "ofac": 65,
   "usgs": 17,
-  "ofsi": 6,
+  "ofsi": 5,
   "eonet": 4
  },
  "items": [
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.7e43e6fbc79abc0bf7a2d2167264f2f03180e01a.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T19:32:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 7:32PM PST until December 21 at 4:00PM PST by NWS Hanford CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; Sequoia NP; South End of the Upper Sierra",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e43e6fbc79abc0bf7a2d2167264f2f03180e01a.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T18:49:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 6:49PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northeastern Interior Humboldt",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T18:49:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 6:49PM PST until December 22 at 4:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Southeastern Interior Humboldt",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.003.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.004.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T18:49:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 6:49PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Southern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.004.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.005.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T18:49:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 6:49PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northeastern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.005.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T18:49:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 6:49PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Interior Del Norte",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T16:57:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 4:57PM PST until December 22 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Central Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T16:57:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 4:57PM PST until December 22 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.005.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T16:57:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 4:57PM PST until December 22 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1fa05331f4ed9957da0ceac000568e69a8a0bbc.005.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.2e45c2ba00fc073b7e2304c42bbb37c1e119d690.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T14:38:00-09:00",
+   "title": "Blizzard Warning issued December 20 at 2:38PM AKST until December 24 at 10:00PM AKST by NWS Fairbanks AK",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Western Arctic Coast",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2e45c2ba00fc073b7e2304c42bbb37c1e119d690.001.1",
+   "tickers": [],
+   "zones": []
+  },
   {
    "id": "nws:urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
    "source": "nws",
@@ -44,6 +229,20 @@
    "zones": []
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.001.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T11:44:00-09:00",
+   "title": "Blizzard Warning issued December 20 at 11:44AM AKST until December 23 at 3:00AM AKST by NWS Fairbanks AK",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Yukon Delta Coast",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.003.2",
    "source": "nws",
    "kind": "storm",
@@ -68,20 +267,6 @@
    "lon": null,
    "region": "St Lawrence Island",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.002.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.001.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-20T11:44:00-09:00",
-   "title": "Blizzard Warning issued December 20 at 11:44AM AKST until December 23 at 3:00AM AKST by NWS Fairbanks AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Yukon Delta Coast",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a52160e940e03ce98231b8eaedd56d9ede926d04.001.2",
    "tickers": [],
    "zones": []
   },
@@ -124,19 +309,115 @@
    ]
   },
   {
-   "id": "gdelt:a4d4f41723007bd6",
+   "id": "gdelt:d44247466a12259d",
    "source": "gdelt",
-   "kind": "news-sanctions",
+   "kind": "news-trade",
    "ts": "2026-12-20T17:45:00+00:00",
-   "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
+   "title": "  No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
+   "tickers": [],
+   "zones": [
+    "businesstoday.in"
+   ]
+  },
+  {
+   "id": "gdelt:cdfa0ef19aa331d1",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Cyberattacks disrupt government websites , online services in Australia , Libya",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "Turkey",
-   "url": "https://aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
+   "url": "https://aa.com.tr/en/world/cyberattacks-disrupt-government-websites-online-services-in-australia-libya/4165311",
    "tickers": [],
    "zones": [
     "aa.com.tr"
+   ]
+  },
+  {
+   "id": "gdelt:9f5f2e4c4dbf50af",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Atiku Says Bloomberg 2027 Projection Explains  Plot  To Remove Him From Ballot",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Nigeria",
+   "url": "https://leadership.ng/atiku-says-bloomberg-2027-projection-explains-plot-to-remove-him-from-ballot/",
+   "tickers": [],
+   "zones": [
+    "leadership.ng"
+   ]
+  },
+  {
+   "id": "gdelt:b5382629de3ac97c",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "http://www.dailyadvance.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_0e5177fc-31cd-530b-8223-33b1e0c042f2.html",
+   "tickers": [],
+   "zones": [
+    "dailyadvance.com"
+   ]
+  },
+  {
+   "id": "gdelt:885e8e10fe967f3e",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Rochester sues Trump over changing Lake Ontario name to Lake America",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wsbradio.com/news/national/upstate-new-york/ZXBFOUZOUI46LCP6BIXOAJCE6M/",
+   "tickers": [],
+   "zones": [
+    "wsbradio.com"
+   ]
+  },
+  {
+   "id": "gdelt:9f8d6e62119ba66e",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wboc.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_2d038507-33ef-5b1f-bdcf-c7d951a9b6e5.html",
+   "tickers": [],
+   "zones": [
+    "wboc.com"
+   ]
+  },
+  {
+   "id": "gdelt:550ade98458acbb0",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T17:45:00+00:00",
+   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+   "tickers": [],
+   "zones": [
+    "bangordailynews.com"
    ]
   },
   {
@@ -204,19 +485,19 @@
    ]
   },
   {
-   "id": "gdelt:9f5f2e4c4dbf50af",
+   "id": "gdelt:a4d4f41723007bd6",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-sanctions",
    "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Atiku Says Bloomberg 2027 Projection Explains  Plot  To Remove Him From Ballot",
+   "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Nigeria",
-   "url": "https://leadership.ng/atiku-says-bloomberg-2027-projection-explains-plot-to-remove-him-from-ballot/",
+   "region": "Turkey",
+   "url": "https://aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
    "tickers": [],
    "zones": [
-    "leadership.ng"
+    "aa.com.tr"
    ]
   },
   {
@@ -236,22 +517,6 @@
    ]
   },
   {
-   "id": "gdelt:d44247466a12259d",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "  No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
-   "tickers": [],
-   "zones": [
-    "businesstoday.in"
-   ]
-  },
-  {
    "id": "gdelt:20bf529a4abd7ef9",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -268,99 +533,19 @@
    ]
   },
   {
-   "id": "gdelt:885e8e10fe967f3e",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Rochester sues Trump over changing Lake Ontario name to Lake America",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wsbradio.com/news/national/upstate-new-york/ZXBFOUZOUI46LCP6BIXOAJCE6M/",
-   "tickers": [],
-   "zones": [
-    "wsbradio.com"
-   ]
-  },
-  {
-   "id": "gdelt:9f8d6e62119ba66e",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wboc.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_2d038507-33ef-5b1f-bdcf-c7d951a9b6e5.html",
-   "tickers": [],
-   "zones": [
-    "wboc.com"
-   ]
-  },
-  {
-   "id": "gdelt:550ade98458acbb0",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-   "tickers": [],
-   "zones": [
-    "bangordailynews.com"
-   ]
-  },
-  {
-   "id": "gdelt:b5382629de3ac97c",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "http://www.dailyadvance.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_0e5177fc-31cd-530b-8223-33b1e0c042f2.html",
-   "tickers": [],
-   "zones": [
-    "dailyadvance.com"
-   ]
-  },
-  {
-   "id": "gdelt:cdfa0ef19aa331d1",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Cyberattacks disrupt government websites , online services in Australia , Libya",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Turkey",
-   "url": "https://aa.com.tr/en/world/cyberattacks-disrupt-government-websites-online-services-in-australia-libya/4165311",
-   "tickers": [],
-   "zones": [
-    "aa.com.tr"
-   ]
-  },
-  {
-   "id": "gdelt:3486772ce3ba9e4a",
+   "id": "gdelt:b7d7ccd75b9f9720",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-20T17:45:00+00:00",
-   "title": "TV Licencing rules say  you cant be sent to prison  - but there a catch",
+   "title": "Government Unanimously Approves First Step Toward New Draft Law ; Shkedi Committee Given Two Months To Submit Recommendations",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.stokesentinel.co.uk/news/uk-world-news/tv-licencing-rules-say-you-11287422",
+   "region": "United States",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2639148/government-unanimously-approves-first-step-toward-new-draft-law-shkedi-committee-given-two-months-to-submit-recommendations.html",
    "tickers": [],
    "zones": [
-    "stokesentinel.co.uk"
+    "theyeshivaworld.com"
    ]
   },
   {
@@ -380,19 +565,19 @@
    ]
   },
   {
-   "id": "gdelt:b7d7ccd75b9f9720",
+   "id": "gdelt:3486772ce3ba9e4a",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-20T17:45:00+00:00",
-   "title": "Government Unanimously Approves First Step Toward New Draft Law ; Shkedi Committee Given Two Months To Submit Recommendations",
+   "title": "TV Licencing rules say  you cant be sent to prison  - but there a catch",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.theyeshivaworld.com/news/israel-news/2639148/government-unanimously-approves-first-step-toward-new-draft-law-shkedi-committee-given-two-months-to-submit-recommendations.html",
+   "region": "United Kingdom",
+   "url": "https://www.stokesentinel.co.uk/news/uk-world-news/tv-licencing-rules-say-you-11287422",
    "tickers": [],
    "zones": [
-    "theyeshivaworld.com"
+    "stokesentinel.co.uk"
    ]
   },
   {
@@ -415,35 +600,19 @@
    ]
   },
   {
-   "id": "gdelt:e9503a9f1b9a526a",
+   "id": "gdelt:c9edcae8c567a3cf",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-20T12:15:00+00:00",
-   "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
+   "title": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Japan",
-   "url": "http://www.japanherald.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
+   "region": "Canada",
+   "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
    "tickers": [],
    "zones": [
-    "japanherald.com"
-   ]
-  },
-  {
-   "id": "gdelt:9bf22d630dfda744",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-20T12:15:00+00:00",
-   "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "China",
-   "url": "http://www.taiwansun.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
-   "tickers": [],
-   "zones": [
-    "taiwansun.com"
+    "cbc.ca"
    ]
   },
   {
@@ -463,19 +632,35 @@
    ]
   },
   {
-   "id": "gdelt:c9edcae8c567a3cf",
+   "id": "gdelt:9bf22d630dfda744",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-20T12:15:00+00:00",
-   "title": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
+   "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Canada",
-   "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
+   "region": "China",
+   "url": "http://www.taiwansun.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
    "tickers": [],
    "zones": [
-    "cbc.ca"
+    "taiwansun.com"
+   ]
+  },
+  {
+   "id": "gdelt:e9503a9f1b9a526a",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-20T12:15:00+00:00",
+   "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Japan",
+   "url": "http://www.japanherald.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
+   "tickers": [],
+   "zones": [
+    "japanherald.com"
    ]
   },
   {
@@ -555,6 +740,25 @@
    ]
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-20T02:13:00-08:00",
+   "title": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Central Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.005.1",
    "source": "nws",
    "kind": "storm",
@@ -593,26 +797,7 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-20T02:13:00-08:00",
-   "title": "Winter Storm Warning issued December 20 at 2:13AM PST until December 22 at 4:00AM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Central Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.001.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.005.1",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-20T00:58:00-08:00",
@@ -620,8 +805,8 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Interior Del Norte",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.001.1",
+   "region": "Northeastern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.005.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -650,7 +835,7 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.005.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.001.1",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-20T00:58:00-08:00",
@@ -658,8 +843,8 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Northeastern Trinity",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.005.1",
+   "region": "Interior Del Norte",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eff01a59f729c7a2c840ddd546408db1e95bc608.001.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -754,7 +939,7 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.001.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.004.1",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-19T13:15:00-08:00",
@@ -762,8 +947,27 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Interior Del Norte",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.001.1",
+   "region": "Southern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.004.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-19T13:15:00-08:00",
+   "title": "Winter Storm Warning issued December 19 at 1:15PM PST until December 22 at 4:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Southeastern Interior Humboldt",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.003.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -811,7 +1015,7 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.004.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.001.1",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-19T13:15:00-08:00",
@@ -819,8 +1023,8 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Southern Trinity",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.004.1",
+   "region": "Interior Del Norte",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.001.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -830,16 +1034,16 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.003.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.002.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-19T13:15:00-08:00",
-   "title": "Winter Storm Warning issued December 19 at 1:15PM PST until December 22 at 4:00AM PST by NWS Eureka CA",
+   "ts": "2026-12-19T12:43:00-08:00",
+   "title": "Winter Storm Warning issued December 19 at 12:43PM PST until December 22 at 4:00AM PST by NWS Medford OR",
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Southeastern Interior Humboldt",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df494f31ac1ad2e84759cba615f689b708b7c33.003.1",
+   "region": "Central Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -878,25 +1082,6 @@
    "lon": null,
    "region": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.005.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-19T12:43:00-08:00",
-   "title": "Winter Storm Warning issued December 19 at 12:43PM PST until December 22 at 4:00AM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Central Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -982,25 +1167,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-19T10:51:00-08:00",
-   "title": "Winter Storm Warning issued December 19 at 10:51AM PST until December 21 at 4:00PM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties ",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
    "source": "nws",
    "kind": "storm",
@@ -1011,6 +1177,25 @@
    "lon": null,
    "region": "Western Shasta County Mountains Above 3000 ft; Tehama County Coast Range Above 3000 ft",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-19T10:51:00-08:00",
+   "title": "Winter Storm Warning issued December 19 at 10:51AM PST until December 21 at 4:00PM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties ",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -1058,25 +1243,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-19T02:10:00-08:00",
-   "title": "Winter Storm Warning issued December 19 at 2:10AM PST until December 21 at 10:00AM PST by NWS Reno NV",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.002.1",
    "source": "nws",
    "kind": "storm",
@@ -1087,6 +1253,25 @@
    "lon": null,
    "region": "Mono",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-19T02:10:00-08:00",
+   "title": "Winter Storm Warning issued December 19 at 2:10AM PST until December 21 at 10:00AM PST by NWS Reno NV",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef78628d45788ccf9fc067566b3a9d4bb8b2c217.001.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -1231,6 +1416,25 @@
    "zones": []
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.002.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-18T21:37:00-08:00",
+   "title": "Winter Storm Warning issued December 18 at 9:37PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northeastern Interior Humboldt",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.002.2",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.003.2",
    "source": "nws",
    "kind": "storm",
@@ -1260,25 +1464,6 @@
    "lon": null,
    "region": "Interior Del Norte",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.001.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.002.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-18T21:37:00-08:00",
-   "title": "Winter Storm Warning issued December 18 at 9:37PM PST until December 22 at 3:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Northeastern Interior Humboldt",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.002.2",
    "tickers": [
     "PCG",
     "EIX"
@@ -1378,147 +1563,19 @@
    ]
   },
   {
-   "id": "gdelt:2264b3e76d2c35d2",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "US agrees to extend Trump tariff refunds for smaller importers",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/",
-   "tickers": [],
-   "zones": [
-    "taylorvilledailynews.com"
-   ]
-  },
-  {
-   "id": "gdelt:cc313f77dba0c381",
+   "id": "gdelt:fa89c54c56ea98ef",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-19T01:00:00+00:00",
-   "title": "In 2026 , US and China used often as ammunition in Marcos - Duterte feud",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Philippines",
-   "url": "https://www.philstar.com/headlines/2026/12/19/2577223/2026-us-and-china-used-often-ammunition-marcos-duterte-feud",
-   "tickers": [],
-   "zones": [
-    "philstar.com"
-   ]
-  },
-  {
-   "id": "gdelt:b52a746a4e753509",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Andrew Mahn may be in Russia ; video call adds new twist",
+   "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.wmur.com/article/andrew-mahn-russia/74746557",
+   "url": "https://mymotherlode.com/news/national/general-election/11400766/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress.html",
    "tickers": [],
    "zones": [
-    "wmur.com"
-   ]
-  },
-  {
-   "id": "gdelt:72d2c780ffef82a4",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/",
-   "tickers": [],
-   "zones": [
-    "ksat.com"
-   ]
-  },
-  {
-   "id": "gdelt:6f32cba4c689429e",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Kmart becomes latest victim of ongoing cyberattacks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.gloucesteradvocate.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks/",
-   "tickers": [],
-   "zones": [
-    "gloucesteradvocate.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:16cac2853d593af7",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? \u2013 Ghanamma . com",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Ghana",
-   "url": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-29/",
-   "tickers": [],
-   "zones": [
-    "ghanamma.com"
-   ]
-  },
-  {
-   "id": "gdelt:5548af4a3c96ec58",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Congress overrides Trump veto of the Epstein bill \u2013 what happens now ? \u2013 Ghanamma . com",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Ghana",
-   "url": "https://www.ghanamma.com/2026/12/19/congress-overrides-trumps-veto-of-the-epstein-bill-what-happens-now-20/",
-   "tickers": [],
-   "zones": [
-    "ghanamma.com"
-   ]
-  },
-  {
-   "id": "gdelt:4ba965fd6687389f",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.nvdaily.com/associated_press_national/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops/article_c8130900-08b2-5c56-a19c-25f30aab4c05.html",
-   "tickers": [],
-   "zones": [
-    "nvdaily.com"
-   ]
-  },
-  {
-   "id": "gdelt:2baa5075d26cd31e",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "A Bullseye For Indian Exporters As EU , US and Canada Give The Green Light",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://wwd.com/sourcing-journal/trade/indian-exporters-eu-us-canada-trade-agreements-apparel-textiles-1239506471/",
-   "tickers": [],
-   "zones": [
-    "wwd.com"
+    "mymotherlode.com"
    ]
   },
   {
@@ -1538,19 +1595,19 @@
    ]
   },
   {
-   "id": "gdelt:55baf3d09d7b9426",
+   "id": "gdelt:cc313f77dba0c381",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-sanctions",
    "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Kmart becomes latest victim of ongoing cyberattacks",
+   "title": "In 2026 , US and China used often as ammunition in Marcos - Duterte feud",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Australia",
-   "url": "https://www.tenterfieldstar.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks/",
+   "region": "Philippines",
+   "url": "https://www.philstar.com/headlines/2026/12/19/2577223/2026-us-and-china-used-often-ammunition-marcos-duterte-feud",
    "tickers": [],
    "zones": [
-    "tenterfieldstar.com.au"
+    "philstar.com"
    ]
   },
   {
@@ -1602,19 +1659,19 @@
    ]
   },
   {
-   "id": "gdelt:fa89c54c56ea98ef",
+   "id": "gdelt:b52a746a4e753509",
    "source": "gdelt",
-   "kind": "news-sanctions",
+   "kind": "news-cyber",
    "ts": "2026-12-19T01:00:00+00:00",
-   "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+   "title": "Andrew Mahn may be in Russia ; video call adds new twist",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://mymotherlode.com/news/national/general-election/11400766/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress.html",
+   "url": "https://www.wmur.com/article/andrew-mahn-russia/74746557",
    "tickers": [],
    "zones": [
-    "mymotherlode.com"
+    "wmur.com"
    ]
   },
   {
@@ -1634,6 +1691,22 @@
    ]
   },
   {
+   "id": "gdelt:4ba965fd6687389f",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.nvdaily.com/associated_press_national/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops/article_c8130900-08b2-5c56-a19c-25f30aab4c05.html",
+   "tickers": [],
+   "zones": [
+    "nvdaily.com"
+   ]
+  },
+  {
    "id": "gdelt:18e73ea529b64d06",
    "source": "gdelt",
    "kind": "news-trade",
@@ -1644,6 +1717,134 @@
    "lon": null,
    "region": "India",
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
+   "tickers": [],
+   "zones": [
+    "economictimes.indiatimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:55baf3d09d7b9426",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Kmart becomes latest victim of ongoing cyberattacks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.tenterfieldstar.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks/",
+   "tickers": [],
+   "zones": [
+    "tenterfieldstar.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:6f32cba4c689429e",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Kmart becomes latest victim of ongoing cyberattacks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.gloucesteradvocate.com.au/story/9412155/kmart-becomes-latest-victim-of-ongoing-cyberattacks/",
+   "tickers": [],
+   "zones": [
+    "gloucesteradvocate.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:5548af4a3c96ec58",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Congress overrides Trump veto of the Epstein bill \u2013 what happens now ? \u2013 Ghanamma . com",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ghana",
+   "url": "https://www.ghanamma.com/2026/12/19/congress-overrides-trumps-veto-of-the-epstein-bill-what-happens-now-20/",
+   "tickers": [],
+   "zones": [
+    "ghanamma.com"
+   ]
+  },
+  {
+   "id": "gdelt:16cac2853d593af7",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? \u2013 Ghanamma . com",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ghana",
+   "url": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-29/",
+   "tickers": [],
+   "zones": [
+    "ghanamma.com"
+   ]
+  },
+  {
+   "id": "gdelt:2baa5075d26cd31e",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "A Bullseye For Indian Exporters As EU , US and Canada Give The Green Light",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wwd.com/sourcing-journal/trade/indian-exporters-eu-us-canada-trade-agreements-apparel-textiles-1239506471/",
+   "tickers": [],
+   "zones": [
+    "wwd.com"
+   ]
+  },
+  {
+   "id": "gdelt:2264b3e76d2c35d2",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/",
+   "tickers": [],
+   "zones": [
+    "taylorvilledailynews.com"
+   ]
+  },
+  {
+   "id": "gdelt:72d2c780ffef82a4",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/",
+   "tickers": [],
+   "zones": [
+    "ksat.com"
+   ]
+  },
+  {
+   "id": "gdelt:425d73db385fbf7f",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "title": "  Preferential Access to Nearly Half the World  - The Economic Times",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
    "tickers": [],
    "zones": [
     "economictimes.indiatimes.com"
@@ -1663,22 +1864,6 @@
    "tickers": [],
    "zones": [
     "bworldonline.com"
-   ]
-  },
-  {
-   "id": "gdelt:425d73db385fbf7f",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-19T01:00:00+00:00",
-   "title": "  Preferential Access to Nearly Half the World  - The Economic Times",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
-   "tickers": [],
-   "zones": [
-    "economictimes.indiatimes.com"
    ]
   },
   {
@@ -1715,34 +1900,6 @@
    "zones": []
   },
   {
-   "id": "ofac:59373",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds CENTRO INTERNACIONAL DE LA HABANA SA (entity, CUBA-EO14404)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "CUBA-EO14404",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59391",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds AACEN SHIPPING AGENCIES PRIVATE LIMITED (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "ofac:59390",
    "source": "ofac",
    "kind": "sanction",
@@ -1752,6 +1909,20 @@
    "lat": null,
    "lon": null,
    "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59372",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds CONSULTORIA ECONOMICA CANEC SA (entity, CUBA-EO14404)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "CUBA-EO14404",
    "url": "https://sanctionssearch.ofac.treas.gov/",
    "tickers": [],
    "zones": []
@@ -1813,11 +1984,11 @@
    "zones": []
   },
   {
-   "id": "ofac:59368",
+   "id": "ofac:59373",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF (entity, CUBA-EO14404)",
+   "title": "OFAC adds CENTRO INTERNACIONAL DE LA HABANA SA (entity, CUBA-EO14404)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1827,11 +1998,11 @@
    "zones": []
   },
   {
-   "id": "ofac:59372",
+   "id": "ofac:59365",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds CONSULTORIA ECONOMICA CANEC SA (entity, CUBA-EO14404)",
+   "title": "OFAC adds CORONA CHAVEZ, Yuri (individual, CUBA-EO14404)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -1883,15 +2054,15 @@
    "zones": []
   },
   {
-   "id": "ofac:59397",
+   "id": "ofac:59368",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds MANIAC MURDER CULT (entity, FTO] [SDGT)",
+   "title": "OFAC adds SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF (entity, CUBA-EO14404)",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "FTO] [SDGT",
+   "region": "CUBA-EO14404",
    "url": "https://sanctionssearch.ofac.treas.gov/",
    "tickers": [],
    "zones": []
@@ -1953,53 +2124,11 @@
    "zones": []
   },
   {
-   "id": "ofac:59403",
+   "id": "ofac:59391",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds U M KHONA AND CO (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59404",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds LAPSIA, Harsh Jayant (individual, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59405",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds LAPSIA, Jayant Laxmichand (individual, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59407",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds SARMAYEH BONYAN FARAD COMPANY (entity, IRAN-EO13846)",
+   "title": "OFAC adds AACEN SHIPPING AGENCIES PRIVATE LIMITED (entity, IRAN-EO13846)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -2023,43 +2152,15 @@
    "zones": []
   },
   {
-   "id": "ofac:59409",
+   "id": "ofac:59397",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds ARYA POLIMER NIKAN MEHR CO (entity, IRAN-EO13846)",
+   "title": "OFAC adds MANIAC MURDER CULT (entity, FTO] [SDGT)",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59410",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59411",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds GULYUVA, Kadir Fikret (individual, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
+   "region": "FTO] [SDGT",
    "url": "https://sanctionssearch.ofac.treas.gov/",
    "tickers": [],
    "zones": []
@@ -2070,76 +2171,6 @@
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
    "title": "OFAC adds QAA ALBAHAR MARINE SERVICES (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59423",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds GAS CONCEPT (vessel, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59424",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59425",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59426",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds BRIDGE ALNAHDAH UNITED INVESTMENT (entity, IRAN-EO13846)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "IRAN-EO13846",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:59427",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds SALAM AND CO (entity, IRAN-EO13846)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -2163,15 +2194,169 @@
    "zones": []
   },
   {
-   "id": "ofac:59365",
+   "id": "ofac:59427",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-18T22:26:15+00:00",
-   "title": "OFAC adds CORONA CHAVEZ, Yuri (individual, CUBA-EO14404)",
+   "title": "OFAC adds SALAM AND CO (entity, IRAN-EO13846)",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "CUBA-EO14404",
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59426",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds BRIDGE ALNAHDAH UNITED INVESTMENT (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59425",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59424",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59403",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds U M KHONA AND CO (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59423",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds GAS CONCEPT (vessel, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59411",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds GULYUVA, Kadir Fikret (individual, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59410",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59409",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds ARYA POLIMER NIKAN MEHR CO (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59407",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds SARMAYEH BONYAN FARAD COMPANY (entity, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59405",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds LAPSIA, Jayant Laxmichand (individual, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:59404",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-18T22:26:15+00:00",
+   "title": "OFAC adds LAPSIA, Harsh Jayant (individual, IRAN-EO13846)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "IRAN-EO13846",
    "url": "https://sanctionssearch.ofac.treas.gov/",
    "tickers": [],
    "zones": []
@@ -2385,6 +2570,70 @@
    "zones": []
   },
   {
+   "id": "gdelt:8bf7f540377a4b4b",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "  Killing u : farmers crippled as Woolworths scrambles",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.maitlandmercury.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+   "tickers": [],
+   "zones": [
+    "maitlandmercury.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:c017d2ddce22fa4f",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "  Killing u : farmers crippled as Woolworths scrambles",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.oberonreview.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+   "tickers": [],
+   "zones": [
+    "oberonreview.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:866c1b12615785cd",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Cyber risk belongs in Ghana bank boardrooms \u2013 Ghanamma . com",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ghana",
+   "url": "https://www.ghanamma.com/2026/12/17/cyber-risk-belongs-in-ghanas-bank-boardrooms-24/",
+   "tickers": [],
+   "zones": [
+    "ghanamma.com"
+   ]
+  },
+  {
+   "id": "gdelt:fb9abd5e8768f389",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "  Killing u : farmers crippled as Woolworths scrambles",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.armidaleexpress.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+   "tickers": [],
+   "zones": [
+    "armidaleexpress.com.au"
+   ]
+  },
+  {
    "id": "gdelt:00bf69820c128e1f",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -2417,22 +2666,6 @@
    ]
   },
   {
-   "id": "gdelt:5d5b293c124a69de",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Ministry : Process of lifting CAATSA sanctions on T\u00fcrkiye and procuring F - 35 fighter jets to begin after S - 400 transfer",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Azerbaijan",
-   "url": "https://en.apa.az/asia/ministry-process-of-lifting-caatsa-sanctions-on-turkiye-and-procuring-f-35-fighter-jets-to-begin-after-s-400-transfer-542876",
-   "tickers": [],
-   "zones": [
-    "en.apa.az"
-   ]
-  },
-  {
    "id": "gdelt:d29c8e8eea94a49a",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -2449,19 +2682,19 @@
    ]
   },
   {
-   "id": "gdelt:904d6e89a41bd1d3",
+   "id": "gdelt:e7f26d1a8f526eb3",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-sanctions",
    "ts": "2026-12-17T10:00:00+00:00",
-   "title": "  Killing u : farmers crippled as Woolworths scrambles",
+   "title": "BBC board to meet to discuss funding after household levy announcement",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Australia",
-   "url": "https://www.portstephensexaminer.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+   "region": "United Kingdom",
+   "url": "https://www.aol.co.uk/articles/bbc-board-meet-discuss-funding-090122000.html",
    "tickers": [],
    "zones": [
-    "portstephensexaminer.com.au"
+    "aol.co.uk"
    ]
   },
   {
@@ -2481,83 +2714,37 @@
    ]
   },
   {
-   "id": "gdelt:fb9abd5e8768f389",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "  Killing u : farmers crippled as Woolworths scrambles",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.armidaleexpress.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-   "tickers": [],
-   "zones": [
-    "armidaleexpress.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:c017d2ddce22fa4f",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "  Killing u : farmers crippled as Woolworths scrambles",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.oberonreview.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-   "tickers": [],
-   "zones": [
-    "oberonreview.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:ac2ee2a7c8206a02",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Lithuania sees India - EU FTA coming into force in 6 - 7 months , expects major boost to bilateral trade : Ambassador Diana Mickeviciene",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://news.webindia123.com/news/Articles/World/20261217/4533990.html",
-   "tickers": [],
-   "zones": [
-    "news.webindia123.com"
-   ]
-  },
-  {
-   "id": "gdelt:87da8f0d75ff92ec",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Switzerland can boost trade with China without becoming dependent",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Switzerland",
-   "url": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
-   "tickers": [],
-   "zones": [
-    "swissinfo.ch"
-   ]
-  },
-  {
-   "id": "gdelt:e7f26d1a8f526eb3",
+   "id": "gdelt:5d5b293c124a69de",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-17T10:00:00+00:00",
-   "title": "BBC board to meet to discuss funding after household levy announcement",
+   "title": "Ministry : Process of lifting CAATSA sanctions on T\u00fcrkiye and procuring F - 35 fighter jets to begin after S - 400 transfer",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.aol.co.uk/articles/bbc-board-meet-discuss-funding-090122000.html",
+   "region": "Azerbaijan",
+   "url": "https://en.apa.az/asia/ministry-process-of-lifting-caatsa-sanctions-on-turkiye-and-procuring-f-35-fighter-jets-to-begin-after-s-400-transfer-542876",
    "tickers": [],
    "zones": [
-    "aol.co.uk"
+    "en.apa.az"
+   ]
+  },
+  {
+   "id": "gdelt:6aa4dd9501aa9a5a",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Nvidia , China and the Cost of Broken Trust",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://townhall.com/columnists/armstrongwilliams/2026/12/17/nvidia-china-and-the-cost-of-broken-trust-n2688201",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "townhall.com"
    ]
   },
   {
@@ -2625,23 +2812,23 @@
    ]
   },
   {
-   "id": "gdelt:6789332ac8553a62",
+   "id": "gdelt:87da8f0d75ff92ec",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+   "title": "Switzerland can boost trade with China without becoming dependent",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
+   "region": "Switzerland",
+   "url": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
    "tickers": [],
    "zones": [
-    "prnewswire.com"
+    "swissinfo.ch"
    ]
   },
   {
-   "id": "gdelt:8bf7f540377a4b4b",
+   "id": "gdelt:904d6e89a41bd1d3",
    "source": "gdelt",
    "kind": "news-cyber",
    "ts": "2026-12-17T10:00:00+00:00",
@@ -2650,26 +2837,10 @@
    "lat": null,
    "lon": null,
    "region": "Australia",
-   "url": "https://www.maitlandmercury.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+   "url": "https://www.portstephensexaminer.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
    "tickers": [],
    "zones": [
-    "maitlandmercury.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:866c1b12615785cd",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Cyber risk belongs in Ghana bank boardrooms \u2013 Ghanamma . com",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Ghana",
-   "url": "https://www.ghanamma.com/2026/12/17/cyber-risk-belongs-in-ghanas-bank-boardrooms-24/",
-   "tickers": [],
-   "zones": [
-    "ghanamma.com"
+    "portstephensexaminer.com.au"
    ]
   },
   {
@@ -2689,55 +2860,7 @@
    ]
   },
   {
-   "id": "gdelt:58393178e5d6fc43",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Israel eases defense export licenses to Ukraine",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Israel",
-   "url": "http://www.jpost.com/defense-and-tech/article-918497",
-   "tickers": [],
-   "zones": [
-    "jpost.com"
-   ]
-  },
-  {
-   "id": "gdelt:5b3334190ce8a0bc",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "  An Incredibly Attractive Environment : How Trump Policies Have Changed the Manufacturing Landscape",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://townhall.com/columnists/henrypayne/2026/12/17/an-incredibly-attractive-environment-how-trump-policies-have-changed-the-manufacturing-landscape-n2688165",
-   "tickers": [],
-   "zones": [
-    "townhall.com"
-   ]
-  },
-  {
-   "id": "gdelt:f995f7af15a78f45",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
-   "tickers": [],
-   "zones": [
-    "thedailybeast.com"
-   ]
-  },
-  {
-   "id": "gdelt:f40bab351a401120",
+   "id": "gdelt:6789332ac8553a62",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-17T10:00:00+00:00",
@@ -2746,44 +2869,10 @@
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970570.html",
+   "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
    "tickers": [],
    "zones": [
     "prnewswire.com"
-   ]
-  },
-  {
-   "id": "gdelt:6aa4dd9501aa9a5a",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Nvidia , China and the Cost of Broken Trust",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://townhall.com/columnists/armstrongwilliams/2026/12/17/nvidia-china-and-the-cost-of-broken-trust-n2688201",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "townhall.com"
-   ]
-  },
-  {
-   "id": "gdelt:69e775ef20b9095d",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "title": "Data protection pleas as hoarding calls hosed down",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.westernadvocate.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down/",
-   "tickers": [],
-   "zones": [
-    "westernadvocate.com.au"
    ]
   },
   {
@@ -2835,6 +2924,102 @@
    ]
   },
   {
+   "id": "gdelt:f40bab351a401120",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970570.html",
+   "tickers": [],
+   "zones": [
+    "prnewswire.com"
+   ]
+  },
+  {
+   "id": "gdelt:69e775ef20b9095d",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Data protection pleas as hoarding calls hosed down",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.westernadvocate.com.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down/",
+   "tickers": [],
+   "zones": [
+    "westernadvocate.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:f995f7af15a78f45",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
+   "tickers": [],
+   "zones": [
+    "thedailybeast.com"
+   ]
+  },
+  {
+   "id": "gdelt:5b3334190ce8a0bc",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "  An Incredibly Attractive Environment : How Trump Policies Have Changed the Manufacturing Landscape",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://townhall.com/columnists/henrypayne/2026/12/17/an-incredibly-attractive-environment-how-trump-policies-have-changed-the-manufacturing-landscape-n2688165",
+   "tickers": [],
+   "zones": [
+    "townhall.com"
+   ]
+  },
+  {
+   "id": "gdelt:58393178e5d6fc43",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Israel eases defense export licenses to Ukraine",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Israel",
+   "url": "http://www.jpost.com/defense-and-tech/article-918497",
+   "tickers": [],
+   "zones": [
+    "jpost.com"
+   ]
+  },
+  {
+   "id": "gdelt:ac2ee2a7c8206a02",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "title": "Lithuania sees India - EU FTA coming into force in 6 - 7 months , expects major boost to bilateral trade : Ambassador Diana Mickeviciene",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://news.webindia123.com/news/Articles/World/20261217/4533990.html",
+   "tickers": [],
+   "zones": [
+    "news.webindia123.com"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.594a3aceeb115a79c2243aecbfaeeecd5e35c32b.002.1",
    "source": "nws",
    "kind": "storm",
@@ -2877,6 +3062,34 @@
    "zones": []
   },
   {
+   "id": "ofac:56736",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-16T21:23:36+00:00",
+   "title": "OFAC adds DAVIDSON, Danny (individual, ILLICIT-DRUGS-EO14059)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "ILLICIT-DRUGS-EO14059",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:56653",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-16T21:23:36+00:00",
+   "title": "OFAC adds MEDINA MARMOLEJO, Ricardo (individual, ILLICIT-DRUGS-EO14059)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "ILLICIT-DRUGS-EO14059",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
    "id": "ofac:56654",
    "source": "ofac",
    "kind": "sanction",
@@ -2910,34 +3123,6 @@
    "kind": "sanction",
    "ts": "2026-12-16T21:23:36+00:00",
    "title": "OFAC adds ELLIS, Sheikh Vashon (individual, ILLICIT-DRUGS-EO14059)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "ILLICIT-DRUGS-EO14059",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:56736",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds DAVIDSON, Danny (individual, ILLICIT-DRUGS-EO14059)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "ILLICIT-DRUGS-EO14059",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:56534",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD (entity, ILLICIT-DRUGS-EO14059)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -3003,6 +3188,20 @@
    "zones": []
   },
   {
+   "id": "ofac:56533",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-16T21:23:36+00:00",
+   "title": "OFAC adds BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED (entity, ILLICIT-DRUGS-EO14059)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "ILLICIT-DRUGS-EO14059",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
    "id": "ofac:56652",
    "source": "ofac",
    "kind": "sanction",
@@ -3017,25 +3216,11 @@
    "zones": []
   },
   {
-   "id": "ofac:56528",
+   "id": "ofac:56525",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds TOP NOTCH BUILDERS LIMITED (entity, ILLICIT-DRUGS-EO14059)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "ILLICIT-DRUGS-EO14059",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "ofac:56533",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED (entity, ILLICIT-DRUGS-EO14059)",
+   "title": "OFAC adds DAVIS, Riccardo Adolphus (individual, ILLICIT-DRUGS-EO14059)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -3092,6 +3277,20 @@
    "kind": "sanction",
    "ts": "2026-12-16T21:23:36+00:00",
    "title": "OFAC adds PPP INVESTMENTS AND CONSTRUCTION CO. LTD (entity, ILLICIT-DRUGS-EO14059)",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "ILLICIT-DRUGS-EO14059",
+   "url": "https://sanctionssearch.ofac.treas.gov/",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "ofac:56528",
+   "source": "ofac",
+   "kind": "sanction",
+   "ts": "2026-12-16T21:23:36+00:00",
+   "title": "OFAC adds TOP NOTCH BUILDERS LIMITED (entity, ILLICIT-DRUGS-EO14059)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -3171,20 +3370,6 @@
    "zones": []
   },
   {
-   "id": "ofac:56525",
-   "source": "ofac",
-   "kind": "sanction",
-   "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds DAVIS, Riccardo Adolphus (individual, ILLICIT-DRUGS-EO14059)",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "ILLICIT-DRUGS-EO14059",
-   "url": "https://sanctionssearch.ofac.treas.gov/",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "ofac:59353",
    "source": "ofac",
    "kind": "sanction",
@@ -3199,11 +3384,11 @@
    "zones": []
   },
   {
-   "id": "ofac:56653",
+   "id": "ofac:56534",
    "source": "ofac",
    "kind": "sanction",
    "ts": "2026-12-16T21:23:36+00:00",
-   "title": "OFAC adds MEDINA MARMOLEJO, Ricardo (individual, ILLICIT-DRUGS-EO14059)",
+   "title": "OFAC adds COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD (entity, ILLICIT-DRUGS-EO14059)",
    "magnitude": null,
    "lat": null,
    "lon": null,
@@ -3229,6 +3414,22 @@
    ]
   },
   {
+   "id": "gdelt:cc05166a048b595f",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-16T21:15:00+00:00",
+   "title": "Never trust the media and  expert when it comes to economic analyses and reports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.americanthinker.com/blog/2026/12/never-trust-the-media-and-experts-when-it-comes-to-economic-analyses-and-reports/",
+   "tickers": [],
+   "zones": [
+    "americanthinker.com"
+   ]
+  },
+  {
    "id": "gdelt:ff3018459399adef",
    "source": "gdelt",
    "kind": "news-trade",
@@ -3242,22 +3443,6 @@
    "tickers": [],
    "zones": [
     "azernews.az"
-   ]
-  },
-  {
-   "id": "gdelt:0462580bb6afcf8e",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-16T21:15:00+00:00",
-   "title": "Pete Hoekstra donates U . S . liquor to Canadian auction",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.cp24.com/news/world/2026/12/16/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction/",
-   "tickers": [],
-   "zones": [
-    "cp24.com"
    ]
   },
   {
@@ -3357,19 +3542,19 @@
    ]
   },
   {
-   "id": "gdelt:cc05166a048b595f",
+   "id": "gdelt:0462580bb6afcf8e",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-16T21:15:00+00:00",
-   "title": "Never trust the media and  expert when it comes to economic analyses and reports",
+   "title": "Pete Hoekstra donates U . S . liquor to Canadian auction",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.americanthinker.com/blog/2026/12/never-trust-the-media-and-experts-when-it-comes-to-economic-analyses-and-reports/",
+   "region": "Canada",
+   "url": "https://www.cp24.com/news/world/2026/12/16/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction/",
    "tickers": [],
    "zones": [
-    "americanthinker.com"
+    "cp24.com"
    ]
   },
   {
@@ -3705,7 +3890,23 @@
    ]
   },
   {
-   "id": "gdelt:94d3950de61aeb59",
+   "id": "gdelt:838ac22e5c3ad0c2",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-16T07:30:00+00:00",
+   "title": "Andy Burnham warns AI could stop people withdrawing cash from the bank",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.burytimes.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
+   "tickers": [],
+   "zones": [
+    "burytimes.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:334948f3d9162c59",
    "source": "gdelt",
    "kind": "news-sanctions",
    "ts": "2026-12-16T07:30:00+00:00",
@@ -3714,10 +3915,10 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.ipswichstar.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
+   "url": "https://www.newburytoday.co.uk/national/leak-of-uk-ambassador-s-note-on-trump-could-lead-to-criminal-sanctions-burnham-175606/",
    "tickers": [],
    "zones": [
-    "ipswichstar.co.uk"
+    "newburytoday.co.uk"
    ]
   },
   {
@@ -3785,6 +3986,22 @@
    ]
   },
   {
+   "id": "gdelt:94d3950de61aeb59",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-16T07:30:00+00:00",
+   "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions \u2013 Burnham",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.ipswichstar.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
+   "tickers": [],
+   "zones": [
+    "ipswichstar.co.uk"
+   ]
+  },
+  {
    "id": "gdelt:d53c8142f7abddef",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3798,38 +4015,6 @@
    "tickers": [],
    "zones": [
     "whtimes.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:838ac22e5c3ad0c2",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T07:30:00+00:00",
-   "title": "Andy Burnham warns AI could stop people withdrawing cash from the bank",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.burytimes.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
-   "tickers": [],
-   "zones": [
-    "burytimes.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:334948f3d9162c59",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-16T07:30:00+00:00",
-   "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions \u2013 Burnham",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.newburytoday.co.uk/national/leak-of-uk-ambassador-s-note-on-trump-could-lead-to-criminal-sanctions-burnham-175606/",
-   "tickers": [],
-   "zones": [
-    "newburytoday.co.uk"
    ]
   },
   {
@@ -3847,164 +4032,6 @@
    "zones": [
     "ghanamma.com"
    ]
-  },
-  {
-   "id": "gdelt:32f7da2707bc61f6",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "Underlying U . S . producer prices rise as energy shock lingers",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
-   "tickers": [],
-   "zones": [
-    "spokesman.com"
-   ]
-  },
-  {
-   "id": "gdelt:a2525a05ced86a90",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "A step forward | The Shillong Times",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
-   "tickers": [],
-   "zones": [
-    "theshillongtimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:32d36eac61ff0adf",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "Spokane colleges keep computers offline as security investigation continues",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://kxly920.com/2026/12/15/spokane-colleges-keep-computers-offline-as-security-investigation-continues/",
-   "tickers": [],
-   "zones": [
-    "kxly920.com"
-   ]
-  },
-  {
-   "id": "gdelt:81cb5349b92f77f5",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "NSW Police cyber attack : Hack forces websites down over fears of sensitive data leaks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.brisbanetimes.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html",
-   "tickers": [],
-   "zones": [
-    "brisbanetimes.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:27b0379df3e551ec",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "NSW Police cyber attack : Hack forces websites down over fears of sensitive data leaks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.theage.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html",
-   "tickers": [],
-   "zones": [
-    "theage.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:85051c4dfab9be2e",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "Energy giant latest victim of cyberattacks onslaught",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.manningrivertimes.com.au/story/9410167/energy-giant-latest-victim-of-cyberattacks-onslaught/",
-   "tickers": [],
-   "zones": [
-    "manningrivertimes.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:e374279677ee29e4",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "Energy giant latest victim of cyberattacks onslaught",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.batemansbaypost.com.au/story/9410167/energy-giant-latest-victim-of-cyberattacks-onslaught/",
-   "tickers": [],
-   "zones": [
-    "batemansbaypost.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:28e02d70c23271e5",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "Australia probes criminal links to cyberattacks , PM Albanese urges AI safeguards",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.thehindu.com/sci-tech/technology/australia-probes-criminal-links-to-cyberattacks-pm-albanese-urges-ai-safeguards/article71820828.ece",
-   "tickers": [],
-   "zones": [
-    "thehindu.com"
-   ]
-  },
-  {
-   "id": "gdelt:ac78cf1bbc41bed9",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-16T05:30:00+00:00",
-   "title": "  Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
-   "tickers": [],
-   "zones": [
-    "thehindu.com"
-   ]
-  },
-  {
-   "id": "usgs:us7000u6fx",
-   "source": "usgs",
-   "kind": "quake",
-   "ts": "2026-12-16T01:00:48+00:00",
-   "title": "M 5.7 - Bonin Islands, Japan region",
-   "magnitude": 5.7,
-   "lat": 27.4159,
-   "lon": 138.92,
-   "region": "Bonin Islands, Japan region",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-   "tickers": [],
-   "zones": []
   }
  ]
 }
