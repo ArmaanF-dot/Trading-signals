@@ -1,0 +1,37 @@
+name: dealings
+# One-off history build: UK director dealing notices since July 2016. Run by hand; it starts itself again
+# until every month is read. One request at a time.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: dealings
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py dealings
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/dealings
+          git diff --cached --quiet && exit 0
+          git commit -m "data: UK director dealings"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
+      - name: Carry on in a new run
+        if: hashFiles('data/dealings/more_to_do') != ''
+        run: gh workflow run dealings.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
