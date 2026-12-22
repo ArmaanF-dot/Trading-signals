@@ -17,7 +17,8 @@ UA = {"User-Agent": "Mozilla/5.0 (research script)"}
 OUT = Path("data/trusts")
 FIELDS = {"EPICCode": "epic", "Name": "name", "ISIN": "isin", "SectorName": "sector", "ClosingPrice": "price",
           "NAVFAIRCUM": "nav", "DiscFairCum": "discount", "Bid": "bid", "Ask": "ask", "MarketCap": "mcap",
-          "AvgValTrd1M": "traded_1m", "TradedCCY": "ccy", "WindupProv": "windup"}
+          "AvgValTrd1M": "traded_1m", "SPTR1Y": "price_tr_1y", "SPTR3Y": "price_tr_3y",
+          "NAVTR1Y": "nav_tr_1y", "TradedCCY": "ccy", "WindupProv": "windup"}
 EXIT_WORDS = re.compile(r"wind-?down|winding[- ]up|wound up|liquidat|realisation of (?:its|the) (?:assets|portfolio)|administration", re.I)
 
 
@@ -45,7 +46,7 @@ def parse(page: str) -> pd.DataFrame:
             row["exiting"] = bool(EXIT_WORDS.search(row["windup"])) and "continuation" not in row["windup"].lower()
             out[(row["epic"], row["isin"])] = row
     d = pd.DataFrame(out.values())
-    for k in ("price", "nav", "discount", "bid", "ask", "mcap", "traded_1m"):
+    for k in ("price", "nav", "discount", "bid", "ask", "mcap", "traded_1m", "price_tr_1y", "price_tr_3y", "nav_tr_1y"):
         if k in d:
             d[k] = pd.to_numeric(d[k], errors="coerce")
     return d
@@ -87,6 +88,12 @@ def backfill(budget_min: float = 90) -> None:
     seen_path = OUT / "wayback_seen.csv"
     done = set(pd.read_csv(seen_path)["week"]) if seen_path.exists() else set()
     todo = [(w, *weeks[w]) for w in sorted(weeks) if w not in done]
+    p = OUT / "wayback.csv.gz"
+    if p.exists():
+        old = pd.read_csv(p, dtype=str)
+        if "price_tr_1y" not in old:  # history saved before total returns were kept: re-read just the weeks that had data
+            have = set(pd.to_datetime(old["date"]).dt.strftime("%G-%V"))
+            todo = [x for x in todo if x[0] in have]
     print(f"{len(cdx)} archive copies, {len(weeks)} weeks, {len(todo)} still to do", flush=True)
     parts, seen = [], []
 
@@ -125,7 +132,6 @@ def backfill(budget_min: float = 90) -> None:
             save()
         time.sleep(1.5)
     save()
-    p = OUT / "wayback.csv.gz"
     if p.exists():
         d = pd.read_csv(p, dtype=str)
         print(f"{d['date'].nunique()} dates, {d['date'].min()} to {d['date'].max()}, trusts {d['epic'].nunique()}, "
