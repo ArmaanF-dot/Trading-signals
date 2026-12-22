@@ -30,3 +30,14 @@ def test_locked_profit(tmp_path, monkeypatch):
     assert list(t["ticker"]) == ["X"]
     assert t["usd_base"].iloc[0] == 99 * 1.0 - study.COST
     assert t["usd_hold"].iloc[0] == 99 * -1.0 - study.COST
+
+
+def test_watch_open_and_render():
+    from edge.oddlot import watch
+    today = pd.Timestamp("2026-12-22")
+    live = dict(filed="2026-12-14", ticker="X", name="X", kind="fixed", lo=10.0, hi=10.0, expiry="2027-01-15", url="https://www.sec.gov/x")
+    done = {**live, "ticker": "Y", "filed": "2026-10-01", "expiry": "2026-10-30"}
+    stale = {**live, "ticker": "Z", "filed": "2026-11-01", "expiry": float("nan")}
+    assert watch.is_open(live, today) and not watch.is_open(done, today) and not watch.is_open(stale, today)
+    md = watch.render(pd.DataFrame([live, done, stale]), {"X": 9.0}, today)
+    assert "| X |" in md and "+11.1%" in md and "$99" in md and "| Y |" not in md
