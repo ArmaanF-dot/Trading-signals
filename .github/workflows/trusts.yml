@@ -1,29 +1,30 @@
 name: trusts
 # Daily snapshot of UK investment trust prices, net asset values and discounts (AIC public page).
-# Run by hand with backfill=true to rebuild history from Internet Archive copies.
+# Run by hand with another task to rebuild history.
 on:
   schedule:
     - cron: "10 19 * * 1-5"
   workflow_dispatch:
     inputs:
-      backfill:
-        description: "Rebuild history from the Internet Archive"
-        type: boolean
-        default: false
+      task:
+        description: "trusts = today's snapshot, trusts-backfill = Internet Archive history, trusts-rns = announcement headlines"
+        type: choice
+        options: [trusts, trusts-backfill, trusts-rns]
+        default: trusts
 permissions:
   contents: write
 concurrency:
-  group: trusts-data
+  group: trusts-${{ inputs.task || 'trusts' }}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11", cache: pip}
       - run: pip install -r requirements.txt
-      - run: python run.py ${{ inputs.backfill && 'trusts-backfill' || 'trusts' }}
+      - run: python run.py ${{ inputs.task || 'trusts' }}
         env:
           PYTHONUNBUFFERED: "1"
       - name: Commit data

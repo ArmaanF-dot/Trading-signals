@@ -39,3 +39,12 @@ def test_backfill_saves_and_resumes(tmp_path, monkeypatch):
     assert len(calls) == 3 and (tmp_path / "wayback.csv.gz").exists()
     collect.backfill()
     assert len(calls) == 4  # only the index is fetched again
+
+
+def test_rns_rows():
+    from edge.trusts import rns
+    row = '<tr><td>04 Mar 2025</td><td>03:15 PM</td><td>RNS</td><td><a href="https://x/announcement/rns/a--hot/b/1">{}</a></td></tr>'
+    d = rns.parse("<table>" + row.format("Proposed Managed Wind-Down &amp; Circular") + row.format("Net Asset Value(s)") + "</table>")
+    assert list(d["headline"]) == ["Proposed Managed Wind-Down & Circular", "Net Asset Value(s)"]
+    assert str(d["when"][0]) == "2025-03-04 15:15:00" and d["url"][0].endswith("/1")
+    assert list(d["headline"].str.contains(rns.ROUTINE)) == [False, True]
