@@ -14,3 +14,28 @@ def test_parse_embedded_data():
     assert len(d) == 2 and d.loc["AAA", "discount"] == -10.0 and d.loc["BBB", "price"] == 101
     assert d.loc["AAA", "exiting"] and not d.loc["BBB", "exiting"]
     assert parse("<html>nothing</html>").empty
+
+
+def test_backfill_saves_and_resumes(tmp_path, monkeypatch):
+    from edge.trusts import collect
+    rows = [{"EPICCode": f"T{i}", "Name": f"T{i}", "ISIN": f"GB{i}", "ClosingPrice": 90, "NAVFAIRCUM": 100.0, "DiscFairCum": -10.0}
+            for i in range(60)]
+    page = f'<script type="application/json">{json.dumps({"basic": rows})}</script>'
+    calls = []
+
+    class R:
+        status_code, text = 200, page
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return [["timestamp", "original"], ["20240102000000", "u"], ["20240110000000", "u"]]
+
+    monkeypatch.setattr(collect, "OUT", tmp_path)
+    monkeypatch.setattr(collect.time, "sleep", lambda s: None)
+    monkeypatch.setattr(collect.requests, "get", lambda url, **k: calls.append(url) or R())
+    collect.backfill()
+    assert len(calls) == 3 and (tmp_path / "wayback.csv.gz").exists()
+    collect.backfill()
+    assert len(calls) == 4  # only the index is fetched again
