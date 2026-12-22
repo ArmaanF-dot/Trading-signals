@@ -61,9 +61,11 @@ def render(log: pd.DataFrame, px: dict, today: pd.Timestamp) -> str:
         p = px.get(r["ticker"])
         gap = r["lo"] / p - 1 if p else None
         price = f"{r['lo']:.2f}" if r["kind"] == "fixed" else f"{r['lo']:.2f} to {r['hi']:.2f}"
-        L.append(f"| {r['filed']} | {r['ticker']} | {r['kind']} | {price} | {'' if not p else f'{p:.2f}'} | "
-                 f"{'' if gap is None else f'{gap:+.1%}'} | {'' if gap is None else f'${SHARES * (r['lo'] - p):,.0f}'} | "
-                 f"{'' if pd.isna(r['expiry']) else r['expiry']} | [link]({r['url']}) |")
+        px_s = "" if not p else f"{p:.2f}"
+        gap_s = "" if gap is None else f"{gap:+.1%}"
+        usd_s = "" if gap is None else f"${SHARES * (r['lo'] - p):,.0f}"
+        exp_s = "" if pd.isna(r["expiry"]) else r["expiry"]
+        L.append("| " + " | ".join([str(r["filed"]), r["ticker"], r["kind"], price, px_s, gap_s, usd_s, str(exp_s), f"[link]({r['url']})"]) + " |")
         n += 1
     if not n:
         L.append("| | none open | | | | | | | |")
