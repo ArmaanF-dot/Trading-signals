@@ -48,3 +48,15 @@ def test_rns_rows():
     assert list(d["headline"]) == ["Proposed Managed Wind-Down & Circular", "Net Asset Value(s)"]
     assert str(d["when"][0]) == "2025-03-04 15:15:00" and d["url"][0].endswith("/1")
     assert list(d["headline"].str.contains(rns.ROUTINE)) == [False, True]
+
+
+def test_value_counts_redemptions_and_cash():
+    import pandas as pd
+
+    from edge.trusts.study import value
+    t = pd.Timestamp
+    led = pd.DataFrame([("2024-01-01", "cash", 1, 50.0), ("2024-02-01", "redeem", .5, 100.0), ("2024-03-01", "cash", 1, 10.0), ("2024-06-01", "final", 1, 20.0)],
+                       columns=["date", "kind", "fraction", "amount"]).assign(date=lambda x: pd.to_datetime(x["date"]))
+    px = pd.Series([80.0, 60.0], index=[t("2024-01-15"), t("2024-04-01")])
+    assert value(led, px, t("2024-01-15"), t("2024-04-02")) == 50 + 5 + 30  # the January payout came before entry
+    assert value(led, px, t("2024-01-15"), t("2025-01-01")) == 50 + 5 + 10
