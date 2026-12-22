@@ -1,0 +1,37 @@
+name: trusts
+# Daily snapshot of UK investment trust prices, net asset values and discounts (AIC public page).
+# Run by hand with backfill=true to rebuild history from Internet Archive copies.
+on:
+  schedule:
+    - cron: "10 19 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Rebuild history from the Internet Archive"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: trusts-data
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py ${{ inputs.backfill && 'trusts-backfill' || 'trusts' }}
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Commit data
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/trusts
+          git diff --cached --quiet && exit 0
+          git commit -m "data: UK investment trusts"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
