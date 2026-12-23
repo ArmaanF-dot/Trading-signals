@@ -2,7 +2,7 @@
 
 Info only. Companies buying back their own shares that take holders of fewer than 100 shares in full. A positive gap means the lowest price the company can pay is above the latest close. In the study (reports/oddlot_study.md) gaps of 1% or more made about $89 a deal on 99 shares. Terms are read from the filing by pattern matching: open the filing and check the price, the expiry, the odd-lot wording, the conditions and your broker's deadline before doing anything.
 
-Updated 2026-12-22. Offers logged: 3.
+Updated 2026-12-23. Offers logged: 3.
 
 | Filed | Ticker | Type | Offer price | Latest close | Gap now | On 99 shares | Expiry read | Filing |
 |---|---|---|---|---|---|---|---|---|
