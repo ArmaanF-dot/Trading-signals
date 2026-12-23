@@ -6,19 +6,19 @@
    "signal": "Form 4 clusters",
    "side": "long",
    "cost": 0.025,
-   "logged": 23,
-   "priced": 0,
+   "logged": 26,
+   "priced": 1,
    "ready": false,
    "sizing": {
     "leverage": 0.0,
-    "text": "None: 0 priced signals, too few to judge (need 30)."
+    "text": "None: 1 priced signals, too few to judge (need 30)."
    }
   },
   {
    "signal": "FCA short rises, shorted",
    "side": "short",
    "cost": 0.017,
-   "logged": 667,
+   "logged": 723,
    "priced": 0,
    "ready": false,
    "sizing": {
