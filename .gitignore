@@ -10,3 +10,4 @@ live_runs/
 .venv-live/
 data/wacky_raw/
 data/dealings/more_to_do
+data/dealings/events.csv.gz

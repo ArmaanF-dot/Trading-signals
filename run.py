@@ -108,6 +108,9 @@ def study_runner(what: str, argv: list[str]):
     if what == "dealings":
         from edge.rns import dealings
         return dealings.main
+    if what == "dealings-study":
+        from edge.rns import dealings_study
+        return dealings_study.main
     if what == "trusts":
         from edge.trusts import collect as trusts_collect
         return trusts_collect.main

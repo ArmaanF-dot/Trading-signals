@@ -206,3 +206,42 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+TAKEOVER = r"scheme (?:of arrangement )?(?:becomes |is |now )?effective|scheme effective|court sanction|wholly unconditional|" \
+           r"unconditional in all respects|compulsory acquisition|recommended (?:cash |final )?(?:offer|acquisition)|form 8"
+FAILED = r"administrat|liquidat|winding[- ]up|insolven|receiver"
+GONE = r"cancellation|delisting|de-listing"
+
+
+def fate(headlines: pd.DataFrame) -> str:
+    """What became of a company Yahoo no longer prices, from its last 50 announcement headlines."""
+    if headlines.empty:
+        return "unknown"
+    if headlines["when"].max() >= pd.Timestamp.today() - pd.Timedelta(days=120):
+        return "still reporting"
+    h = " | ".join(headlines["headline"].head(30)).lower()
+    if re.search(FAILED, h):
+        return "failed"
+    if re.search(TAKEOVER, h):
+        return "taken over"
+    return "left the market" if re.search(GONE, h) else "unknown"
+
+
+def fates(epics: list[str]) -> pd.DataFrame:
+    """Reads one public company page per unpriced company (cached in data/dealings/fates.csv)."""
+    from edge.trusts.rns import parse
+    path = OUT / "fates.csv"
+    old = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame(columns=["epic", "fate", "last"])
+    rows = old.to_dict("records")
+    for e in sorted(set(epics) - set(old["epic"])):
+        try:
+            r = requests.get(f"https://www.investegate.co.uk/company/{e}", headers={"User-Agent": "Mozilla/5.0 (research script)"}, timeout=40)
+            h = parse(r.text) if r.status_code == 200 and "/company/" in r.url else parse("")
+        except requests.RequestException:
+            continue
+        rows.append({"epic": e, "fate": fate(h), "last": str(h["when"].max().date()) if len(h) else ""})
+        time.sleep(0.6)
+    out = pd.DataFrame(rows)
+    out.to_csv(path, index=False)
+    return out
