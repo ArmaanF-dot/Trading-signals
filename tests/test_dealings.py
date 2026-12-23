@@ -40,3 +40,16 @@ def test_day_rows_keep_only_dealing_notices():
 
 def test_months_are_a_fixed_shuffle():
     assert d.months() == d.months() and len(set(d.months())) == 125
+
+
+def test_stated_price_and_fate():
+    import pandas as pd
+    from edge.rns import dealings_study as s
+    assert s.stated("Price(s) Volume(s) £1.62 15,000") == 1.62 and abs(s.stated("16.4 pence 20,000") - 0.164) < 1e-9
+    assert s.stated("320 150,000") != s.stated("320 150,000")  # no currency mark: not a number
+    old = pd.Timestamp("2021-03-01")
+    h = lambda *t: pd.DataFrame({"when": [old] * len(t), "headline": list(t)})
+    assert s.fate(h("Appointment of Administrators", "Suspension")) == "failed"
+    assert s.fate(h("Scheme of arrangement becomes effective", "Form 8.3")) == "taken over"
+    assert s.fate(h("Cancellation of admission to AIM")) == "left the market"
+    assert s.ticker("BT.A") == "BT-A.L" and s.ticker("HL.") == "HL.L"
