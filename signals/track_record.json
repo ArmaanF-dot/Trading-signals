@@ -6,7 +6,7 @@
    "signal": "Form 4 clusters",
    "side": "long",
    "cost": 0.025,
-   "logged": 26,
+   "logged": 28,
    "priced": 1,
    "ready": false,
    "sizing": {
@@ -18,13 +18,33 @@
    "signal": "FCA short rises, shorted",
    "side": "short",
    "cost": 0.017,
-   "logged": 723,
-   "priced": 0,
-   "ready": false,
+   "logged": 752,
+   "priced": 39,
+   "ready": true,
+   "study": "FCA short rises, shorted",
+   "period": "1 months",
+   "months": 1,
+   "net": {
+    "n": 1,
+    "ann": null,
+    "vol": null,
+    "sharpe": null,
+    "t": null,
+    "maxdd": null
+   },
+   "edge": {
+    "n": 1,
+    "ann": null,
+    "vol": null,
+    "sharpe": null,
+    "t": null,
+    "maxdd": null
+   },
    "sizing": {
     "leverage": 0.0,
-    "text": "None: 0 priced signals, too few to judge (need 30)."
-   }
+    "text": "None: 1 months is too short a record to size from (need 36)."
+   },
+   "note": ""
   },
   {
    "signal": "UK combo",
