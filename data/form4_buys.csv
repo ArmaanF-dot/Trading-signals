@@ -1266,3 +1266,17 @@ accession,form_type,issuer_cik,issuer,ticker,owner_cik,owner,role,is_director,is
 0001213900-26-132562,4,0001815609,Primark Meketa Private Equity Investments Fund,PMPEX,0001816972,Kearns Sean,Director,True,False,,False,2023-11-17,1298.658,11.94,15505.98,2026-12-23
 0001213900-26-132562,4,0001815609,Primark Meketa Private Equity Investments Fund,PMPEX,0001816972,Kearns Sean,Director,True,False,,False,2023-12-29,173.642,12.27,2130.59,2026-12-23
 0001213900-26-132562,4,0001815609,Primark Meketa Private Equity Investments Fund,PMPEX,0001816972,Kearns Sean,Director,True,False,,False,2023-12-29,7.332,13.28,97.37,2026-12-23
+0001493152-26-058263,4,0001593001,"NightFood Holdings, Inc.",NGTF,0001637454,CHAN JIMMY,Chief Executive Officer,False,True,Chief Executive Officer,False,2025-07-25,1000.0,0.01,10.0,2026-12-24
+0001193125-26-508951,4,0001802883,"Agora, Inc.",API,0001843236,Zhao Bin,"Chief Executive Officer, Director",True,True,Chief Executive Officer,False,2026-12-22,13822.0,3.9914,55169.13,2026-12-24
+0001193125-26-508951,4,0001802883,"Agora, Inc.",API,0001843236,Zhao Bin,"Chief Executive Officer, Director",True,True,Chief Executive Officer,False,2026-12-23,9850.0,4.0622,40012.67,2026-12-24
+0001628280-26-081191,4,0001909747,Jushi Holdings Inc.,JUSH,0001455939,Cacioppo James,"Chief Executive Officer, Director, 10% owner",True,True,Chief Executive Officer,True,2026-12-23,500000.0,0.246,123000.0,2026-12-24
+0001398344-26-022224,4,0001551047,Bluerock Private Real Estate Fund,BPRE,0001111908,KAMFAR RAMIN,Director,True,False,,False,2026-12-21,75000.0,11.5447,865852.5,2026-12-24
+0001398344-26-022224,4,0001551047,Bluerock Private Real Estate Fund,BPRE,0001111908,KAMFAR RAMIN,Director,True,False,,False,2026-12-22,75000.0,11.5869,869017.5,2026-12-24
+0001398344-26-022224,4,0001551047,Bluerock Private Real Estate Fund,BPRE,0001111908,KAMFAR RAMIN,Director,True,False,,False,2026-12-23,65000.0,11.5067,747935.5,2026-12-24
+0001140361-26-049487,4,0000718332,"RAVE RESTAURANT GROUP, INC.",RAVE,0002016566,Rooney Jay,Interim President and CFO,False,True,Interim President and CFO,False,2026-12-21,10000.0,2.14,21400.0,2026-12-24
+0001140361-26-049487,4,0000718332,"RAVE RESTAURANT GROUP, INC.",RAVE,0002016566,Rooney Jay,Interim President and CFO,False,True,Interim President and CFO,False,2026-12-22,20000.0,2.3,46000.0,2026-12-24
+0001140361-26-049487,4,0000718332,"RAVE RESTAURANT GROUP, INC.",RAVE,0002016566,Rooney Jay,Interim President and CFO,False,True,Interim President and CFO,False,2026-12-23,20000.0,2.25,45000.0,2026-12-24
+0001193125-26-508899,4,0001567892,Keenova Therapeutics plc,NONE,0001332784,"Silver Point Capital, L.P.",10% owner,False,False,,True,2026-12-21,157000.0,87.5,13737500.0,2026-12-24
+0001193125-26-508899,4,0001567892,Keenova Therapeutics plc,NONE,0001029625,MULE EDWARD A,10% owner,False,False,,True,2026-12-21,157000.0,87.5,13737500.0,2026-12-24
+0001193125-26-508899,4,0001567892,Keenova Therapeutics plc,NONE,0001382617,O'Shea Robert J,10% owner,False,False,,True,2026-12-21,157000.0,87.5,13737500.0,2026-12-24
+0000023795-26-000005,4,0001786117,"Alpine Income Property Trust, Inc.",PINE,0000023795,"CTO Realty Growth, Inc.",10% owner,False,False,,True,2026-12-21,1875.0,16.0995,30186.56,2026-12-24
