@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from edge.settle import fetch, study
+from edge.settle import fetch, study, twoup
 
 
 def test_rule_wording():
@@ -36,3 +36,13 @@ def test_hedge():
     assert np.isclose(study.hedge_ev(1, 0.5, 0, 0, 0, 0), 0)
     assert np.isclose(study.hedge_ev(1, 0.5, 0, 0.02, 0.02, 0.01), 0.02 * 1 + 0.01 * 1)
     assert study.breakeven(0.5, 0.02, 0.02, 0.015, 0.005) < study.breakeven(0.5, 0.02, 0, 0, 0)
+
+
+def test_two_up():
+    assert twoup.two_up(2, 0, 2, 2) == 1
+    assert twoup.two_up(0, 0, 1, 1) == 0
+    # two goals each, all in the second half: 2 of the 6 orders have either side two up, 1 of them this side
+    assert np.isclose(twoup.two_up(0, 0, 2, 2), 1 / 6)
+    assert twoup.next_tick(1.99) == 2.0 and twoup.next_tick(3.0) == 3.05
+    x = pd.DataFrame({"back": [2.0], "lay": [2.0], "both": [0.0]})
+    assert np.isclose(twoup.value(x, 0)[0], 0) and np.isclose(twoup.value(x, 0, 1)[0], 2)
