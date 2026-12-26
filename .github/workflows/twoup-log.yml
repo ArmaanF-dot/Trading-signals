@@ -1,0 +1,30 @@
+name: twoup-log
+# Paper log of the bet365 two-goals-up idea, from football-data.co.uk fixtures and results. Paper only.
+on:
+  schedule:
+    - cron: "35 10 * * *"
+    - cron: "35 17 * * 2,5"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python run.py twoup-log
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Commit log
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add data/settle/twoup_log.csv signals/two_up_paper.md
+          git diff --cached --quiet && exit 0
+          git commit -m "data: two-up paper log"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
