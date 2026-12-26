@@ -1,25 +1,95 @@
 {
- "generated_at": "2026-12-25T19:00:16+00:00",
+ "generated_at": "2026-12-26T06:39:07+00:00",
  "window_days": 7,
  "counts": {
-  "nws": 212,
-  "gdelt": 156,
-  "ofac": 33,
-  "usgs": 12,
+  "nws": 205,
+  "gdelt": 137,
+  "usgs": 8,
   "eonet": 2
  },
  "items": [
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
+   "id": "nws:urn:oid:2.49.0.1.840.0.be5b3fa1ecb534ba4850f8c98b5a352b828044d0.001.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-25T10:10:00-08:00",
-   "title": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+   "ts": "2026-12-25T15:20:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 3:20PM PST until December 26 at 4:00PM PST by NWS Eureka CA",
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
+   "region": "Northeastern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.be5b3fa1ecb534ba4850f8c98b5a352b828044d0.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.849a765857d19ef8d8670a235a8a8e8b810ce498.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T14:36:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 2:36PM PST until December 26 at 10:00PM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.849a765857d19ef8d8670a235a8a8e8b810ce498.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "usgs:us7000u8jv",
+   "source": "usgs",
+   "kind": "quake",
+   "ts": "2026-12-25T21:52:23+00:00",
+   "title": "M 5.5 - 199 km N of Palu, Indonesia",
+   "magnitude": 5.5,
+   "lat": 0.8933,
+   "lon": 119.93,
+   "region": "199 km N of Palu, Indonesia",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T12:08:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 12:08PM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-500",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T12:08:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 12:08PM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -48,16 +118,16 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.13c7ff5c0ef78f0d87c3ce4b94f56968f0a0f22c.001.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-25T10:05:00-08:00",
-   "title": "Winter Storm Warning issued December 25 at 10:05AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+   "ts": "2026-12-25T10:10:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13c7ff5c0ef78f0d87c3ce4b94f56968f0a0f22c.001.1",
+   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
    "tickers": [
     "PCG",
     "EIX"
@@ -86,6 +156,25 @@
    ]
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.13c7ff5c0ef78f0d87c3ce4b94f56968f0a0f22c.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T10:05:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 10:05AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13c7ff5c0ef78f0d87c3ce4b94f56968f0a0f22c.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.c5e4f8bd7f27a9d31a522f2b4137846f0dd10639.001.2",
    "source": "nws",
    "kind": "storm",
@@ -105,35 +194,19 @@
    ]
   },
   {
-   "id": "gdelt:5a4b9806218c2c11",
+   "id": "gdelt:0d12bc832d9f5b3d",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-trade",
    "ts": "2026-12-25T12:00:00+00:00",
-   "title": "Hackers using AI target weakest systems , Cloudflare warns",
+   "title": "Switching Business Energy Suppliers for Small Businesses ( 2026 ): Love Energy Savings Reviewed for Simplifying the Energy Switching Process by Expert Consumers",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "India",
-   "url": "http://www.calcuttanews.net/news/279521515/hackers-using-ai-target-weakest-systems-cloudflare-warns",
+   "region": "United States",
+   "url": "https://www.prnewswire.com/news-releases/switching-business-energy-suppliers-for-small-businesses-2026-love-energy-savings-reviewed-for-simplifying-the-energy-switching-process-by-expert-consumers-302974705.html",
    "tickers": [],
    "zones": [
-    "calcuttanews.net"
-   ]
-  },
-  {
-   "id": "gdelt:34874067161a1e46",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-25T12:00:00+00:00",
-   "title": "AI hacking tools fuel surge in cyberattack calls , Cloudflare says",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Ireland",
-   "url": "http://www.irishsun.com/news/279521515/ai-hacking-tools-fuel-surge-in-cyberattack-calls-cloudflare-says",
-   "tickers": [],
-   "zones": [
-    "irishsun.com"
+    "prnewswire.com"
    ]
   },
   {
@@ -169,38 +242,6 @@
    ]
   },
   {
-   "id": "gdelt:19f608cb054748cb",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-25T12:00:00+00:00",
-   "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
-   "tickers": [],
-   "zones": [
-    "newsweek.com"
-   ]
-  },
-  {
-   "id": "gdelt:0d12bc832d9f5b3d",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-25T12:00:00+00:00",
-   "title": "Switching Business Energy Suppliers for Small Businesses ( 2026 ): Love Energy Savings Reviewed for Simplifying the Energy Switching Process by Expert Consumers",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.prnewswire.com/news-releases/switching-business-energy-suppliers-for-small-businesses-2026-love-energy-savings-reviewed-for-simplifying-the-energy-switching-process-by-expert-consumers-302974705.html",
-   "tickers": [],
-   "zones": [
-    "prnewswire.com"
-   ]
-  },
-  {
    "id": "gdelt:c5abe4fe3fc877c3",
    "source": "gdelt",
    "kind": "news-trade",
@@ -214,6 +255,54 @@
    "tickers": [],
    "zones": [
     "wuft.org"
+   ]
+  },
+  {
+   "id": "gdelt:5a4b9806218c2c11",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-25T12:00:00+00:00",
+   "title": "Hackers using AI target weakest systems , Cloudflare warns",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "http://www.calcuttanews.net/news/279521515/hackers-using-ai-target-weakest-systems-cloudflare-warns",
+   "tickers": [],
+   "zones": [
+    "calcuttanews.net"
+   ]
+  },
+  {
+   "id": "gdelt:34874067161a1e46",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-25T12:00:00+00:00",
+   "title": "AI hacking tools fuel surge in cyberattack calls , Cloudflare says",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ireland",
+   "url": "http://www.irishsun.com/news/279521515/ai-hacking-tools-fuel-surge-in-cyberattack-calls-cloudflare-says",
+   "tickers": [],
+   "zones": [
+    "irishsun.com"
+   ]
+  },
+  {
+   "id": "gdelt:19f608cb054748cb",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-25T12:00:00+00:00",
+   "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
+   "tickers": [],
+   "zones": [
+    "newsweek.com"
    ]
   },
   {
@@ -236,21 +325,19 @@
    ]
   },
   {
-   "id": "gdelt:6e2fa4980509fee9",
+   "id": "gdelt:6dad2502b8d9bc1c",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+   "title": "Macron calls on Iranian president to stop  hostile action against France \u2013 Ghanamma . com",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "India",
-   "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
-   "tickers": [
-    "NVDA"
-   ],
+   "region": "Ghana",
+   "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+   "tickers": [],
    "zones": [
-    "livemint.com"
+    "ghanamma.com"
    ]
   },
   {
@@ -270,6 +357,24 @@
    ]
   },
   {
+   "id": "gdelt:6e2fa4980509fee9",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-25T10:15:00+00:00",
+   "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "livemint.com"
+   ]
+  },
+  {
    "id": "gdelt:d1c40d184f0aa307",
    "source": "gdelt",
    "kind": "news-trade",
@@ -283,38 +388,6 @@
    "tickers": [],
    "zones": [
     "isp.netscape.com"
-   ]
-  },
-  {
-   "id": "gdelt:075253157299f032",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Trump says he will sign a bill curbing China access to advanced US computing chips",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://isp.netscape.com:443/news/world/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
-   "tickers": [],
-   "zones": [
-    "isp.netscape.com"
-   ]
-  },
-  {
-   "id": "gdelt:6f401d31457ec582",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-25T10:15:00+00:00",
-   "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/",
-   "tickers": [],
-   "zones": [
-    "fool.com"
    ]
   },
   {
@@ -350,19 +423,35 @@
    ]
   },
   {
-   "id": "gdelt:6dad2502b8d9bc1c",
+   "id": "gdelt:075253157299f032",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-trade",
    "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Macron calls on Iranian president to stop  hostile action against France \u2013 Ghanamma . com",
+   "title": "Trump says he will sign a bill curbing China access to advanced US computing chips",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Ghana",
-   "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+   "region": "United States",
+   "url": "https://isp.netscape.com:443/news/world/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
    "tickers": [],
    "zones": [
-    "ghanamma.com"
+    "isp.netscape.com"
+   ]
+  },
+  {
+   "id": "gdelt:6f401d31457ec582",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-25T10:15:00+00:00",
+   "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/",
+   "tickers": [],
+   "zones": [
+    "fool.com"
    ]
   },
   {
@@ -408,25 +497,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-24T22:12:00-08:00",
-   "title": "Winter Storm Warning issued December 24 at 10:12PM PST until December 26 at 10:00PM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.1",
    "source": "nws",
    "kind": "storm",
@@ -437,6 +507,25 @@
    "lon": null,
    "region": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-24T22:12:00-08:00",
+   "title": "Winter Storm Warning issued December 24 at 10:12PM PST until December 26 at 10:00PM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd8cf6f18f627a00b67eed146ef9890b51c6dec7.003.2",
    "tickers": [
     "PCG",
     "EIX"
@@ -545,25 +634,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-24T11:00:00-08:00",
-   "title": "Winter Storm Warning issued December 24 at 11:00AM PST until December 27 at 10:00AM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-500",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
    "source": "nws",
    "kind": "storm",
@@ -574,6 +644,25 @@
    "lon": null,
    "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-24T11:00:00-08:00",
+   "title": "Winter Storm Warning issued December 24 at 11:00AM PST until December 27 at 10:00AM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-500",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -649,6 +738,20 @@
    ]
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-24T10:13:00-07:00",
+   "title": "Blizzard Warning issued December 24 at 10:13AM MST until December 25 at 3:00AM MST by NWS Great Falls MT",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Northern High Plains",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.001.1",
    "source": "nws",
    "kind": "storm",
@@ -663,18 +766,68 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-24T10:13:00-07:00",
-   "title": "Blizzard Warning issued December 24 at 10:13AM MST until December 25 at 3:00AM MST by NWS Great Falls MT",
-   "magnitude": "Extreme",
+   "id": "gdelt:533722506c0014d8",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "Ontario News Today : Snow squall alert , Lotto Max prize grows",
+   "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Northern High Plains",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c582656caa67b6d8cce4f0738f5497fa166c7c1.002.1",
+   "region": "Canada",
+   "url": "https://www.orangeville.com/news/ontario-news-today-dec-24-2026/article_44b8dfee-44b7-549a-b9fe-5b628ffa1b4e.html",
    "tickers": [],
-   "zones": []
+   "zones": [
+    "orangeville.com"
+   ]
+  },
+  {
+   "id": "gdelt:ca67819adca1299d",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "Ikea Canada says customers impacted by personal data breach",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Lebanon",
+   "url": "https://cedarnews.net/newstasks/1335108/ikea-canada-customers-says-impacted-personal-data/",
+   "tickers": [],
+   "zones": [
+    "cedarnews.net"
+   ]
+  },
+  {
+   "id": "gdelt:d28c20cb5a58dd52",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "China urges US to uphold stable economic , trade ties",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+   "tickers": [],
+   "zones": [
+    "pakistantoday.com.pk"
+   ]
+  },
+  {
+   "id": "gdelt:4c7d48a6c2602892",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "VOTE : Do you think humans are losing control of AI ? ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://cnycentral.com/question-of-the-day/vote-do-you-think-humans-are-losing-control-of-ai-artificial-intelligence-federal-regulation-cyberattack-openai-microsoft-question-of-the-day",
+   "tickers": [],
+   "zones": [
+    "cnycentral.com"
+   ]
   },
   {
    "id": "gdelt:1a9d14bc2308b9cf",
@@ -709,22 +862,6 @@
    ]
   },
   {
-   "id": "gdelt:f093fb0ecb3af300",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "",
-   "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
-   "tickers": [],
-   "zones": [
-    "toronto.citynews.ca"
-   ]
-  },
-  {
    "id": "gdelt:0c11165f03998ea7",
    "source": "gdelt",
    "kind": "news-trade",
@@ -741,35 +878,19 @@
    ]
   },
   {
-   "id": "gdelt:d28c20cb5a58dd52",
+   "id": "gdelt:f093fb0ecb3af300",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-24T16:45:00+00:00",
-   "title": "China urges US to uphold stable economic , trade ties",
+   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Pakistan",
-   "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+   "region": "",
+   "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
    "tickers": [],
    "zones": [
-    "pakistantoday.com.pk"
-   ]
-  },
-  {
-   "id": "gdelt:533722506c0014d8",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "Ontario News Today : Snow squall alert , Lotto Max prize grows",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.orangeville.com/news/ontario-news-today-dec-24-2026/article_44b8dfee-44b7-549a-b9fe-5b628ffa1b4e.html",
-   "tickers": [],
-   "zones": [
-    "orangeville.com"
+    "toronto.citynews.ca"
    ]
   },
   {
@@ -789,67 +910,67 @@
    ]
   },
   {
-   "id": "gdelt:ca67819adca1299d",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "Ikea Canada says customers impacted by personal data breach",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Lebanon",
-   "url": "https://cedarnews.net/newstasks/1335108/ikea-canada-customers-says-impacted-personal-data/",
-   "tickers": [],
-   "zones": [
-    "cedarnews.net"
-   ]
-  },
-  {
-   "id": "gdelt:4c7d48a6c2602892",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "VOTE : Do you think humans are losing control of AI ? ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://cnycentral.com/question-of-the-day/vote-do-you-think-humans-are-losing-control-of-ai-artificial-intelligence-federal-regulation-cyberattack-openai-microsoft-question-of-the-day",
-   "tickers": [],
-   "zones": [
-    "cnycentral.com"
-   ]
-  },
-  {
-   "id": "gdelt:1b0bd8925c252c56",
+   "id": "gdelt:f1fae90302f1f708",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-24T16:00:00+00:00",
-   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
+   "title": "US , China agree to extend trade truce for six months despite chip tensions",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+   "url": "https://www.newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/",
    "tickers": [],
    "zones": [
-    "wdsu.com"
+    "newstribune.com"
    ]
   },
   {
-   "id": "gdelt:69232295feda621c",
+   "id": "gdelt:6774d646c7f16096",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+   "title": "ReEmployCT Still Down As Of Wednesday , December 23 , Recovery Team Still Resolving Issues",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "url": "https://www.newtownbee.com/12242026/reemployct-still-down-as-of-wednesday-december-23-recovery-team-still-resolving-issues/",
    "tickers": [],
    "zones": [
-    "twincitiesnewstalk.iheart.com"
+    "newtownbee.com"
+   ]
+  },
+  {
+   "id": "gdelt:1744c586950ac407",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
+   "tickers": [],
+   "zones": [
+    "voanews.com"
+   ]
+  },
+  {
+   "id": "gdelt:dfd977e9048d2305",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "wspd.iheart.com"
    ]
   },
   {
@@ -866,6 +987,22 @@
    "tickers": [],
    "zones": [
     "wccfradio.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:69232295feda621c",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "twincitiesnewstalk.iheart.com"
    ]
   },
   {
@@ -901,6 +1038,22 @@
    ]
   },
   {
+   "id": "gdelt:1b0bd8925c252c56",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+   "tickers": [],
+   "zones": [
+    "wdsu.com"
+   ]
+  },
+  {
    "id": "gdelt:72a95047c0cb246f",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -917,54 +1070,6 @@
    ]
   },
   {
-   "id": "gdelt:f1fae90302f1f708",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "US , China agree to extend trade truce for six months despite chip tensions",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/",
-   "tickers": [],
-   "zones": [
-    "newstribune.com"
-   ]
-  },
-  {
-   "id": "gdelt:1744c586950ac407",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
-   "tickers": [],
-   "zones": [
-    "voanews.com"
-   ]
-  },
-  {
-   "id": "gdelt:6774d646c7f16096",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "ReEmployCT Still Down As Of Wednesday , December 23 , Recovery Team Still Resolving Issues",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.newtownbee.com/12242026/reemployct-still-down-as-of-wednesday-december-23-recovery-team-still-resolving-issues/",
-   "tickers": [],
-   "zones": [
-    "newtownbee.com"
-   ]
-  },
-  {
    "id": "gdelt:2660eb49b0b0a8f8",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -978,22 +1083,6 @@
    "tickers": [],
    "zones": [
     "timesofindia.indiatimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:dfd977e9048d2305",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-   "tickers": [],
-   "zones": [
-    "wspd.iheart.com"
    ]
   },
   {
@@ -1115,6 +1204,22 @@
    "zones": []
   },
   {
+   "id": "gdelt:929a6187c76dba5e",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Trump extends China trade truce , holding down tariffs",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+   "tickers": [],
+   "zones": [
+    "inquisitr.com"
+   ]
+  },
+  {
    "id": "gdelt:ab2ae8ce640a69ad",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1179,22 +1284,6 @@
    ]
   },
   {
-   "id": "gdelt:968613261aac9129",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 % ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
-   "tickers": [],
-   "zones": [
-    "businessinsider.com"
-   ]
-  },
-  {
    "id": "gdelt:a292e49862d209c2",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1211,19 +1300,19 @@
    ]
   },
   {
-   "id": "gdelt:929a6187c76dba5e",
+   "id": "gdelt:968613261aac9129",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Trump extends China trade truce , holding down tariffs",
+   "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 % ",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+   "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
    "tickers": [],
    "zones": [
-    "inquisitr.com"
+    "businessinsider.com"
    ]
   },
   {
@@ -1337,20 +1426,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T18:13:00-05:00",
-   "title": "Tornado Watch issued December 23 at 6:13PM EST until December 23 at 9:00PM EST by NWS Tallahassee FL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Houston, AL; Bay, FL; Calhoun, FL; Franklin, FL; Gadsden, FL; Gulf, FL; Jackson, FL; Jefferson, FL; Leon, FL; Liberty, FL; Madison, FL; Taylor, FL; Wakulla, FL;",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.003.1",
    "source": "nws",
    "kind": "storm",
@@ -1361,6 +1436,20 @@
    "lon": null,
    "region": "Apalachee Bay or Coastal Waters From Keaton Beach to Ochlockonee River Fl out to 20 Nm; St. Andrews Bay Waterways; Coastal waters from Okaloosa-Walton County Li",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.003.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-23T18:13:00-05:00",
+   "title": "Tornado Watch issued December 23 at 6:13PM EST until December 23 at 9:00PM EST by NWS Tallahassee FL",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Houston, AL; Bay, FL; Calhoun, FL; Franklin, FL; Gadsden, FL; Gulf, FL; Jackson, FL; Jefferson, FL; Leon, FL; Liberty, FL; Madison, FL; Taylor, FL; Wakulla, FL;",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
    "tickers": [],
    "zones": []
   },
@@ -1451,19 +1540,19 @@
    ]
   },
   {
-   "id": "gdelt:354530e681372309",
+   "id": "gdelt:8dc8b84c12d3c7dd",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-trade",
    "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Why the ACA marketplace seems to have fewer sign - ups during open enrollment",
+   "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.wvik.org/2026-12-23/why-the-aca-marketplace-seems-to-have-fewer-sign-ups-during-open-enrollment",
+   "region": "Iraq",
+   "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
    "tickers": [],
    "zones": [
-    "wvik.org"
+    "iraqsun.com"
    ]
   },
   {
@@ -1483,22 +1572,6 @@
    ]
   },
   {
-   "id": "gdelt:8dc8b84c12d3c7dd",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Iraq",
-   "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-   "tickers": [],
-   "zones": [
-    "iraqsun.com"
-   ]
-  },
-  {
    "id": "gdelt:c24cdea2221fce6c",
    "source": "gdelt",
    "kind": "news-trade",
@@ -1514,6 +1587,22 @@
    ],
    "zones": [
     "dailycaller.com"
+   ]
+  },
+  {
+   "id": "gdelt:354530e681372309",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-23T21:15:00+00:00",
+   "title": "Why the ACA marketplace seems to have fewer sign - ups during open enrollment",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wvik.org/2026-12-23/why-the-aca-marketplace-seems-to-have-fewer-sign-ups-during-open-enrollment",
+   "tickers": [],
+   "zones": [
+    "wvik.org"
    ]
   },
   {
@@ -1611,20 +1700,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:40:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 23 at 1:40PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Oswego; Jefferson; Lewis",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
    "source": "nws",
    "kind": "storm",
@@ -1635,6 +1710,20 @@
    "lon": null,
    "region": "Northern Erie; Genesee; Wyoming; Southern Erie",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-23T13:40:00-05:00",
+   "title": "Lake Effect Snow Warning issued December 23 at 1:40PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Oswego; Jefferson; Lewis",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
    "tickers": [],
    "zones": []
   },
@@ -1803,22 +1892,6 @@
    "zones": []
   },
   {
-   "id": "gdelt:37a9a7e7ad778fba",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-23T14:30:00+00:00",
-   "title": "Let grow wealth with local rice",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Ghana",
-   "url": "https://thebftonline.com/article/let-s-grow-wealth-with-local-rice",
-   "tickers": [],
-   "zones": [
-    "thebftonline.com"
-   ]
-  },
-  {
    "id": "gdelt:4927dfe2033b395e",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1832,6 +1905,22 @@
    "tickers": [],
    "zones": [
     "forbes.com"
+   ]
+  },
+  {
+   "id": "gdelt:37a9a7e7ad778fba",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-23T14:30:00+00:00",
+   "title": "Let grow wealth with local rice",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ghana",
+   "url": "https://thebftonline.com/article/let-s-grow-wealth-with-local-rice",
+   "tickers": [],
+   "zones": [
+    "thebftonline.com"
    ]
   },
   {
@@ -1910,20 +1999,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T06:36:00-05:00",
-   "title": "Tornado Watch issued December 23 at 6:36AM EST until December 23 at 1:00PM EST by NWS Tallahassee FL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Apalachee Bay or Coastal Waters From Keaton Beach to Ochlockonee River Fl out to 20 Nm; St. Andrews Bay Waterways; Coastal waters from Okaloosa-Walton County Li",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.001.1",
    "source": "nws",
    "kind": "storm",
@@ -1934,6 +2009,20 @@
    "lon": null,
    "region": "Geneva, AL; Houston, AL; Bay, FL; Calhoun, FL; Franklin, FL; Gadsden, FL; Gulf, FL; Holmes, FL; Jackson, FL; Jefferson, FL; Leon, FL; Liberty, FL; Wakulla, FL; ",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-23T06:36:00-05:00",
+   "title": "Tornado Watch issued December 23 at 6:36AM EST until December 23 at 1:00PM EST by NWS Tallahassee FL",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Apalachee Bay or Coastal Waters From Keaton Beach to Ochlockonee River Fl out to 20 Nm; St. Andrews Bay Waterways; Coastal waters from Okaloosa-Walton County Li",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7dd3d2f25d1ba8c71a63ff6bb4bb8bdcc8a9f10.002.1",
    "tickers": [],
    "zones": []
   },
@@ -1952,20 +2041,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T05:58:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 23 at 5:58AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Oswego; Jefferson; Lewis",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.001.1",
    "source": "nws",
    "kind": "storm",
@@ -1976,6 +2051,20 @@
    "lon": null,
    "region": "Northern Erie; Genesee; Wyoming; Southern Erie",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-23T05:58:00-05:00",
+   "title": "Lake Effect Snow Warning issued December 23 at 5:58AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Oswego; Jefferson; Lewis",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
    "tickers": [],
    "zones": []
   },
@@ -2097,20 +2186,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.fba6b89acba89a4ffa8e48a8357070ff3fae0ce7.003.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T00:05:00-06:00",
-   "title": "Tornado Watch issued December 23 at 12:05AM CST until December 23 at 2:00AM CST by NWS Springfield MO",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Barry, MO; Christian, MO; Dallas, MO; Douglas, MO; Greene, MO; Lawrence, MO; Ozark, MO; Polk, MO; Stone, MO; Taney, MO; Webster, MO",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fba6b89acba89a4ffa8e48a8357070ff3fae0ce7.003.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.17fb466246f49eccc9a457efd089cc3ed448cdd3.003.1",
    "source": "nws",
    "kind": "storm",
@@ -2121,6 +2196,20 @@
    "lon": null,
    "region": "Avoyelles, LA; Iberia, LA; St. Landry, LA; St. Martin, LA; St. Mary, LA",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17fb466246f49eccc9a457efd089cc3ed448cdd3.003.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.fba6b89acba89a4ffa8e48a8357070ff3fae0ce7.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-23T00:05:00-06:00",
+   "title": "Tornado Watch issued December 23 at 12:05AM CST until December 23 at 2:00AM CST by NWS Springfield MO",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Barry, MO; Christian, MO; Dallas, MO; Douglas, MO; Greene, MO; Lawrence, MO; Ozark, MO; Polk, MO; Stone, MO; Taney, MO; Webster, MO",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fba6b89acba89a4ffa8e48a8357070ff3fae0ce7.003.1",
    "tickers": [],
    "zones": []
   },
@@ -2181,20 +2270,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-22T22:35:00-06:00",
-   "title": "Tornado Watch issued December 22 at 10:35PM CST until December 23 at 6:00AM CST by NWS Mobile AL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Baldwin, AL; Clarke, AL; Conecuh, AL; Covington, AL; Escambia, AL; Mobile, AL; Monroe, AL; Washington, AL; Escambia, FL; Okaloosa, FL; Santa Rosa, FL; George, M",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.001.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.002.1",
    "source": "nws",
    "kind": "storm",
@@ -2205,6 +2280,20 @@
    "lon": null,
    "region": "North Mobile Bay; South Mobile Bay; Mississippi Sound; Perdido Bay Area; Pensacola Bay Area including Santa Rosa Sound; Western Choctawhatchee Bay; Eastern Choc",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-22T22:35:00-06:00",
+   "title": "Tornado Watch issued December 22 at 10:35PM CST until December 23 at 6:00AM CST by NWS Mobile AL",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Baldwin, AL; Clarke, AL; Conecuh, AL; Covington, AL; Escambia, AL; Mobile, AL; Monroe, AL; Washington, AL; Escambia, FL; Okaloosa, FL; Santa Rosa, FL; George, M",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.572567f2d70ea096f05c6ffb26c030a7324d874b.001.1",
    "tickers": [],
    "zones": []
   },
@@ -2331,20 +2420,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.001.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-22T20:58:00-06:00",
-   "title": "Blizzard Warning issued December 22 at 8:58PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Audubon; Guthrie; Cass; Adair; Adams; Taylor",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.001.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.004.1",
    "source": "nws",
    "kind": "storm",
@@ -2369,6 +2444,20 @@
    "lon": null,
    "region": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.003.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.001.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-22T20:58:00-06:00",
+   "title": "Blizzard Warning issued December 22 at 8:58PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Audubon; Guthrie; Cass; Adair; Adams; Taylor",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850ddd194e3167c5868873df6fca45b52ec48200.001.2",
    "tickers": [],
    "zones": []
   },
@@ -2406,7 +2495,7 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.002.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.001.2",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-22T20:29:00-06:00",
@@ -2414,8 +2503,8 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "La Salle; Webb",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.002.1",
+   "region": "McMullen; Duval",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.001.2",
    "tickers": [
     "XOM",
     "VLO",
@@ -2427,7 +2516,7 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.001.2",
+   "id": "nws:urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.002.1",
    "source": "nws",
    "kind": "storm",
    "ts": "2026-12-22T20:29:00-06:00",
@@ -2435,8 +2524,8 @@
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "McMullen; Duval",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.001.2",
+   "region": "La Salle; Webb",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1103521bcb29612f7f266b7a05768e9785ee7cf8.002.1",
    "tickers": [
     "XOM",
     "VLO",
@@ -2558,20 +2647,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.148d52d315323b4c9ee56ac953189fa64d316ef1.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-22T13:08:00-09:00",
-   "title": "Blizzard Warning issued December 22 at 1:08PM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "St Lawrence Island",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.148d52d315323b4c9ee56ac953189fa64d316ef1.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.148d52d315323b4c9ee56ac953189fa64d316ef1.001.1",
    "source": "nws",
    "kind": "storm",
@@ -2586,16 +2661,16 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.148d52d315323b4c9ee56ac953189fa64d316ef1.002.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-22T14:38:00-06:00",
-   "title": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Lake Charles LA",
+   "ts": "2026-12-22T13:08:00-09:00",
+   "title": "Blizzard Warning issued December 22 at 1:08PM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
    "magnitude": "Extreme",
    "lat": null,
    "lon": null,
-   "region": "Sabine Lake; Calcasieu Lake; Vermilion and West Cote Blanche Bays; Atchafalaya and East Cote Blanche Bays; Coastal waters from Cameron LA to High Island TX out ",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
+   "region": "St Lawrence Island",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.148d52d315323b4c9ee56ac953189fa64d316ef1.002.1",
    "tickers": [],
    "zones": []
   },
@@ -2614,16 +2689,16 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.002.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-22T14:25:00-06:00",
-   "title": "Blizzard Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+   "ts": "2026-12-22T14:38:00-06:00",
+   "title": "Tornado Watch issued December 22 at 2:38PM CST until December 22 at 9:00PM CST by NWS Lake Charles LA",
    "magnitude": "Extreme",
    "lat": null,
    "lon": null,
-   "region": "Emmet; Kossuth; Winnebago; Palo Alto; Hancock; Pocahontas; Humboldt; Sac; Calhoun; Webster; Crawford; Carroll; Greene",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.002.1",
+   "region": "Sabine Lake; Calcasieu Lake; Vermilion and West Cote Blanche Bays; Atchafalaya and East Cote Blanche Bays; Coastal waters from Cameron LA to High Island TX out ",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40a76c0ec05e311ab22f96e5a6a573b27ab65bef.002.1",
    "tickers": [],
    "zones": []
   },
@@ -2638,6 +2713,20 @@
    "lon": null,
    "region": "Worth; Cerro Gordo; Wright; Franklin; Hamilton; Hardin; Boone; Story",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-22T14:25:00-06:00",
+   "title": "Blizzard Warning issued December 22 at 2:25PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Emmet; Kossuth; Winnebago; Palo Alto; Hancock; Pocahontas; Humboldt; Sac; Calhoun; Webster; Crawford; Carroll; Greene",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea6a6935c7a38508ccf27c8fc06cf9500a5219e2.002.1",
    "tickers": [],
    "zones": []
   },
@@ -2743,85 +2832,35 @@
    ]
   },
   {
-   "id": "gdelt:e26061010ce7a3c7",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Uyghur Group Urges Trump to Sign Anti - Organ Harvesting Bill , Enforce Sanctions",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.theepochtimes.com/us/uyghur-group-urges-trump-to-sign-anti-organ-harvesting-bill-enforce-sanctions-6139970",
-   "tickers": [],
-   "zones": [
-    "theepochtimes.com"
-   ]
-  },
-  {
-   "id": "gdelt:f62b4f7398687952",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "UK sanctions push second Iranian bank to brink of collapse",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "",
-   "url": "https://www.thenationalnews.com/news/uk/2026/12/22/uk-sanctions-push-second-iranian-bank-to-brink-of-collapse/",
-   "tickers": [],
-   "zones": [
-    "thenationalnews.com"
-   ]
-  },
-  {
-   "id": "gdelt:f0dd18edff6dd932",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Fugitive Pilot Now Hiding Out in Russia",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.newser.com/story/402112/fugitive-pilot-now-hiding-out-in-russia.html",
-   "tickers": [],
-   "zones": [
-    "newser.com"
-   ]
-  },
-  {
-   "id": "gdelt:1030c5fb0f1a08fd",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "US - Iran 2027 : Another round of war or a Trump deal ? ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Israel",
-   "url": "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal",
-   "tickers": [],
-   "zones": [
-    "middleeasteye.net"
-   ]
-  },
-  {
-   "id": "gdelt:c852bf694d5ecf5d",
+   "id": "gdelt:6b431a0a8837b4bc",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
+   "title": "Why editors picked U . S . tariffs as the top news story of 2026",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Brazil",
-   "url": "http://www.brazilsun.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
-   "tickers": [
-    "NVDA"
-   ],
+   "region": "Canada",
+   "url": "https://www.pentictonherald.ca/news/national_news/article_e4ad39a2-973b-5e6e-87da-f6794d111e02.html",
+   "tickers": [],
    "zones": [
-    "brazilsun.com"
+    "pentictonherald.ca"
+   ]
+  },
+  {
+   "id": "gdelt:16b464d8c09afea1",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://panow.com/2026/12/22/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/",
+   "tickers": [],
+   "zones": [
+    "panow.com"
    ]
   },
   {
@@ -2838,6 +2877,38 @@
    "tickers": [],
    "zones": [
     "pentictonherald.ca"
+   ]
+  },
+  {
+   "id": "gdelt:74b108b8bf7109a7",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Somalia",
+   "url": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout/",
+   "tickers": [],
+   "zones": [
+    "jowhar.com"
+   ]
+  },
+  {
+   "id": "gdelt:422849bf5c0f64c1",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
+   "tickers": [],
+   "zones": [
+    "krcu.org"
    ]
   },
   {
@@ -2877,35 +2948,21 @@
    ]
   },
   {
-   "id": "gdelt:6b431a0a8837b4bc",
+   "id": "gdelt:c852bf694d5ecf5d",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Why editors picked U . S . tariffs as the top news story of 2026",
+   "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Canada",
-   "url": "https://www.pentictonherald.ca/news/national_news/article_e4ad39a2-973b-5e6e-87da-f6794d111e02.html",
-   "tickers": [],
+   "region": "Brazil",
+   "url": "http://www.brazilsun.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
+   "tickers": [
+    "NVDA"
+   ],
    "zones": [
-    "pentictonherald.ca"
-   ]
-  },
-  {
-   "id": "gdelt:422849bf5c0f64c1",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
-   "tickers": [],
-   "zones": [
-    "krcu.org"
+    "brazilsun.com"
    ]
   },
   {
@@ -2927,22 +2984,6 @@
    ]
   },
   {
-   "id": "gdelt:74b108b8bf7109a7",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Somalia",
-   "url": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout/",
-   "tickers": [],
-   "zones": [
-    "jowhar.com"
-   ]
-  },
-  {
    "id": "gdelt:471074bbc21aaab2",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2956,22 +2997,6 @@
    "tickers": [],
    "zones": [
     "bostonherald.com"
-   ]
-  },
-  {
-   "id": "gdelt:762efd416e5a360a",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-22T18:15:00+00:00",
-   "title": "Why Recovery Needs the Same Focus as Cyberattack Prevention ( eBook ) ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.govinfosecurity.com/whitepapers/recovery-needs-same-focus-as-cyberattack-prevention-ebook-w-16995",
-   "tickers": [],
-   "zones": [
-    "govinfosecurity.com"
    ]
   },
   {
@@ -2991,19 +3016,83 @@
    ]
   },
   {
-   "id": "gdelt:16b464d8c09afea1",
+   "id": "gdelt:e26061010ce7a3c7",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-sanctions",
    "ts": "2026-12-22T18:15:00+00:00",
-   "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+   "title": "Uyghur Group Urges Trump to Sign Anti - Organ Harvesting Bill , Enforce Sanctions",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Canada",
-   "url": "https://panow.com/2026/12/22/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/",
+   "region": "United States",
+   "url": "https://www.theepochtimes.com/us/uyghur-group-urges-trump-to-sign-anti-organ-harvesting-bill-enforce-sanctions-6139970",
    "tickers": [],
    "zones": [
-    "panow.com"
+    "theepochtimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:762efd416e5a360a",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "Why Recovery Needs the Same Focus as Cyberattack Prevention ( eBook ) ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.govinfosecurity.com/whitepapers/recovery-needs-same-focus-as-cyberattack-prevention-ebook-w-16995",
+   "tickers": [],
+   "zones": [
+    "govinfosecurity.com"
+   ]
+  },
+  {
+   "id": "gdelt:1030c5fb0f1a08fd",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "US - Iran 2027 : Another round of war or a Trump deal ? ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Israel",
+   "url": "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal",
+   "tickers": [],
+   "zones": [
+    "middleeasteye.net"
+   ]
+  },
+  {
+   "id": "gdelt:f0dd18edff6dd932",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "Fugitive Pilot Now Hiding Out in Russia",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.newser.com/story/402112/fugitive-pilot-now-hiding-out-in-russia.html",
+   "tickers": [],
+   "zones": [
+    "newser.com"
+   ]
+  },
+  {
+   "id": "gdelt:f62b4f7398687952",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T18:15:00+00:00",
+   "title": "UK sanctions push second Iranian bank to brink of collapse",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "",
+   "url": "https://www.thenationalnews.com/news/uk/2026/12/22/uk-sanctions-push-second-iranian-bank-to-brink-of-collapse/",
+   "tickers": [],
+   "zones": [
+    "thenationalnews.com"
    ]
   },
   {
@@ -3075,38 +3164,6 @@
    ]
   },
   {
-   "id": "gdelt:4dd1182d2f1e1d2c",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T06:30:00+00:00",
-   "title": "US : Congress approves restrictions on chip exports",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Germany",
-   "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290",
-   "tickers": [],
-   "zones": [
-    "dw.com"
-   ]
-  },
-  {
-   "id": "gdelt:4131f7bf292b0bd4",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T06:30:00+00:00",
-   "title": "Kim Jong Un calls for more nuclear forces in 2027",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wmtw.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
-   "tickers": [],
-   "zones": [
-    "wmtw.com"
-   ]
-  },
-  {
    "id": "gdelt:9a9f3209626f5bf7",
    "source": "gdelt",
    "kind": "news-supply",
@@ -3136,6 +3193,38 @@
    "tickers": [],
    "zones": [
     "inquisitr.com"
+   ]
+  },
+  {
+   "id": "gdelt:4dd1182d2f1e1d2c",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T06:30:00+00:00",
+   "title": "US : Congress approves restrictions on chip exports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Germany",
+   "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290",
+   "tickers": [],
+   "zones": [
+    "dw.com"
+   ]
+  },
+  {
+   "id": "gdelt:4131f7bf292b0bd4",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T06:30:00+00:00",
+   "title": "Kim Jong Un calls for more nuclear forces in 2027",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wmtw.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
+   "tickers": [],
+   "zones": [
+    "wmtw.com"
    ]
   },
   {
@@ -3172,38 +3261,6 @@
    ]
   },
   {
-   "id": "gdelt:50810a679249d8d8",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-22T04:00:00+00:00",
-   "title": "Bangladesh Banks Restore Online Services After Cyber Scare",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "China",
-   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-   "tickers": [],
-   "zones": [
-    "cointelegraph.com"
-   ]
-  },
-  {
-   "id": "gdelt:d9f25cf0c0734220",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-22T04:00:00+00:00",
-   "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "China",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-   "tickers": [],
-   "zones": [
-    "cointelegraph.com"
-   ]
-  },
-  {
    "id": "gdelt:f230eaaed0ef3734",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3220,19 +3277,21 @@
    ]
   },
   {
-   "id": "gdelt:a31d39f9c6cef63a",
+   "id": "gdelt:b83b061140e3ad0e",
    "source": "gdelt",
-   "kind": "news-sanctions",
+   "kind": "news-trade",
    "ts": "2026-12-22T04:00:00+00:00",
-   "title": "Report : $455 million in public funds went to groups that backed terror or praised violence * WorldNetDaily * by Morgan Sweeney , The Center Square",
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.wnd.com/2026/12/report-455-million-public-funds-went-groups-that/",
-   "tickers": [],
+   "url": "https://www.santafenewmexican.com/ap/business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_490f48a2-b969-5134-ada8-b175f025f062.html",
+   "tickers": [
+    "NVDA"
+   ],
    "zones": [
-    "wnd.com"
+    "santafenewmexican.com"
    ]
   },
   {
@@ -3252,6 +3311,38 @@
    ]
   },
   {
+   "id": "gdelt:50810a679249d8d8",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-22T04:00:00+00:00",
+   "title": "Bangladesh Banks Restore Online Services After Cyber Scare",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "China",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+   "tickers": [],
+   "zones": [
+    "cointelegraph.com"
+   ]
+  },
+  {
+   "id": "gdelt:a31d39f9c6cef63a",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T04:00:00+00:00",
+   "title": "Report : $455 million in public funds went to groups that backed terror or praised violence * WorldNetDaily * by Morgan Sweeney , The Center Square",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wnd.com/2026/12/report-455-million-public-funds-went-groups-that/",
+   "tickers": [],
+   "zones": [
+    "wnd.com"
+   ]
+  },
+  {
    "id": "gdelt:d867da7eb3e44815",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3268,21 +3359,19 @@
    ]
   },
   {
-   "id": "gdelt:b83b061140e3ad0e",
+   "id": "gdelt:d9f25cf0c0734220",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-22T04:00:00+00:00",
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.santafenewmexican.com/ap/business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_490f48a2-b969-5134-ada8-b175f025f062.html",
-   "tickers": [
-    "NVDA"
-   ],
+   "region": "China",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+   "tickers": [],
    "zones": [
-    "santafenewmexican.com"
+    "cointelegraph.com"
    ]
   },
   {
@@ -3318,22 +3407,6 @@
    ]
   },
   {
-   "id": "gdelt:a81cfd11da2d6858",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-22T01:15:00+00:00",
-   "title": "U . S . plans to send more military personnel to Guantanamo Bay \u2013 NBC 7 San Diego",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.nbcsandiego.com/news/national-international/us-military-personnel-guantanamo-bay-cuba/4116698/",
-   "tickers": [],
-   "zones": [
-    "nbcsandiego.com"
-   ]
-  },
-  {
    "id": "gdelt:24233b8c221200b5",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3350,6 +3423,22 @@
    ]
   },
   {
+   "id": "gdelt:a81cfd11da2d6858",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-22T01:15:00+00:00",
+   "title": "U . S . plans to send more military personnel to Guantanamo Bay \u2013 NBC 7 San Diego",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.nbcsandiego.com/news/national-international/us-military-personnel-guantanamo-bay-cuba/4116698/",
+   "tickers": [],
+   "zones": [
+    "nbcsandiego.com"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.5dc44e163487117406a9f5d5f17fe784f8bb6526.001.1",
    "source": "nws",
    "kind": "storm",
@@ -3362,6 +3451,22 @@
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5dc44e163487117406a9f5d5f17fe784f8bb6526.001.1",
    "tickers": [],
    "zones": []
+  },
+  {
+   "id": "gdelt:495049c752da9cae",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-21T23:30:00+00:00",
+   "title": "Cybersecurity : Canada warns to have enough cash for 72 hours",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
+   "tickers": [],
+   "zones": [
+    "bnnbloomberg.ca"
+   ]
   },
   {
    "id": "gdelt:c41f74bc38199b23",
@@ -3382,40 +3487,6 @@
    ]
   },
   {
-   "id": "gdelt:495049c752da9cae",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-21T23:30:00+00:00",
-   "title": "Cybersecurity : Canada warns to have enough cash for 72 hours",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
-   "tickers": [],
-   "zones": [
-    "bnnbloomberg.ca"
-   ]
-  },
-  {
-   "id": "gdelt:61edb45391f5f74d",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-21T23:30:00+00:00",
-   "title": "House passes AI export control bill in aftermath of Nvidia hearings",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "wmur.com"
-   ]
-  },
-  {
    "id": "gdelt:e9541f4c54287655",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -3429,54 +3500,6 @@
    "tickers": [],
    "zones": [
     "lethbridgeherald.com"
-   ]
-  },
-  {
-   "id": "gdelt:fda77f45abd8fb00",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-21T23:30:00+00:00",
-   "title": "Cyberattacks disrupt online services at Duke and Carnegie Mellon \u2013 NBC Chicago",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.nbcchicago.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/4031685/",
-   "tickers": [],
-   "zones": [
-    "nbcchicago.com"
-   ]
-  },
-  {
-   "id": "gdelt:e45b3f03b1935d7f",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-21T23:30:00+00:00",
-   "title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-   "tickers": [],
-   "zones": [
-    "aljazeera.com"
-   ]
-  },
-  {
-   "id": "gdelt:566a0705edd2ca39",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-21T23:30:00+00:00",
-   "title": "Kansas governor issues disaster declaration after AI - driven cyberattack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.ksby.com/science-and-tech/artificial-intelligence/kansas-governor-issues-disaster-declaration-after-ai-driven-cyberattack",
-   "tickers": [],
-   "zones": [
-    "ksby.com"
    ]
   },
   {
@@ -3496,19 +3519,19 @@
    ]
   },
   {
-   "id": "gdelt:3b7e3a25cffdb130",
+   "id": "gdelt:e45b3f03b1935d7f",
    "source": "gdelt",
-   "kind": "news-sanctions",
+   "kind": "news-cyber",
    "ts": "2026-12-21T23:30:00+00:00",
-   "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
+   "title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
    "tickers": [],
    "zones": [
-    "natlawreview.com"
+    "aljazeera.com"
    ]
   },
   {
@@ -3530,6 +3553,22 @@
    ]
   },
   {
+   "id": "gdelt:3b7e3a25cffdb130",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-21T23:30:00+00:00",
+   "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
+   "tickers": [],
+   "zones": [
+    "natlawreview.com"
+   ]
+  },
+  {
    "id": "gdelt:34049dc36d161ba5",
    "source": "gdelt",
    "kind": "news-supply",
@@ -3546,35 +3585,71 @@
    ]
   },
   {
-   "id": "gdelt:0087500bb244d475",
+   "id": "gdelt:566a0705edd2ca39",
    "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-21T23:15:00+00:00",
-   "title": "US Congress approves chips export - control bill",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508",
-   "tickers": [],
-   "zones": [
-    "perthnow.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:c4d9e403b029948b",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-21T23:15:00+00:00",
-   "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba - WSVN 7News | Miami News , Weather , Sports",
+   "kind": "news-cyber",
+   "ts": "2026-12-21T23:30:00+00:00",
+   "title": "Kansas governor issues disaster declaration after AI - driven cyberattack",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://wsvn.com/news/us-world/trump-threatens-military-cuba-regime/",
+   "url": "https://www.ksby.com/science-and-tech/artificial-intelligence/kansas-governor-issues-disaster-declaration-after-ai-driven-cyberattack",
    "tickers": [],
    "zones": [
-    "wsvn.com"
+    "ksby.com"
+   ]
+  },
+  {
+   "id": "gdelt:fda77f45abd8fb00",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-21T23:30:00+00:00",
+   "title": "Cyberattacks disrupt online services at Duke and Carnegie Mellon \u2013 NBC Chicago",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.nbcchicago.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/4031685/",
+   "tickers": [],
+   "zones": [
+    "nbcchicago.com"
+   ]
+  },
+  {
+   "id": "gdelt:61edb45391f5f74d",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-21T23:30:00+00:00",
+   "title": "House passes AI export control bill in aftermath of Nvidia hearings",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "wmur.com"
+   ]
+  },
+  {
+   "id": "gdelt:ae26d639a3c67c0b",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-21T23:15:00+00:00",
+   "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "adn.com"
    ]
   },
   {
@@ -3590,6 +3665,24 @@
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f2d5c62e1645679a06506031fa496b8c6b456c.001.1",
    "tickers": [],
    "zones": []
+  },
+  {
+   "id": "gdelt:aed763ad5e450766",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-21T23:15:00+00:00",
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.citizensvoice.com/2026/12/21/congress-export-controls/",
+   "tickers": [
+    "NVDA"
+   ],
+   "zones": [
+    "citizensvoice.com"
+   ]
   },
   {
    "id": "gdelt:877dd1678f55ede3",
@@ -3624,53 +3717,19 @@
    ]
   },
   {
-   "id": "gdelt:ae26d639a3c67c0b",
+   "id": "gdelt:872ca418ab72e085",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-21T23:15:00+00:00",
-   "title": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
+   "title": "Kansas governor issues disaster declaration after AI - driven cyberattack",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "adn.com"
-   ]
-  },
-  {
-   "id": "gdelt:4f6a44f075136e2f",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-21T23:15:00+00:00",
-   "title": "US plans to send more military personnel to Cuba for training exercise",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.citizensvoice.com/2026/12/21/us-cuba-military-personnel-guantanamo-bay/",
+   "url": "https://www.turnto23.com/science-and-tech/artificial-intelligence/kansas-governor-issues-disaster-declaration-after-ai-driven-cyberattack",
    "tickers": [],
    "zones": [
-    "citizensvoice.com"
-   ]
-  },
-  {
-   "id": "gdelt:4216a16fcd53cb87",
-   "source": "gdelt",
-   "kind": "news-supply",
-   "ts": "2026-12-21T23:15:00+00:00",
-   "title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
-   "tickers": [],
-   "zones": [
-    "foreignpolicy.com"
+    "turnto23.com"
    ]
   },
   {
@@ -3690,37 +3749,67 @@
    ]
   },
   {
-   "id": "gdelt:872ca418ab72e085",
+   "id": "gdelt:c4d9e403b029948b",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-sanctions",
    "ts": "2026-12-21T23:15:00+00:00",
-   "title": "Kansas governor issues disaster declaration after AI - driven cyberattack",
+   "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba - WSVN 7News | Miami News , Weather , Sports",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.turnto23.com/science-and-tech/artificial-intelligence/kansas-governor-issues-disaster-declaration-after-ai-driven-cyberattack",
+   "url": "https://wsvn.com/news/us-world/trump-threatens-military-cuba-regime/",
    "tickers": [],
    "zones": [
-    "turnto23.com"
+    "wsvn.com"
    ]
   },
   {
-   "id": "gdelt:aed763ad5e450766",
+   "id": "gdelt:4f6a44f075136e2f",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-sanctions",
    "ts": "2026-12-21T23:15:00+00:00",
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "title": "US plans to send more military personnel to Cuba for training exercise",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.citizensvoice.com/2026/12/21/congress-export-controls/",
-   "tickers": [
-    "NVDA"
-   ],
+   "url": "https://www.citizensvoice.com/2026/12/21/us-cuba-military-personnel-guantanamo-bay/",
+   "tickers": [],
    "zones": [
     "citizensvoice.com"
+   ]
+  },
+  {
+   "id": "gdelt:0087500bb244d475",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-21T23:15:00+00:00",
+   "title": "US Congress approves chips export - control bill",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508",
+   "tickers": [],
+   "zones": [
+    "perthnow.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:4216a16fcd53cb87",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-21T23:15:00+00:00",
+   "title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+   "tickers": [],
+   "zones": [
+    "foreignpolicy.com"
    ]
   },
   {
@@ -3831,25 +3920,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T14:22:00-08:00",
-   "title": "Winter Storm Warning issued December 21 at 2:22PM PST until December 22 at 4:00AM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Western Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.001.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.005.1",
    "source": "nws",
    "kind": "storm",
@@ -3879,6 +3949,25 @@
    "lon": null,
    "region": "Central Siskiyou County",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-21T14:22:00-08:00",
+   "title": "Winter Storm Warning issued December 21 at 2:22PM PST until December 22 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Western Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.001.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -3919,91 +4008,6 @@
    "zones": [
     "California utilities"
    ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T11:54:00-08:00",
-   "title": "Winter Storm Warning issued December 21 at 11:54AM PST until December 22 at 3:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Interior Del Norte",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.005.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T11:54:00-08:00",
-   "title": "Winter Storm Warning issued December 21 at 11:54AM PST until December 22 at 3:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Southern Trinity",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.005.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.004.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T11:54:00-08:00",
-   "title": "Winter Storm Warning issued December 21 at 11:54AM PST until December 22 at 3:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Southeastern Interior Humboldt",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.004.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.700074ae8afdcd4035c506484670a8b2fc35645e.001.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T10:02:00-07:00",
-   "title": "Blizzard Warning issued December 21 at 10:02AM MST until December 22 at 5:00PM MST by NWS El Paso Tx/Santa Teresa NM",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Sacramento Mountains Above 7500 Feet",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.700074ae8afdcd4035c506484670a8b2fc35645e.001.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.300588dc0209c5194235bc1c3ae1cc03b8fd1c13.003.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-21T05:54:00-09:00",
-   "title": "Blizzard Warning issued December 21 at 5:54AM AKST until December 24 at 9:00AM AKST by NWS Fairbanks AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Shishmaref; Bering Strait Coast",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.300588dc0209c5194235bc1c3ae1cc03b8fd1c13.003.1",
-   "tickers": [],
-   "zones": []
   }
  ]
 }
