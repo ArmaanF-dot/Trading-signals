@@ -1,6 +1,6 @@
 # Football early payout: paper log
 
-Updated 2026-12-27. Paper only. Back at bet365, lay on an exchange, when bet365's odds are at least 98% of the lay odds (5.0 or lower, 2% commission). Rules fixed on 26 December 2026.
+Updated 2026-12-28. Paper only. Back at bet365, lay on an exchange, when bet365's odds are at least 98% of the lay odds (5.0 or lower, 2% commission). Rules fixed on 26 December 2026.
 
 | Odds used | Logged | Settled | Both bets paid (expected) | Profit per £1 | Margin of error | Profit at £50 a bet |
 |---|---|---|---|---|---|---|
