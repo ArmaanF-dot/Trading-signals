@@ -1,13 +1,339 @@
 {
- "generated_at": "2026-12-28T22:58:46+00:00",
+ "generated_at": "2026-12-29T07:40:04+00:00",
  "window_days": 7,
  "counts": {
-  "gdelt": 217,
-  "nws": 154,
-  "usgs": 10,
-  "eonet": 1
+  "gdelt": 197,
+  "nws": 155,
+  "usgs": 10
  },
  "items": [
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.b1b510519c7b07bf311aadd4dad4a542aef7dc0b.001.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T22:17:00-09:00",
+   "title": "Blizzard Warning issued December 28 at 10:17PM AKST until December 30 at 3:00AM AKST by NWS Anchorage AK",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Thompson Pass",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1b510519c7b07bf311aadd4dad4a542aef7dc0b.001.2",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T22:47:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:47PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Southern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T22:47:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:47PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northeastern Interior Mendocino",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.003.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T22:47:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:47PM PST until January 1 at 4:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northwestern and Central Trinity; Northeastern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4023ad9b36927afcce98515a32bde471cf85cab1.003.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "gdelt:cdbc6bb8c21aba93",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T06:45:00+00:00",
+   "title": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "tickers": [],
+   "zones": [
+    "watoday.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:81c53caebeb8a556",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-29T06:30:00+00:00",
+   "title": "2026 : The year cyberattacks became an everyday occurrence",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ireland",
+   "url": "https://www.rte.ie/news/2026-in-review/2026/1229/1604190-clarity-cybersecurity-2026/",
+   "tickers": [],
+   "zones": [
+    "rte.ie"
+   ]
+  },
+  {
+   "id": "gdelt:3b529675d719a12f",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-29T06:15:00+00:00",
+   "title": "AI - assisted cyberattacks target Wyoming government , exposing personal data",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Pakistan",
+   "url": "https://www.thenews.com.pk/latest/1429485-ai-assisted-cyberattacks-target-wyoming-government-exposing-personal-data",
+   "tickers": [],
+   "zones": [
+    "thenews.com.pk"
+   ]
+  },
+  {
+   "id": "gdelt:d310432b76839105",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-29T05:45:00+00:00",
+   "title": "Endowus hit by data breach amid wave of cyberattacks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Singapore",
+   "url": "https://www.businesstimes.com.sg/companies-markets/endowus-latest-be-hit-data-breach-amid-wave-cyberattacks",
+   "tickers": [],
+   "zones": [
+    "businesstimes.com.sg"
+   ]
+  },
+  {
+   "id": "gdelt:0837c78a6ec2ebe6",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T05:15:00+00:00",
+   "title": "Tougher U . S . chip curbs put Washington and Beijing trade truce to test",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "tickers": [],
+   "zones": [
+    "cnbc.com"
+   ]
+  },
+  {
+   "id": "gdelt:28b5dcf05128fc6b",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-29T05:15:00+00:00",
+   "title": "Rep . Troy Carter seeks hearing on EPA chemical - detection plane decline",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.nationofchange.org/2026/12/15/rep-troy-carter-seeks-hearing-on-epa-chemical-detection-planes-decline/",
+   "tickers": [],
+   "zones": [
+    "nationofchange.org"
+   ]
+  },
+  {
+   "id": "gdelt:f185c2087201bccb",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T04:00:00+00:00",
+   "title": "Trump - Xi trade skirmish - The HinduBusinessLine",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.thehindubusinessline.com/opinion/trade-truce-or-war/article71865765.ece",
+   "tickers": [],
+   "zones": [
+    "thehindubusinessline.com"
+   ]
+  },
+  {
+   "id": "gdelt:af7ba515e20cfd51",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T02:00:00+00:00",
+   "title": "Almonty Industrie Sangdong Mine Crosses 55 % Capacity as Western Efforts to Reduce Tungsten Dependence on China Advance \u2013 NaturalNews . com",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.naturalnews.com/2026-12-28-western-efforts-reduce-tungsten-dependence-china-advance.html",
+   "tickers": [],
+   "zones": [
+    "naturalnews.com"
+   ]
+  },
+  {
+   "id": "gdelt:3cbbcdfb799f7d71",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T02:00:00+00:00",
+   "title": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.smh.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "tickers": [],
+   "zones": [
+    "smh.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:ece3d45fdb393ee5",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-29T02:00:00+00:00",
+   "title": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.theage.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "tickers": [],
+   "zones": [
+    "theage.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:44d72c242b485c9f",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-29T01:00:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wset.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "wset.com"
+   ]
+  },
+  {
+   "id": "gdelt:c0592c077317949e",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-28T23:30:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wsbt.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "wsbt.com"
+   ]
+  },
+  {
+   "id": "gdelt:ca2cd3cd5298781b",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-28T23:30:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://katu.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "katu.com"
+   ]
+  },
+  {
+   "id": "gdelt:e69f48bf284b4e9c",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-28T23:15:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wwmt.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "wwmt.com"
+   ]
+  },
+  {
+   "id": "gdelt:caeee6ce4cdec019",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-28T23:00:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wcti12.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "wcti12.com"
+   ]
+  },
+  {
+   "id": "gdelt:1f89f88568220b0f",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-28T22:45:00+00:00",
+   "title": "Fact Check Team : Trump Cuba strike raises new questions",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wpde.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+   "tickers": [],
+   "zones": [
+    "wpde.com"
+   ]
+  },
   {
    "id": "gdelt:398059009b3dfb0b",
    "source": "gdelt",
@@ -111,25 +437,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-28T14:09:00-08:00",
-   "title": "Winter Storm Warning issued December 28 at 2:09PM PST until January 1 at 4:00AM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.003.1",
    "source": "nws",
    "kind": "storm",
@@ -140,6 +447,25 @@
    "lon": null,
    "region": "Modoc County",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.003.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T14:09:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 2:09PM PST until January 1 at 4:00AM PST by NWS Medford OR",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "South Central Siskiyou County; North Central and Southeast Siskiyou County",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.38880b1f12bc03fd3e06e43d16cd03332499d226.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -314,6 +640,44 @@
    ]
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.005.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T10:21:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:21AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Lassen Volcanic National Park",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.005.2",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.003.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T10:21:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:21AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.003.2",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
    "id": "nws:urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.001.2",
    "source": "nws",
    "kind": "storm",
@@ -371,63 +735,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.003.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-28T10:21:00-08:00",
-   "title": "Winter Storm Warning issued December 28 at 10:21AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.003.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.005.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-28T10:21:00-08:00",
-   "title": "Winter Storm Warning issued December 28 at 10:21AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Lassen Volcanic National Park",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0fb8cf837a9290dcbbe50cd77709c09503c7227.005.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.003.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-28T10:13:00-08:00",
-   "title": "Winter Storm Warning issued December 28 at 10:13AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Lassen-Eastern Plumas-Eastern Sierra Counties",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.003.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.002.2",
    "source": "nws",
    "kind": "storm",
@@ -466,6 +773,25 @@
    ]
   },
   {
+   "id": "nws:urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.003.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T10:13:00-08:00",
+   "title": "Winter Storm Warning issued December 28 at 10:13AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Lassen-Eastern Plumas-Eastern Sierra Counties",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.003.2",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
    "id": "gdelt:a0dfd578bcb81bd7",
    "source": "gdelt",
    "kind": "news-trade",
@@ -481,6 +807,22 @@
    ],
    "zones": [
     "ibtimes.com"
+   ]
+  },
+  {
+   "id": "gdelt:dff92e0ad31f0111",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-28T17:30:00+00:00",
+   "title": "New Footage Shows the Aftermath of US Strikes on Cuba",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wcbm.com/national-headline/new-footage-shows-the-aftermath-of-us-strikes-on-cuba/",
+   "tickers": [],
+   "zones": [
+    "wcbm.com"
    ]
   },
   {
@@ -580,6 +922,22 @@
    ]
   },
   {
+   "id": "gdelt:fbaaddfd0729cb92",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-28T14:00:00+00:00",
+   "title": "As AI raises cyber risks for financial firms , what does it mean for consumers ? ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Bangladesh",
+   "url": "https://bdnews24.com/technology/49jt0xz6az",
+   "tickers": [],
+   "zones": [
+    "bdnews24.com"
+   ]
+  },
+  {
    "id": "gdelt:7f3026939f209a7d",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -614,22 +972,6 @@
    ]
   },
   {
-   "id": "gdelt:8dcb3012a509305f",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-28T12:00:00+00:00",
-   "title": "Explainer - As AI raises cyber risks for financial firms , what does it mean for consumers ? ",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Malaysia",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/explainer-as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers",
-   "tickers": [],
-   "zones": [
-    "thestar.com.my"
-   ]
-  },
-  {
    "id": "gdelt:3c98bd535d7029f8",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -643,6 +985,22 @@
    "tickers": [],
    "zones": [
     "business-standard.com"
+   ]
+  },
+  {
+   "id": "gdelt:8dcb3012a509305f",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-28T12:00:00+00:00",
+   "title": "Explainer - As AI raises cyber risks for financial firms , what does it mean for consumers ? ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Malaysia",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/explainer-as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers",
+   "tickers": [],
+   "zones": [
+    "thestar.com.my"
    ]
   },
   {
@@ -712,6 +1070,22 @@
    ]
   },
   {
+   "id": "gdelt:a41103ccaebf3693",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-28T09:00:00+00:00",
+   "title": "Serbia Saicic wins presidential vote",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Bangladesh",
+   "url": "https://bdnews24.com/world/europe/7gq5zvoro5",
+   "tickers": [],
+   "zones": [
+    "bdnews24.com"
+   ]
+  },
+  {
    "id": "gdelt:ecdd774b6874a66c",
    "source": "gdelt",
    "kind": "news-supply",
@@ -728,19 +1102,19 @@
    ]
   },
   {
-   "id": "gdelt:a41103ccaebf3693",
+   "id": "gdelt:b0451e96513ac82c",
    "source": "gdelt",
    "kind": "news-supply",
-   "ts": "2026-12-28T09:00:00+00:00",
-   "title": "Serbia Saicic wins presidential vote",
+   "ts": "2026-12-28T08:30:00+00:00",
+   "title": "Serbia presidential election : Saicic wins landslide victory",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Bangladesh",
-   "url": "https://bdnews24.com/world/europe/7gq5zvoro5",
+   "region": "Cyprus",
+   "url": "https://cyprus-mail.com/2026/12/28/serbias-saicic-wins-presidential-election-amid-boycott",
    "tickers": [],
    "zones": [
-    "bdnews24.com"
+    "cyprus-mail.com"
    ]
   },
   {
@@ -822,20 +1196,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-28T01:31:00-05:00",
-   "title": "Blizzard Warning issued December 28 at 1:31AM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.001.1",
    "source": "nws",
    "kind": "storm",
@@ -846,6 +1206,20 @@
    "lon": null,
    "region": "Western Highland; Eastern Highland; Western Pendleton; Eastern Pendleton",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-28T01:31:00-05:00",
+   "title": "Blizzard Warning issued December 28 at 1:31AM EST until December 28 at 12:00PM EST by NWS Baltimore MD/Washington DC",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Northern Virginia Blue Ridge; Central Virginia Blue Ridge",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7e9927aff0a9f9f74a6cc2e62af2ce200877c8b.002.1",
    "tickers": [],
    "zones": []
   },
@@ -983,22 +1357,6 @@
    ]
   },
   {
-   "id": "gdelt:06a56a7aea75936d",
-   "source": "gdelt",
-   "kind": "news-supply",
-   "ts": "2026-12-28T01:00:00+00:00",
-   "title": "Serbia appoints its next president in the shadow of a deadly attack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz",
-   "tickers": [],
-   "zones": [
-    "sbs.com.au"
-   ]
-  },
-  {
    "id": "gdelt:cea9acd391b030a6",
    "source": "gdelt",
    "kind": "news-supply",
@@ -1012,6 +1370,22 @@
    "tickers": [],
    "zones": [
     "rnz.co.nz"
+   ]
+  },
+  {
+   "id": "gdelt:06a56a7aea75936d",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-28T01:00:00+00:00",
+   "title": "Serbia appoints its next president in the shadow of a deadly attack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz",
+   "tickers": [],
+   "zones": [
+    "sbs.com.au"
    ]
   },
   {
@@ -1047,22 +1421,6 @@
    ]
   },
   {
-   "id": "gdelt:0e351901a126ea72",
-   "source": "gdelt",
-   "kind": "news-supply",
-   "ts": "2026-12-28T00:00:00+00:00",
-   "title": "Massive abandoned factory fire in mid - mo ; 20+ fire depts assist",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Lebanon",
-   "url": "https://cedarnews.net/newstasks/1355013/massive-abandoned-factory-fire-mid-mo-20/",
-   "tickers": [],
-   "zones": [
-    "cedarnews.net"
-   ]
-  },
-  {
    "id": "gdelt:cf992c3117269571",
    "source": "gdelt",
    "kind": "news-supply",
@@ -1076,6 +1434,22 @@
    "tickers": [],
    "zones": [
     "theadvocate.com.au"
+   ]
+  },
+  {
+   "id": "gdelt:0e351901a126ea72",
+   "source": "gdelt",
+   "kind": "news-supply",
+   "ts": "2026-12-28T00:00:00+00:00",
+   "title": "Massive abandoned factory fire in mid - mo ; 20+ fire depts assist",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Lebanon",
+   "url": "https://cedarnews.net/newstasks/1355013/massive-abandoned-factory-fire-mid-mo-20/",
+   "tickers": [],
+   "zones": [
+    "cedarnews.net"
    ]
   },
   {
@@ -1143,6 +1517,22 @@
    ]
   },
   {
+   "id": "gdelt:b594e91b2852d8a8",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-27T23:00:00+00:00",
+   "title": "Sinn F\u00e9in says Irish government and EU must  stand up  to US amid fears of Cuba attack",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ireland",
+   "url": "https://www.thejournal.ie/us-cuba-sinn-fien-7269809-Dec2026/",
+   "tickers": [],
+   "zones": [
+    "thejournal.ie"
+   ]
+  },
+  {
    "id": "gdelt:a510670370165963",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -1159,19 +1549,19 @@
    ]
   },
   {
-   "id": "gdelt:b594e91b2852d8a8",
+   "id": "gdelt:36b0551f9ad2ffb6",
    "source": "gdelt",
    "kind": "news-sanctions",
-   "ts": "2026-12-27T23:00:00+00:00",
-   "title": "Sinn F\u00e9in says Irish government and EU must  stand up  to US amid fears of Cuba attack",
+   "ts": "2026-12-27T22:45:00+00:00",
+   "title": "What to know about rising tensions between the US and Cuba",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Ireland",
-   "url": "https://www.thejournal.ie/us-cuba-sinn-fien-7269809-Dec2026/",
+   "region": "United States",
+   "url": "https://www.whittierdailynews.com/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
    "tickers": [],
    "zones": [
-    "thejournal.ie"
+    "whittierdailynews.com"
    ]
   },
   {
@@ -1204,22 +1594,6 @@
    "tickers": [],
    "zones": [
     "thejournal.ie"
-   ]
-  },
-  {
-   "id": "gdelt:36b0551f9ad2ffb6",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-27T22:45:00+00:00",
-   "title": "What to know about rising tensions between the US and Cuba",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.whittierdailynews.com/2026/12/27/what-to-know-about-rising-tensions-between-the-us-and-cuba/",
-   "tickers": [],
-   "zones": [
-    "whittierdailynews.com"
    ]
   },
   {
@@ -1445,22 +1819,6 @@
    ]
   },
   {
-   "id": "gdelt:9a06696c9002d6fa",
-   "source": "gdelt",
-   "kind": "news-sanctions",
-   "ts": "2026-12-27T14:30:00+00:00",
-   "title": "Cuban president says will not surrender in face of US aggression",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "South Africa",
-   "url": "https://www.enca.com/opinion/cuban-president-says-will-not-surrender-face-us-aggression",
-   "tickers": [],
-   "zones": [
-    "enca.com"
-   ]
-  },
-  {
    "id": "gdelt:2fd9b3c1193667ee",
    "source": "gdelt",
    "kind": "news-trade",
@@ -1474,6 +1832,22 @@
    "tickers": [],
    "zones": [
     "sundayworld.co.za"
+   ]
+  },
+  {
+   "id": "gdelt:9a06696c9002d6fa",
+   "source": "gdelt",
+   "kind": "news-sanctions",
+   "ts": "2026-12-27T14:30:00+00:00",
+   "title": "Cuban president says will not surrender in face of US aggression",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "South Africa",
+   "url": "https://www.enca.com/opinion/cuban-president-says-will-not-surrender-face-us-aggression",
+   "tickers": [],
+   "zones": [
+    "enca.com"
    ]
   },
   {
@@ -1591,22 +1965,6 @@
    ]
   },
   {
-   "id": "gdelt:999014a77636da18",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-27T10:15:00+00:00",
-   "title": "Cards leaked in Electrolux hack , Bunnings buyers warned",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.illawarramercury.com.au/story/9414263/cards-leaked-in-electrolux-hack-bunnings-buyers-warned/",
-   "tickers": [],
-   "zones": [
-    "illawarramercury.com.au"
-   ]
-  },
-  {
    "id": "gdelt:446583390e2085cc",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -1620,6 +1978,22 @@
    "tickers": [],
    "zones": [
     "business-standard.com"
+   ]
+  },
+  {
+   "id": "gdelt:999014a77636da18",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-27T10:15:00+00:00",
+   "title": "Cards leaked in Electrolux hack , Bunnings buyers warned",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Australia",
+   "url": "https://www.illawarramercury.com.au/story/9414263/cards-leaked-in-electrolux-hack-bunnings-buyers-warned/",
+   "tickers": [],
+   "zones": [
+    "illawarramercury.com.au"
    ]
   },
   {
@@ -1687,22 +2061,6 @@
    ]
   },
   {
-   "id": "gdelt:71de4d9f367089d0",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-27T08:00:00+00:00",
-   "title": "Canada faces wave of cyberattacks in 2026 as major institutions suffer data breaches - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Philippines",
-   "url": "https://canadianinquirer.net/2026/12/27/canada-faces-wave-of-cyberattacks-in-2026-as-major-institutions-suffer-data-breaches/",
-   "tickers": [],
-   "zones": [
-    "canadianinquirer.net"
-   ]
-  },
-  {
    "id": "gdelt:bfa0158c605109c7",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -1716,6 +2074,22 @@
    "tickers": [],
    "zones": [
     "geo.tv"
+   ]
+  },
+  {
+   "id": "gdelt:71de4d9f367089d0",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-27T08:00:00+00:00",
+   "title": "Canada faces wave of cyberattacks in 2026 as major institutions suffer data breaches - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Philippines",
+   "url": "https://canadianinquirer.net/2026/12/27/canada-faces-wave-of-cyberattacks-in-2026-as-major-institutions-suffer-data-breaches/",
+   "tickers": [],
+   "zones": [
+    "canadianinquirer.net"
    ]
   },
   {
@@ -1831,6 +2205,22 @@
    ]
   },
   {
+   "id": "gdelt:2f65e662b6fd5ed5",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-27T02:45:00+00:00",
+   "title": "Dominican Republic seizes 265k litres of diesel from ship headed to Cuba",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Singapore",
+   "url": "https://www.asiaone.com:443/world/dominican-republic-seizes-265k-litres-diesel-ship-headed-cuba",
+   "tickers": [],
+   "zones": [
+    "asiaone.com"
+   ]
+  },
+  {
    "id": "gdelt:f9fe64949b5eef8e",
    "source": "gdelt",
    "kind": "news-trade",
@@ -1847,19 +2237,19 @@
    ]
   },
   {
-   "id": "gdelt:2f65e662b6fd5ed5",
+   "id": "gdelt:f3c661a7625bdcb5",
    "source": "gdelt",
    "kind": "news-trade",
-   "ts": "2026-12-27T02:45:00+00:00",
-   "title": "Dominican Republic seizes 265k litres of diesel from ship headed to Cuba",
+   "ts": "2026-12-27T02:00:00+00:00",
+   "title": "The bond market warns China economy is in freefall and recession risk is on Wall Street radar",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Singapore",
-   "url": "https://www.asiaone.com:443/world/dominican-republic-seizes-265k-litres-diesel-ship-headed-cuba",
+   "region": "United States",
+   "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/",
    "tickers": [],
    "zones": [
-    "asiaone.com"
+    "fortune.com"
    ]
   },
   {
@@ -1881,35 +2271,19 @@
    ]
   },
   {
-   "id": "gdelt:f3c661a7625bdcb5",
+   "id": "gdelt:792face41b82c5da",
    "source": "gdelt",
    "kind": "news-trade",
-   "ts": "2026-12-27T02:00:00+00:00",
-   "title": "The bond market warns China economy is in freefall and recession risk is on Wall Street radar",
+   "ts": "2026-12-27T01:45:00+00:00",
+   "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - WSVN 7News | Miami News , Weather , Sports",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/",
+   "url": "https://wsvn.com/news/us-world/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
    "tickers": [],
    "zones": [
-    "fortune.com"
-   ]
-  },
-  {
-   "id": "gdelt:5d32354cfc8c5ed6",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-27T01:45:00+00:00",
-   "title": "Dom Littlewood five checks to cut energy bills before January 2027 price cap rise",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.aol.co.uk/articles/dom-littlewoods-five-checks-cut-011300000.html",
-   "tickers": [],
-   "zones": [
-    "aol.co.uk"
+    "wsvn.com"
    ]
   },
   {
@@ -1929,19 +2303,19 @@
    ]
   },
   {
-   "id": "gdelt:792face41b82c5da",
+   "id": "gdelt:5d32354cfc8c5ed6",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-27T01:45:00+00:00",
-   "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - WSVN 7News | Miami News , Weather , Sports",
+   "title": "Dom Littlewood five checks to cut energy bills before January 2027 price cap rise",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://wsvn.com/news/us-world/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
+   "region": "United Kingdom",
+   "url": "https://www.aol.co.uk/articles/dom-littlewoods-five-checks-cut-011300000.html",
    "tickers": [],
    "zones": [
-    "wsvn.com"
+    "aol.co.uk"
    ]
   },
   {
@@ -2164,38 +2538,6 @@
    ]
   },
   {
-   "id": "gdelt:ef55d2758d2e784f",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-26T06:30:00+00:00",
-   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.southwalesguardian.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
-   "tickers": [],
-   "zones": [
-    "southwalesguardian.co.uk"
-   ]
-  },
-  {
-   "id": "gdelt:7b7ec1c7591f2d21",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-26T06:30:00+00:00",
-   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.newsshopper.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
-   "tickers": [],
-   "zones": [
-    "newsshopper.co.uk"
-   ]
-  },
-  {
    "id": "gdelt:698bb9eeafbb0550",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2212,7 +2554,7 @@
    ]
   },
   {
-   "id": "gdelt:8e4a7a29664d3fd1",
+   "id": "gdelt:e67e459ca9cd5c9b",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-26T06:30:00+00:00",
@@ -2221,10 +2563,42 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.burytimes.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "url": "https://www.maldonandburnhamstandard.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
    "tickers": [],
    "zones": [
-    "burytimes.co.uk"
+    "maldonandburnhamstandard.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:a7b9d443b9263a90",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-26T06:30:00+00:00",
+   "title": "Coinbase confirms corporate cash stolen via platform bug",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.forexcrunch.com/blog/2026/12/26/coinbase-corporate-cash-stolen-platform-bug/",
+   "tickers": [],
+   "zones": [
+    "forexcrunch.com"
+   ]
+  },
+  {
+   "id": "gdelt:9377956bd59e4fb3",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-26T06:30:00+00:00",
+   "title": "Beyond tariffs : India next seafood revolution starts at the pond",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+   "tickers": [],
+   "zones": [
+    "thehindubusinessline.com"
    ]
   },
   {
@@ -2260,23 +2634,7 @@
    ]
   },
   {
-   "id": "gdelt:a7b9d443b9263a90",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-26T06:30:00+00:00",
-   "title": "Coinbase confirms corporate cash stolen via platform bug",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United Kingdom",
-   "url": "https://www.forexcrunch.com/blog/2026/12/26/coinbase-corporate-cash-stolen-platform-bug/",
-   "tickers": [],
-   "zones": [
-    "forexcrunch.com"
-   ]
-  },
-  {
-   "id": "gdelt:e67e459ca9cd5c9b",
+   "id": "gdelt:7b7ec1c7591f2d21",
    "source": "gdelt",
    "kind": "news-trade",
    "ts": "2026-12-26T06:30:00+00:00",
@@ -2285,10 +2643,26 @@
    "lat": null,
    "lon": null,
    "region": "United Kingdom",
-   "url": "https://www.maldonandburnhamstandard.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "url": "https://www.newsshopper.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
    "tickers": [],
    "zones": [
-    "maldonandburnhamstandard.co.uk"
+    "newsshopper.co.uk"
+   ]
+  },
+  {
+   "id": "gdelt:8e4a7a29664d3fd1",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-26T06:30:00+00:00",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.burytimes.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "tickers": [],
+   "zones": [
+    "burytimes.co.uk"
    ]
   },
   {
@@ -2324,6 +2698,22 @@
    ]
   },
   {
+   "id": "gdelt:ef55d2758d2e784f",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-26T06:30:00+00:00",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United Kingdom",
+   "url": "https://www.southwalesguardian.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "tickers": [],
+   "zones": [
+    "southwalesguardian.co.uk"
+   ]
+  },
+  {
    "id": "gdelt:9a6e5dd76c46605c",
    "source": "gdelt",
    "kind": "news-sanctions",
@@ -2337,22 +2727,6 @@
    "tickers": [],
    "zones": [
     "aljazeera.com"
-   ]
-  },
-  {
-   "id": "gdelt:9377956bd59e4fb3",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-26T06:30:00+00:00",
-   "title": "Beyond tariffs : India next seafood revolution starts at the pond",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
-   "tickers": [],
-   "zones": [
-    "thehindubusinessline.com"
    ]
   },
   {
@@ -2424,25 +2798,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-25T12:08:00-08:00",
-   "title": "Winter Storm Warning issued December 25 at 12:08PM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.001.1",
    "source": "nws",
    "kind": "storm",
@@ -2462,16 +2817,16 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
+   "id": "nws:urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-25T10:10:00-08:00",
-   "title": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+   "ts": "2026-12-25T12:08:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 12:08PM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
    "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
+   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381a0487f35e2c3d6f00e8be1d8e27552946f446.002.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -2491,6 +2846,25 @@
    "lon": null,
    "region": "Lassen-Eastern Plumas-Eastern Sierra Counties",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.001.2",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T10:10:00-08:00",
+   "title": "Winter Storm Warning issued December 25 at 10:10AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Greater Lake Tahoe Area; Greater Lake Tahoe Area",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411087c045b7edf3ac3f8a59e445ff40a65ae98a.002.2",
    "tickers": [
     "PCG",
     "EIX"
@@ -2557,38 +2931,6 @@
    ]
   },
   {
-   "id": "gdelt:9d8f1d2a565eb652",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-25T12:00:00+00:00",
-   "title": "AI hacking tools fuel surge in cyberattack calls , Cloudflare says",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "http://www.tennesseedaily.com/news/279521515/ai-hacking-tools-fuel-surge-in-cyberattack-calls-cloudflare-says",
-   "tickers": [],
-   "zones": [
-    "tennesseedaily.com"
-   ]
-  },
-  {
-   "id": "gdelt:5a4b9806218c2c11",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-25T12:00:00+00:00",
-   "title": "Hackers using AI target weakest systems , Cloudflare warns",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "http://www.calcuttanews.net/news/279521515/hackers-using-ai-target-weakest-systems-cloudflare-warns",
-   "tickers": [],
-   "zones": [
-    "calcuttanews.net"
-   ]
-  },
-  {
    "id": "gdelt:34874067161a1e46",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -2621,19 +2963,19 @@
    ]
   },
   {
-   "id": "gdelt:3b72d3bcfc504ffc",
+   "id": "gdelt:9d8f1d2a565eb652",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-25T12:00:00+00:00",
-   "title": "Trump to sign bill tightening US restrictions on Chinese AI chip access \u2013 The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+   "title": "AI hacking tools fuel surge in cyberattack calls , Cloudflare says",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Ghana",
-   "url": "https://thestatesmanonline.com/trump-to-sign-bill-tightening-us-restrictions-on-chinese-ai-chip-access/",
+   "region": "United States",
+   "url": "http://www.tennesseedaily.com/news/279521515/ai-hacking-tools-fuel-surge-in-cyberattack-calls-cloudflare-says",
    "tickers": [],
    "zones": [
-    "thestatesmanonline.com"
+    "tennesseedaily.com"
    ]
   },
   {
@@ -2650,6 +2992,38 @@
    "tickers": [],
    "zones": [
     "newsweek.com"
+   ]
+  },
+  {
+   "id": "gdelt:5a4b9806218c2c11",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-25T12:00:00+00:00",
+   "title": "Hackers using AI target weakest systems , Cloudflare warns",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "http://www.calcuttanews.net/news/279521515/hackers-using-ai-target-weakest-systems-cloudflare-warns",
+   "tickers": [],
+   "zones": [
+    "calcuttanews.net"
+   ]
+  },
+  {
+   "id": "gdelt:3b72d3bcfc504ffc",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-25T12:00:00+00:00",
+   "title": "Trump to sign bill tightening US restrictions on Chinese AI chip access \u2013 The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Ghana",
+   "url": "https://thestatesmanonline.com/trump-to-sign-bill-tightening-us-restrictions-on-chinese-ai-chip-access/",
+   "tickers": [],
+   "zones": [
+    "thestatesmanonline.com"
    ]
   },
   {
@@ -2688,22 +3062,6 @@
    ]
   },
   {
-   "id": "gdelt:b1e9d7047fd6b41d",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Trump says he will sign the bill tightening advanced AI chips exports",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "China",
-   "url": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
-   "tickers": [],
-   "zones": [
-    "beijingbulletin.com"
-   ]
-  },
-  {
    "id": "gdelt:48921c56eeae0f1f",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2736,37 +3094,19 @@
    ]
   },
   {
-   "id": "gdelt:6e2fa4980509fee9",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "livemint.com"
-   ]
-  },
-  {
-   "id": "gdelt:6f401d31457ec582",
+   "id": "gdelt:6dad2502b8d9bc1c",
    "source": "gdelt",
    "kind": "news-cyber",
    "ts": "2026-12-25T10:15:00+00:00",
-   "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . ",
+   "title": "Macron calls on Iranian president to stop  hostile action against France \u2013 Ghanamma . com",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/",
+   "region": "Ghana",
+   "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
    "tickers": [],
    "zones": [
-    "fool.com"
+    "ghanamma.com"
    ]
   },
   {
@@ -2786,6 +3126,38 @@
    ]
   },
   {
+   "id": "gdelt:b1e9d7047fd6b41d",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-25T10:15:00+00:00",
+   "title": "Trump says he will sign the bill tightening advanced AI chips exports",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "China",
+   "url": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
+   "tickers": [],
+   "zones": [
+    "beijingbulletin.com"
+   ]
+  },
+  {
+   "id": "gdelt:6f401d31457ec582",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-25T10:15:00+00:00",
+   "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . ",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/",
+   "tickers": [],
+   "zones": [
+    "fool.com"
+   ]
+  },
+  {
    "id": "gdelt:d1c40d184f0aa307",
    "source": "gdelt",
    "kind": "news-trade",
@@ -2802,34 +3174,22 @@
    ]
   },
   {
-   "id": "gdelt:6dad2502b8d9bc1c",
+   "id": "gdelt:6e2fa4980509fee9",
    "source": "gdelt",
-   "kind": "news-cyber",
+   "kind": "news-trade",
    "ts": "2026-12-25T10:15:00+00:00",
-   "title": "Macron calls on Iranian president to stop  hostile action against France \u2013 Ghanamma . com",
+   "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Ghana",
-   "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
-   "tickers": [],
+   "region": "India",
+   "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+   "tickers": [
+    "NVDA"
+   ],
    "zones": [
-    "ghanamma.com"
+    "livemint.com"
    ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-25T04:32:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 25 at 4:32AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Oswego; Jefferson; Lewis",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
-   "tickers": [],
-   "zones": []
   },
   {
    "id": "nws:urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
@@ -2842,6 +3202,20 @@
    "lon": null,
    "region": "Northern Erie; Genesee; Wyoming; Southern Erie",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-25T04:32:00-05:00",
+   "title": "Lake Effect Snow Warning issued December 25 at 4:32AM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Oswego; Jefferson; Lewis",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
    "tickers": [],
    "zones": []
   },
@@ -2898,25 +3272,6 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-24T22:09:00-08:00",
-   "title": "Winter Storm Warning issued December 24 at 10:09PM PST until December 25 at 1:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Northeastern Trinity",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.001.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.002.1",
    "source": "nws",
    "kind": "storm",
@@ -2927,6 +3282,25 @@
    "lon": null,
    "region": "Southern Trinity; Northwestern and Central Trinity",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.002.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.001.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-24T22:09:00-08:00",
+   "title": "Winter Storm Warning issued December 24 at 10:09PM PST until December 25 at 1:00AM PST by NWS Eureka CA",
+   "magnitude": "Severe",
+   "lat": null,
+   "lon": null,
+   "region": "Northeastern Trinity",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.213b380fcaccff3c9ffb6602a2c553f54ea8cfe3.001.1",
    "tickers": [
     "PCG",
     "EIX"
@@ -2997,25 +3371,6 @@
    "zones": []
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-24T11:00:00-08:00",
-   "title": "Winter Storm Warning issued December 24 at 11:00AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
    "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.002.1",
    "source": "nws",
    "kind": "storm",
@@ -3035,18 +3390,23 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
+   "id": "nws:urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
    "source": "nws",
    "kind": "storm",
-   "ts": "2026-12-24T13:57:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 24 at 1:57PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
+   "ts": "2026-12-24T11:00:00-08:00",
+   "title": "Winter Storm Warning issued December 24 at 11:00AM PST until December 26 at 10:00PM PST by NWS Sacramento CA",
+   "magnitude": "Severe",
    "lat": null,
    "lon": null,
-   "region": "Oswego; Jefferson; Lewis",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
-   "tickers": [],
-   "zones": []
+   "region": "Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; Eas",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76967121ed6a647fd83afd3a9627e56236a58bad.001.1",
+   "tickers": [
+    "PCG",
+    "EIX"
+   ],
+   "zones": [
+    "California utilities"
+   ]
   },
   {
    "id": "nws:urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
@@ -3059,6 +3419,20 @@
    "lon": null,
    "region": "Northern Erie; Genesee; Wyoming; Southern Erie",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
+   "tickers": [],
+   "zones": []
+  },
+  {
+   "id": "nws:urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
+   "source": "nws",
+   "kind": "storm",
+   "ts": "2026-12-24T13:57:00-05:00",
+   "title": "Lake Effect Snow Warning issued December 24 at 1:57PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
+   "magnitude": "Extreme",
+   "lat": null,
+   "lon": null,
+   "region": "Oswego; Jefferson; Lewis",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
    "tickers": [],
    "zones": []
   },
@@ -3129,38 +3503,6 @@
    "zones": []
   },
   {
-   "id": "gdelt:d37ad122d3b22690",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "HelloFresh says some customer information accessed in AI cyberattack",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Lebanon",
-   "url": "https://cedarnews.net/newstasks/1335126/hellofresh-some-customer-says-information-accessed-ai/",
-   "tickers": [],
-   "zones": [
-    "cedarnews.net"
-   ]
-  },
-  {
-   "id": "gdelt:1a9d14bc2308b9cf",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "Banking cyberattacks mount as BoI , CSB Bank report security breaches",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "India",
-   "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
-   "tickers": [],
-   "zones": [
-    "thehindu.com"
-   ]
-  },
-  {
    "id": "gdelt:d28c20cb5a58dd52",
    "source": "gdelt",
    "kind": "news-trade",
@@ -3174,54 +3516,6 @@
    "tickers": [],
    "zones": [
     "pakistantoday.com.pk"
-   ]
-  },
-  {
-   "id": "gdelt:533722506c0014d8",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "Ontario News Today : Snow squall alert , Lotto Max prize grows",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Canada",
-   "url": "https://www.orangeville.com/news/ontario-news-today-dec-24-2026/article_44b8dfee-44b7-549a-b9fe-5b628ffa1b4e.html",
-   "tickers": [],
-   "zones": [
-    "orangeville.com"
-   ]
-  },
-  {
-   "id": "gdelt:f093fb0ecb3af300",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "",
-   "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
-   "tickers": [],
-   "zones": [
-    "toronto.citynews.ca"
-   ]
-  },
-  {
-   "id": "gdelt:ca67819adca1299d",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T16:45:00+00:00",
-   "title": "Ikea Canada says customers impacted by personal data breach",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Lebanon",
-   "url": "https://cedarnews.net/newstasks/1335108/ikea-canada-customers-says-impacted-personal-data/",
-   "tickers": [],
-   "zones": [
-    "cedarnews.net"
    ]
   },
   {
@@ -3241,19 +3535,19 @@
    ]
   },
   {
-   "id": "gdelt:0c11165f03998ea7",
+   "id": "gdelt:ca67819adca1299d",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-24T16:45:00+00:00",
-   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
+   "title": "Ikea Canada says customers impacted by personal data breach",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Canada",
-   "url": "https://www.wellandtribune.ca/business/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/article_f53ccadc-43c9-588d-a4cd-9fc792ba34cb.html",
+   "region": "Lebanon",
+   "url": "https://cedarnews.net/newstasks/1335108/ikea-canada-customers-says-impacted-personal-data/",
    "tickers": [],
    "zones": [
-    "wellandtribune.ca"
+    "cedarnews.net"
    ]
   },
   {
@@ -3273,115 +3567,83 @@
    ]
   },
   {
-   "id": "gdelt:2660eb49b0b0a8f8",
+   "id": "gdelt:533722506c0014d8",
    "source": "gdelt",
    "kind": "news-cyber",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "Cyberattacks that have CEOs  panicking  may be the best thing to happen to this 120 - year - old American photocopy machine company in 2026",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "Ontario News Today : Snow squall alert , Lotto Max prize grows",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://www.orangeville.com/news/ontario-news-today-dec-24-2026/article_44b8dfee-44b7-549a-b9fe-5b628ffa1b4e.html",
+   "tickers": [],
+   "zones": [
+    "orangeville.com"
+   ]
+  },
+  {
+   "id": "gdelt:1a9d14bc2308b9cf",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "Banking cyberattacks mount as BoI , CSB Bank report security breaches",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "India",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/cyberattacks-that-have-ceos-panicking-may-be-the-best-thing-to-happen-to-this-120-year-old-american-photocopy-machine-company-in-2026/articleshow/137014045.cms",
+   "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
    "tickers": [],
    "zones": [
-    "timesofindia.indiatimes.com"
+    "thehindu.com"
    ]
   },
   {
-   "id": "gdelt:6774d646c7f16096",
+   "id": "gdelt:0c11165f03998ea7",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Canada",
+   "url": "https://www.wellandtribune.ca/business/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/article_f53ccadc-43c9-588d-a4cd-9fc792ba34cb.html",
+   "tickers": [],
+   "zones": [
+    "wellandtribune.ca"
+   ]
+  },
+  {
+   "id": "gdelt:f093fb0ecb3af300",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "",
+   "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
+   "tickers": [],
+   "zones": [
+    "toronto.citynews.ca"
+   ]
+  },
+  {
+   "id": "gdelt:d37ad122d3b22690",
    "source": "gdelt",
    "kind": "news-cyber",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "ReEmployCT Still Down As Of Wednesday , December 23 , Recovery Team Still Resolving Issues",
+   "ts": "2026-12-24T16:45:00+00:00",
+   "title": "HelloFresh says some customer information accessed in AI cyberattack",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.newtownbee.com/12242026/reemployct-still-down-as-of-wednesday-december-23-recovery-team-still-resolving-issues/",
+   "region": "Lebanon",
+   "url": "https://cedarnews.net/newstasks/1335126/hellofresh-some-customer-says-information-accessed-ai/",
    "tickers": [],
    "zones": [
-    "newtownbee.com"
-   ]
-  },
-  {
-   "id": "gdelt:1b0bd8925c252c56",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
-   "tickers": [],
-   "zones": [
-    "wdsu.com"
-   ]
-  },
-  {
-   "id": "gdelt:0f97cc83f6025ae8",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-   "tickers": [],
-   "zones": [
-    "veropatriot.iheart.com"
-   ]
-  },
-  {
-   "id": "gdelt:8c98027b63ae0a37",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://wccfradio.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-   "tickers": [],
-   "zones": [
-    "wccfradio.iheart.com"
-   ]
-  },
-  {
-   "id": "gdelt:dfd977e9048d2305",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-   "tickers": [],
-   "zones": [
-    "wspd.iheart.com"
-   ]
-  },
-  {
-   "id": "gdelt:69232295feda621c",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T16:00:00+00:00",
-   "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-   "tickers": [],
-   "zones": [
-    "twincitiesnewstalk.iheart.com"
+    "cedarnews.net"
    ]
   },
   {
@@ -3417,19 +3679,35 @@
    ]
   },
   {
-   "id": "gdelt:8d9209060126809b",
+   "id": "gdelt:6774d646c7f16096",
    "source": "gdelt",
    "kind": "news-cyber",
    "ts": "2026-12-24T16:00:00+00:00",
-   "title": "Canada ATMs face cash shortages after government cyberattack warning",
+   "title": "ReEmployCT Still Down As Of Wednesday , December 23 , Recovery Team Still Resolving Issues",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "Greece",
-   "url": "https://www.bankingnews.gr/diethni/articles/919089/canada-atms-face-cash-shortages-after-government-cyberattack-warning",
+   "region": "United States",
+   "url": "https://www.newtownbee.com/12242026/reemployct-still-down-as-of-wednesday-december-23-recovery-team-still-resolving-issues/",
    "tickers": [],
    "zones": [
-    "bankingnews.gr"
+    "newtownbee.com"
+   ]
+  },
+  {
+   "id": "gdelt:2660eb49b0b0a8f8",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "Cyberattacks that have CEOs  panicking  may be the best thing to happen to this 120 - year - old American photocopy machine company in 2026",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "India",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/cyberattacks-that-have-ceos-panicking-may-be-the-best-thing-to-happen-to-this-120-year-old-american-photocopy-machine-company-in-2026/articleshow/137014045.cms",
+   "tickers": [],
+   "zones": [
+    "timesofindia.indiatimes.com"
    ]
   },
   {
@@ -3446,6 +3724,102 @@
    "tickers": [],
    "zones": [
     "wsbt.com"
+   ]
+  },
+  {
+   "id": "gdelt:1b0bd8925c252c56",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "US and China extend trade truce , but tech restrictions could complicate future talks",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+   "tickers": [],
+   "zones": [
+    "wdsu.com"
+   ]
+  },
+  {
+   "id": "gdelt:0f97cc83f6025ae8",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "veropatriot.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:69232295feda621c",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "twincitiesnewstalk.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:8c98027b63ae0a37",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wccfradio.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "wccfradio.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:dfd977e9048d2305",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "tickers": [],
+   "zones": [
+    "wspd.iheart.com"
+   ]
+  },
+  {
+   "id": "gdelt:8d9209060126809b",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T16:00:00+00:00",
+   "title": "Canada ATMs face cash shortages after government cyberattack warning",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Greece",
+   "url": "https://www.bankingnews.gr/diethni/articles/919089/canada-atms-face-cash-shortages-after-government-cyberattack-warning",
+   "tickers": [],
+   "zones": [
+    "bankingnews.gr"
    ]
   },
   {
@@ -3567,70 +3941,6 @@
    "zones": []
   },
   {
-   "id": "gdelt:929a6187c76dba5e",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Trump extends China trade truce , holding down tariffs",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
-   "tickers": [],
-   "zones": [
-    "inquisitr.com"
-   ]
-  },
-  {
-   "id": "gdelt:ab2ae8ce640a69ad",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Current and former Vail Resort employees should be on high alert following data breach",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/",
-   "tickers": [],
-   "zones": [
-    "vaildaily.com"
-   ]
-  },
-  {
-   "id": "gdelt:e40f5f09d73fa1e7",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Small firms fear hacks as government shuts services",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.illawarramercury.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services/",
-   "tickers": [],
-   "zones": [
-    "illawarramercury.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:2de1f02ace2c3478",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Small firms fear hacks as government shuts services",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Australia",
-   "url": "https://www.greatlakesadvocate.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services/",
-   "tickers": [],
-   "zones": [
-    "greatlakesadvocate.com.au"
-   ]
-  },
-  {
    "id": "gdelt:3dfec886be1237e9",
    "source": "gdelt",
    "kind": "news-cyber",
@@ -3644,22 +3954,6 @@
    "tickers": [],
    "zones": [
     "dailyadvertiser.com.au"
-   ]
-  },
-  {
-   "id": "gdelt:a292e49862d209c2",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Police to review cybersecurity law as attacks on critical infrastructure exceed 10 , 000 a day",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Macau",
-   "url": "https://macaudailytimes.com.mo/police-to-review-cybersecurity-law-as-attacks-on-critical-infrastructure-exceed-10000-a-day.html",
-   "tickers": [],
-   "zones": [
-    "macaudailytimes.com.mo"
    ]
   },
   {
@@ -3679,6 +3973,38 @@
    ]
   },
   {
+   "id": "gdelt:a292e49862d209c2",
+   "source": "gdelt",
+   "kind": "news-cyber",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Police to review cybersecurity law as attacks on critical infrastructure exceed 10 , 000 a day",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "Macau",
+   "url": "https://macaudailytimes.com.mo/police-to-review-cybersecurity-law-as-attacks-on-critical-infrastructure-exceed-10000-a-day.html",
+   "tickers": [],
+   "zones": [
+    "macaudailytimes.com.mo"
+   ]
+  },
+  {
+   "id": "gdelt:929a6187c76dba5e",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Trump extends China trade truce , holding down tariffs",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+   "tickers": [],
+   "zones": [
+    "inquisitr.com"
+   ]
+  },
+  {
    "id": "gdelt:b3b10075644e7a56",
    "source": "gdelt",
    "kind": "news-trade",
@@ -3695,51 +4021,35 @@
    ]
   },
   {
-   "id": "gdelt:482d877516f0e056",
+   "id": "gdelt:2de1f02ace2c3478",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "title": "Small firms fear hacks as government shuts services",
    "magnitude": null,
    "lat": null,
    "lon": null,
-   "region": "United States",
-   "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "region": "Australia",
+   "url": "https://www.greatlakesadvocate.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services/",
    "tickers": [],
    "zones": [
-    "koat.com"
+    "greatlakesadvocate.com.au"
    ]
   },
   {
-   "id": "gdelt:ce3a1970d21aefd9",
+   "id": "gdelt:ab2ae8ce640a69ad",
    "source": "gdelt",
-   "kind": "news-trade",
+   "kind": "news-cyber",
    "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "title": "Current and former Vail Resort employees should be on high alert following data breach",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "https://www.wdsu.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "url": "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/",
    "tickers": [],
    "zones": [
-    "wdsu.com"
-   ]
-  },
-  {
-   "id": "gdelt:c61971c09f22b309",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-24T01:15:00+00:00",
-   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
-   "tickers": [],
-   "zones": [
-    "dailyadvance.com"
+    "vaildaily.com"
    ]
   },
   {
@@ -3775,348 +4085,68 @@
    ]
   },
   {
-   "id": "nws:urn:oid:2.49.0.1.840.0.672948990776c0f8e126d059cb3747df230ddbe0.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T17:14:00-06:00",
-   "title": "Tornado Watch issued December 23 at 5:14PM CST until December 23 at 8:00PM CST by NWS Nashville TN",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Bedford, TN; Cannon, TN; Clay, TN; Coffee, TN; Davidson, TN; De Kalb, TN; Giles, TN; Grundy, TN; Jackson, TN; Macon, TN; Marshall, TN; Maury, TN; Overton, TN; P",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.672948990776c0f8e126d059cb3747df230ddbe0.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.003.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T18:13:00-05:00",
-   "title": "Tornado Watch issued December 23 at 6:13PM EST until December 23 at 9:00PM EST by NWS Tallahassee FL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Apalachee Bay or Coastal Waters From Keaton Beach to Ochlockonee River Fl out to 20 Nm; St. Andrews Bay Waterways; Coastal waters from Okaloosa-Walton County Li",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.003.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T18:13:00-05:00",
-   "title": "Tornado Watch issued December 23 at 6:13PM EST until December 23 at 9:00PM EST by NWS Tallahassee FL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Houston, AL; Bay, FL; Calhoun, FL; Franklin, FL; Gadsden, FL; Gulf, FL; Jackson, FL; Jefferson, FL; Leon, FL; Liberty, FL; Madison, FL; Taylor, FL; Wakulla, FL;",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d12ce19eca6734c046f276cb037bf2703d36ec3a.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.7f647af1bf3cb4f2103d639b80cb14cbea6c04c2.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T18:03:00-05:00",
-   "title": "Tornado Watch issued December 23 at 6:03PM EST until December 23 at 9:00PM EST by NWS Louisville KY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Allen, KY; Barren, KY; Bullitt, KY; Cumberland, KY; Green, KY; Hardin, KY; Hart, KY; Jefferson, KY; Larue, KY; Metcalfe, KY; Monroe, KY; Nelson, KY",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f647af1bf3cb4f2103d639b80cb14cbea6c04c2.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.fac5b22bef065eba05d5c5ce9ee03bd11943b5b3.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T17:01:00-06:00",
-   "title": "Tornado Watch issued December 23 at 5:01PM CST until December 23 at 8:00PM CST by NWS Huntsville AL",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Cullman, AL; DeKalb, AL; Jackson, AL; Limestone, AL; Madison, AL; Marshall, AL; Morgan, AL; Franklin, TN; Lincoln, TN; Moore, TN",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fac5b22bef065eba05d5c5ce9ee03bd11943b5b3.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.6822f2e7266176229f73e8d45343725e925fa55c.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:26:00-09:00",
-   "title": "Blizzard Warning issued December 23 at 1:26PM AKST until December 25 at 3:00AM AKST by NWS Fairbanks AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Western Arctic Coast",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6822f2e7266176229f73e8d45343725e925fa55c.001.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.74187b45481931200869dcd8ad45ae28b533f640.001.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T14:50:00-07:00",
-   "title": "Blizzard Warning issued December 23 at 2:50PM MST until December 25 at 3:00AM MST by NWS Great Falls MT",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "East Glacier Park Region; Northern High Plains",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74187b45481931200869dcd8ad45ae28b533f640.001.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.5c0db5a0b11c8fedc405cc8a573b1a1924a70e9f.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T12:17:00-09:00",
-   "title": "Blizzard Warning issued December 23 at 12:17PM AKST until December 25 at 3:00AM AKST by NWS Fairbanks AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Shishmaref; Bering Strait Coast",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c0db5a0b11c8fedc405cc8a573b1a1924a70e9f.001.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "gdelt:8dc8b84c12d3c7dd",
+   "id": "gdelt:482d877516f0e056",
    "source": "gdelt",
    "kind": "news-trade",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "Iraq",
-   "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-   "tickers": [],
-   "zones": [
-    "iraqsun.com"
-   ]
-  },
-  {
-   "id": "gdelt:14e15d88402aacc3",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Trump administration says the US , China have agreed to extend their trade truce",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "United States",
-   "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+   "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538",
    "tickers": [],
    "zones": [
-    "batonrougepost.com"
+    "koat.com"
    ]
   },
   {
-   "id": "gdelt:354530e681372309",
+   "id": "gdelt:c61971c09f22b309",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
+   "tickers": [],
+   "zones": [
+    "dailyadvance.com"
+   ]
+  },
+  {
+   "id": "gdelt:ce3a1970d21aefd9",
+   "source": "gdelt",
+   "kind": "news-trade",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "magnitude": null,
+   "lat": null,
+   "lon": null,
+   "region": "United States",
+   "url": "https://www.wdsu.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "tickers": [],
+   "zones": [
+    "wdsu.com"
+   ]
+  },
+  {
+   "id": "gdelt:e40f5f09d73fa1e7",
    "source": "gdelt",
    "kind": "news-cyber",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Why the ACA marketplace seems to have fewer sign - ups during open enrollment",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://www.wvik.org/2026-12-23/why-the-aca-marketplace-seems-to-have-fewer-sign-ups-during-open-enrollment",
-   "tickers": [],
-   "zones": [
-    "wvik.org"
-   ]
-  },
-  {
-   "id": "gdelt:c24cdea2221fce6c",
-   "source": "gdelt",
-   "kind": "news-trade",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
-   "magnitude": null,
-   "lat": null,
-   "lon": null,
-   "region": "United States",
-   "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
-   "tickers": [
-    "NVDA"
-   ],
-   "zones": [
-    "dailycaller.com"
-   ]
-  },
-  {
-   "id": "gdelt:09963d6ffd8c4950",
-   "source": "gdelt",
-   "kind": "news-cyber",
-   "ts": "2026-12-23T21:15:00+00:00",
-   "title": "Small businesses battle to survive wave of cyberattacks",
+   "ts": "2026-12-24T01:15:00+00:00",
+   "title": "Small firms fear hacks as government shuts services",
    "magnitude": null,
    "lat": null,
    "lon": null,
    "region": "Australia",
-   "url": "https://www.therural.com.au/story/9413793/small-businesses-battle-to-survive-wave-of-cyberattacks/",
+   "url": "https://www.illawarramercury.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services/",
    "tickers": [],
    "zones": [
-    "therural.com.au"
+    "illawarramercury.com.au"
    ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.c756c74e0de225773119ed8126a949c566c7a882.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T12:04:00-09:00",
-   "title": "Blizzard Warning issued December 23 at 12:04PM AKST until December 24 at 3:00AM AKST by NWS Anchorage AK",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Thompson Pass",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c756c74e0de225773119ed8126a949c566c7a882.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.003.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T14:41:00-06:00",
-   "title": "Blizzard Warning issued December 23 at 2:41PM CST until December 24 at 12:00PM CST by NWS Duluth MN",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Bayfield",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.003.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.002.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T14:41:00-06:00",
-   "title": "Blizzard Warning issued December 23 at 2:41PM CST until December 24 at 9:00AM CST by NWS Duluth MN",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Southern Lake/North Shore; Southern Cook/North Shore",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d789d45d4acecc2fc32ac62ff7cbaa7022bf3bf0.002.2",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.a08a03d8b17b40993bc6ab595338f5e7d848d0f0.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T11:42:00-08:00",
-   "title": "Winter Storm Warning issued December 23 at 11:42AM PST until December 25 at 4:00AM PST by NWS Medford OR",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a08a03d8b17b40993bc6ab595338f5e7d848d0f0.001.1",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.5f8b3b86093fbabe74d6d3b287be4d4b81680a52.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T12:46:00-06:00",
-   "title": "Blizzard Warning issued December 23 at 12:46PM CST until December 24 at 6:00AM CST by NWS Des Moines IA",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Emmet; Kossuth; Winnebago; Worth; Palo Alto; Hancock; Cerro Gordo; Pocahontas; Humboldt; Wright; Franklin; Sac; Calhoun; Webster; Hamilton; Hardin; Crawford; Ca",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f8b3b86093fbabe74d6d3b287be4d4b81680a52.001.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.16feaf146af4a38dca7e2607d584d31f33ca6bf9.001.2",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T10:44:00-08:00",
-   "title": "Winter Storm Warning issued December 23 at 10:44AM PST until December 25 at 1:00AM PST by NWS Eureka CA",
-   "magnitude": "Severe",
-   "lat": null,
-   "lon": null,
-   "region": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16feaf146af4a38dca7e2607d584d31f33ca6bf9.001.2",
-   "tickers": [
-    "PCG",
-    "EIX"
-   ],
-   "zones": [
-    "California utilities"
-   ]
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:40:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 23 at 1:40PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Oswego; Jefferson; Lewis",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:40:00-05:00",
-   "title": "Lake Effect Snow Warning issued December 23 at 1:40PM EST until December 26 at 7:00AM EST by NWS Buffalo NY",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Northern Erie; Genesee; Wyoming; Southern Erie",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.e9126d4def55e9d60f2d030d67b41f8b5bf85ed0.002.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:19:00-05:00",
-   "title": "Tornado Watch issued December 23 at 1:19PM EST until December 23 at 7:00PM EST by NWS Charleston SC",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Coastal waters from Edisto Beach SC to Savannah GA out 20 NM; Coastal waters from Savannah GA to Altamaha Sound GA out 20 nm, including Grays Reef National Mari",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9126d4def55e9d60f2d030d67b41f8b5bf85ed0.002.1",
-   "tickers": [],
-   "zones": []
-  },
-  {
-   "id": "nws:urn:oid:2.49.0.1.840.0.e9126d4def55e9d60f2d030d67b41f8b5bf85ed0.001.1",
-   "source": "nws",
-   "kind": "storm",
-   "ts": "2026-12-23T13:19:00-05:00",
-   "title": "Tornado Watch issued December 23 at 1:19PM EST until December 23 at 7:00PM EST by NWS Charleston SC",
-   "magnitude": "Extreme",
-   "lat": null,
-   "lon": null,
-   "region": "Bryan, GA; Bulloch, GA; Candler, GA; Chatham, GA; Effingham, GA; Evans, GA; Liberty, GA; Long, GA; McIntosh, GA; Tattnall, GA; Beaufort, SC; Jasper, SC",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9126d4def55e9d60f2d030d67b41f8b5bf85ed0.001.1",
-   "tickers": [],
-   "zones": []
   }
  ]
 }
