@@ -4,19 +4,19 @@ Live signals only, measured from the first close after they became public. Costs
 
 ### Form 4 clusters
 
-Signals logged: 29. With a 20-day return: 6.
+Signals logged: 30. With a 20-day return: 6.
 Too few to read anything into (need 30).
 
 ### FCA short changes
 
-Signals logged: 1450. With a 20-day return: 123.
+Signals logged: 1518. With a 20-day return: 185.
 
 | measure | value |
 |---|---|
 | mean 20d return (net of assumed 1.7% cost, winsorised) | 0.8% |
-| median net | 1.0% |
-| share positive after cost | 58% |
-| mean net excess vs benchmark | -2.6% |
+| median net | 0.6% |
+| share positive after cost | 53% |
+| mean net excess vs benchmark | -2.3% |
 
 ### UK combo
 
