@@ -7,11 +7,11 @@
    "side": "long",
    "cost": 0.025,
    "logged": 29,
-   "priced": 3,
+   "priced": 6,
    "ready": false,
    "sizing": {
     "leverage": 0.0,
-    "text": "None: 3 priced signals, too few to judge (need 30)."
+    "text": "None: 6 priced signals, too few to judge (need 30)."
    }
   },
   {
