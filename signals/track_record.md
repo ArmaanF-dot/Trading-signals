@@ -9,14 +9,14 @@ Too few to read anything into (need 30).
 
 ### FCA short changes
 
-Signals logged: 1518. With a 20-day return: 185.
+Signals logged: 1543. With a 20-day return: 319.
 
 | measure | value |
 |---|---|
-| mean 20d return (net of assumed 1.7% cost, winsorised) | 0.8% |
-| median net | 0.6% |
-| share positive after cost | 53% |
-| mean net excess vs benchmark | -2.3% |
+| mean 20d return (net of assumed 1.7% cost, winsorised) | 0.6% |
+| median net | -0.1% |
+| share positive after cost | 50% |
+| mean net excess vs benchmark | -2.4% |
 
 ### UK combo
 
