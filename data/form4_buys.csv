@@ -1491,3 +1491,8 @@ accession,form_type,issuer_cik,issuer,ticker,owner_cik,owner,role,is_director,is
 0001199835-26-000447,4,0000838875,WILLAMETTE VALLEY VINEYARDS INC,WVVI,0002071307,Osborn Michael Jordan,Chief Executive Officer,False,True,Chief Executive Officer,False,2026-12-29,3000.0,1.775,5325.0,2026-12-31
 0001199835-26-000447,4,0000838875,WILLAMETTE VALLEY VINEYARDS INC,WVVI,0002071307,Osborn Michael Jordan,Chief Executive Officer,False,True,Chief Executive Officer,False,2026-12-30,7000.0,1.7604,12322.8,2026-12-31
 0001601702-26-000002,4,0001534880,"PGIM High Yield Bond Fund, Inc.",ISD,0001601702,Cignarella Robert,Other,False,False,,False,2026-12-29,8900.0,11.1736,99445.04,2026-12-31
+0001213900-26-134246,4/A,0002014254,FST Corp.,KBSX,0002128223,Chao Marie Wen-Chi,EVP & General Administration,False,True,EVP & General Administration,False,2026-05-04,100.0,1.34,134.0,2026-12-31
+0001213900-26-134246,4/A,0002014254,FST Corp.,KBSX,0002128223,Chao Marie Wen-Chi,EVP & General Administration,False,True,EVP & General Administration,False,2026-07-17,100.0,0.88,88.0,2026-12-31
+0001213900-26-134246,4/A,0002014254,FST Corp.,KBSX,0002128223,Chao Marie Wen-Chi,EVP & General Administration,False,True,EVP & General Administration,False,2026-12-17,100.0,1.22,122.0,2026-12-31
+0001213900-26-134245,4/A,0002014254,FST Corp.,KBSX,0002127899,Tadla Sebastian Waldemar,Chief Financial Officer,False,True,Chief Financial Officer,False,2026-07-16,13.0,0.96,12.48,2026-12-31
+0001213900-26-134245,4/A,0002014254,FST Corp.,KBSX,0002127899,Tadla Sebastian Waldemar,Chief Financial Officer,False,True,Chief Financial Officer,False,2026-07-17,2.0,0.8951,1.79,2026-12-31
