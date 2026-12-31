@@ -4,12 +4,12 @@ Live signals only, measured from the first close after they became public. Costs
 
 ### Form 4 clusters
 
-Signals logged: 30. With a 20-day return: 6.
+Signals logged: 30. With a 20-day return: 7.
 Too few to read anything into (need 30).
 
 ### FCA short changes
 
-Signals logged: 1543. With a 20-day return: 319.
+Signals logged: 1603. With a 20-day return: 319.
 
 | measure | value |
 |---|---|
@@ -30,7 +30,7 @@ Monthly cohorts of 20-day trades after the assumed cost; FCA rises taken as shor
 |---|---|---|---|---|---|---|---|
 | FCA short rises, shorted | 1 months | n/a | n/a | n/a | n/a | n/a | none |
 
-- **Form 4 clusters**: None: 6 priced signals, too few to judge (need 30).
+- **Form 4 clusters**: None: 7 priced signals, too few to judge (need 30).
 - **FCA short rises, shorted**: None: 1 months is too short a record to size from (need 36).
 - **UK combo**: None: no signals logged yet.
 

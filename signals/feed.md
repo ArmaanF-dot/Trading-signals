@@ -1,4 +1,4 @@
-# Signal feed (2026-12-30)
+# Signal feed (2026-12-31)
 
 _Research signals, not advice. Backtests found no standalone edge after costs; use as inputs only and paper trade first._
 
@@ -12,43 +12,44 @@ _Research signals, not advice. Backtests found no standalone edge after costs; u
 - **VLX.L** (UK, fca_short_rise, 2026-12-22): VOLEX PLC: aggregate net short up 0.55pp over 30 days, now 2.23%
 - **ITM.L** (UK, fca_short_rise, 2026-12-22): ITM Power PLC: aggregate net short up 0.85pp over 30 days, now 3.07%
 - **XPS.L** (UK, fca_short_rise, 2026-12-22): XPS PENSIONS GROUP PLC: aggregate net short up 0.61pp over 30 days, now 3.04%
-- **INF.L** (UK, fca_short_rise, 2026-12-22): INFORMA PLC: aggregate net short up 0.53pp over 30 days, now 3.25%
+- **INF.L** (UK, fca_short_rise, 2026-12-22): INFORMA PLC: aggregate net short up 0.53pp over 30 days, now 3.34%
 - **AUTO.L** (UK, fca_short_rise, 2026-12-22): AUTO TRADER GROUP PLC: aggregate net short up 0.84pp over 30 days, now 4.54%
 - **GROW.L** (UK, fca_short_rise, 2026-12-22): MOLTEN VENTURES PLC: aggregate net short up 0.91pp over 30 days, now 2.41%
 - **SE0015658109** (UK, fca_short_rise, 2026-12-22): EPIROC AKTIEBOLAG: aggregate net short up 0.52pp over 30 days, now 1.52%
-- **CH0010570767** (UK, fca_short_rise, 2026-12-23): CHOCOLADEFABRIKEN LINDT & SPRÜNGLI AG: aggregate net short up 0.63pp over 30 days, now 5.56%
+- **CH0010570767** (UK, fca_short_rise, 2026-12-23): CHOCOLADEFABRIKEN LINDT & SPRÜNGLI AG: aggregate net short up 0.63pp over 30 days, now 5.55%
 - **FR0013258662** (UK, fca_short_rise, 2026-12-23): AYVENS: aggregate net short up 0.89pp over 30 days, now 4.54%
 - **VANQ.L** (UK, fca_short_rise, 2026-12-23): Vanquis Banking Group Plc: aggregate net short up 1.69pp over 30 days, now 5.12%
-- **SGE.L** (UK, fca_short_rise, 2026-12-23): THE SAGE GROUP PLC.: aggregate net short up 0.78pp over 30 days, now 1.35%
 - **SDLF.L** (UK, fca_short_rise, 2026-12-23): Standard Life plc: aggregate net short up 0.89pp over 30 days, now 1.68%
-- **IBST.L** (UK, fca_short_rise, 2026-12-23): IBSTOCK PLC: aggregate net short up 1.37pp over 30 days, now 16.12%
 - **NL0012650360** (UK, fca_short_rise, 2026-12-23): RHI MAGNESITA N.V.: aggregate net short up 0.52pp over 30 days, now 1.52%
-- **DSCV.L** (UK, fca_short_rise, 2026-12-24): DISCOVERIE GROUP PLC: aggregate net short up 1.03pp over 30 days, now 1.94%
-- **KGF.L** (UK, fca_short_rise, 2026-12-24): KINGFISHER PLC: aggregate net short up 1.16pp over 30 days, now 10.99%
-- **CWR.L** (UK, fca_short_rise, 2026-12-24): CERES POWER HOLDINGS PLC: aggregate net short up 1.07pp over 30 days, now 22.77%
-- **LAND.L** (UK, fca_short_rise, 2026-12-24): LAND SECURITIES GROUP PLC: aggregate net short up 2.13pp over 30 days, now 5.88%
-- **WIZZ.L** (UK, fca_short_rise, 2026-12-24): Wizz Air Holdings PLC: aggregate net short up 0.51pp over 30 days, now 10.72%
-- **ROSE.L** (UK, fca_short_rise, 2026-12-24): Rosebank Industries Plc: aggregate net short up 0.54pp over 30 days, now 4.44%
-- **STJ.L** (UK, fca_short_rise, 2026-12-29): St. James's Place PLC: aggregate net short up 0.71pp over 30 days, now 4.70%
-- **BRBY.L** (UK, fca_short_rise, 2026-12-29): BURBERRY GROUP PLC: aggregate net short up 4.07pp over 30 days, now 7.67%
+- **DSCV.L** (UK, fca_short_rise, 2026-12-24): DISCOVERIE GROUP PLC: aggregate net short up 1.03pp over 30 days, now 2.01%
+- **KGF.L** (UK, fca_short_rise, 2026-12-24): KINGFISHER PLC: aggregate net short up 1.16pp over 30 days, now 11.07%
+- **ROSE.L** (UK, fca_short_rise, 2026-12-24): Rosebank Industries Plc: aggregate net short up 0.54pp over 30 days, now 4.43%
 - **CNA.L** (UK, fca_short_rise, 2026-12-29): CENTRICA PLC: aggregate net short up 0.85pp over 30 days, now 1.92%
-- **SER.L** (UK, fca_short_rise, 2026-12-29): SERICA ENERGY PLC: aggregate net short up 1.04pp over 30 days, now 3.40%
 - **WTB.L** (UK, fca_short_rise, 2026-12-29): WHITBREAD PLC: aggregate net short up 0.97pp over 30 days, now 5.91%
-- **SMWH.L** (UK, fca_short_rise, 2026-12-29): WH SMITH PLC: aggregate net short up 1.44pp over 30 days, now 13.94%
-- **CRST.L** (UK, fca_short_rise, 2026-12-29): CREST NICHOLSON HOLDINGS PLC: aggregate net short up 1.11pp over 30 days, now 14.26%
+- **SMWH.L** (UK, fca_short_rise, 2026-12-29): WH SMITH PLC: aggregate net short up 1.44pp over 30 days, now 14.02%
 - **GB00BF4HYT85** (UK, fca_short_rise, 2026-12-29): Lion Finance Group PLC: aggregate net short up 0.60pp over 30 days, now 1.81%
-- **ABDN.L** (UK, fca_short_rise, 2026-12-29): Aberdeen Group plc: aggregate net short up 0.89pp over 30 days, now 3.04%
 - **BBOX.L** (UK, fca_short_rise, 2026-12-29): TRITAX BIG BOX REIT PLC: aggregate net short up 0.91pp over 30 days, now 2.11%
-- **JD.L** (UK, fca_short_rise, 2026-12-29): JD SPORTS FASHION PLC: aggregate net short up 0.58pp over 30 days, now 3.24%
-- **RKT.L** (UK, fca_short_rise, 2026-12-29): RECKITT BENCKISER GROUP PLC: aggregate net short up 0.56pp over 30 days, now 1.51%
-- **EMG.L** (UK, fca_short_rise, 2026-12-29): MAN GROUP PLC: aggregate net short up 1.35pp over 30 days, now 1.84%
-- **AU0000397705** (UK, fca_short_rise, 2026-12-30): GREATLAND RESOURCES LIMITED: aggregate net short up 0.86pp over 30 days, now 2.11%
+- **JD.L** (UK, fca_short_rise, 2026-12-29): JD SPORTS FASHION PLC: aggregate net short up 0.58pp over 30 days, now 3.23%
+- **EMG.L** (UK, fca_short_rise, 2026-12-29): MAN GROUP PLC: aggregate net short up 1.35pp over 30 days, now 1.90%
 - **BWY.L** (UK, fca_short_rise, 2026-12-30): BELLWAY P L C: aggregate net short up 1.25pp over 30 days, now 5.64%
-- **VTY.L** (UK, fca_short_rise, 2026-12-30): Vistry Group PLC: aggregate net short up 0.88pp over 30 days, now 16.03%
-- **MKS.L** (UK, fca_short_rise, 2026-12-30): MARKS AND SPENCER GROUP P.L.C.: aggregate net short up 1.44pp over 30 days, now 4.70%
+- **MKS.L** (UK, fca_short_rise, 2026-12-30): MARKS AND SPENCER GROUP P.L.C.: aggregate net short up 1.44pp over 30 days, now 4.68%
 - **DOCS.L** (UK, fca_short_rise, 2026-12-30): DR. MARTENS PLC: aggregate net short up 0.54pp over 30 days, now 5.18%
-- **BKG.L** (UK, fca_short_rise, 2026-12-30): THE BERKELEY GROUP HOLDINGS PLC: aggregate net short up 0.63pp over 30 days, now 4.90%
-- **US25520W1071** (UK, fca_short_rise, 2026-12-30): Diversified Energy Company: aggregate net short up 1.94pp over 30 days, now 11.83%
+- **AU0000397705** (UK, fca_short_rise, 2026-12-31): GREATLAND RESOURCES LIMITED: aggregate net short up 0.96pp over 30 days, now 2.21%
+- **CH0024608827** (UK, fca_short_rise, 2026-12-31): Partners Group Holding AG: aggregate net short up 0.70pp over 30 days, now 8.30%
+- **VTY.L** (UK, fca_short_rise, 2026-12-31): Vistry Group PLC: aggregate net short up 1.16pp over 30 days, now 16.31%
+- **STJ.L** (UK, fca_short_rise, 2026-12-31): St. James's Place PLC: aggregate net short up 0.98pp over 30 days, now 4.97%
+- **BRBY.L** (UK, fca_short_rise, 2026-12-31): BURBERRY GROUP PLC: aggregate net short up 4.17pp over 30 days, now 7.77%
+- **SER.L** (UK, fca_short_rise, 2026-12-31): SERICA ENERGY PLC: aggregate net short up 0.84pp over 30 days, now 3.20%
+- **SGE.L** (UK, fca_short_rise, 2026-12-31): THE SAGE GROUP PLC.: aggregate net short up 1.00pp over 30 days, now 1.57%
+- **CRST.L** (UK, fca_short_rise, 2026-12-31): CREST NICHOLSON HOLDINGS PLC: aggregate net short up 1.34pp over 30 days, now 14.49%
+- **ABDN.L** (UK, fca_short_rise, 2026-12-31): Aberdeen Group plc: aggregate net short up 1.07pp over 30 days, now 3.22%
+- **CWR.L** (UK, fca_short_rise, 2026-12-31): CERES POWER HOLDINGS PLC: aggregate net short up 1.42pp over 30 days, now 23.12%
+- **BKG.L** (UK, fca_short_rise, 2026-12-31): THE BERKELEY GROUP HOLDINGS PLC: aggregate net short up 0.53pp over 30 days, now 4.80%
+- **GB00BTWSXB68** (UK, fca_short_rise, 2026-12-31): THE BEAUTY TECH GROUP PLC: aggregate net short up 0.56pp over 30 days, now 0.86%
+- **LAND.L** (UK, fca_short_rise, 2026-12-31): LAND SECURITIES GROUP PLC: aggregate net short up 1.93pp over 30 days, now 5.68%
+- **IBST.L** (UK, fca_short_rise, 2026-12-31): IBSTOCK PLC: aggregate net short up 1.59pp over 30 days, now 16.34%
+- **WIZZ.L** (UK, fca_short_rise, 2026-12-31): Wizz Air Holdings PLC: aggregate net short up 0.73pp over 30 days, now 10.94%
+- **US25520W1071** (UK, fca_short_rise, 2026-12-31): Diversified Energy Company: aggregate net short up 1.75pp over 30 days, now 11.64%
 
 ## Watch
 
@@ -85,50 +86,43 @@ _Research signals, not advice. Backtests found no standalone edge after costs; u
 - **MNG.L** (UK, fca_short_fall, 2026-12-02): M&G PLC: aggregate net short down 0.51pp over 30 days, now 0.76%
 - **CRE.L** (UK, fca_short_fall, 2026-12-15): CONDUIT HOLDINGS LIMITED: aggregate net short down 0.61pp over 30 days, now 0.67%
 - **CH1107979838** (UK, fca_short_fall, 2026-12-15): R&S GROUP HOLDING AG: aggregate net short down 1.51pp over 30 days, now 7.73%
-- **BT-A.L** (UK, fca_short_fall, 2026-12-15): BT GROUP PLC: aggregate net short down 0.60pp over 30 days, now 1.94%
+- **BT-A.L** (UK, fca_short_fall, 2026-12-15): BT GROUP PLC: aggregate net short down 0.60pp over 30 days, now 1.85%
 - **ADM.L** (UK, fca_short_fall, 2026-12-15): ADMIRAL GROUP PLC: aggregate net short down 0.56pp over 30 days, now 1.79%
 - **ESNT.L** (UK, fca_short_fall, 2026-12-15): ESSENTRA PLC: aggregate net short down 0.52pp over 30 days, now 2.56%
-- **CTEC.L** (UK, fca_short_fall, 2026-12-15): CONVATEC GROUP PLC: aggregate net short down 0.66pp over 30 days, now 2.20%
+- **CTEC.L** (UK, fca_short_fall, 2026-12-15): CONVATEC GROUP PLC: aggregate net short down 0.66pp over 30 days, now 2.19%
 - **SPI.L** (UK, fca_short_fall, 2026-12-15): SPIRE HEALTHCARE GROUP PLC: aggregate net short down 1.42pp over 30 days, now 1.35%
 - **CH0126881561** (UK, fca_short_fall, 2026-12-17): Swiss Re AG: aggregate net short down 0.68pp over 30 days, now 1.50%
 - **GRG.L** (UK, fca_short_fall, 2026-12-17): GREGGS PLC: aggregate net short down 0.86pp over 30 days, now 3.85%
-- **OTB.L** (UK, fca_short_fall, 2026-12-18): ON THE BEACH GROUP PLC: aggregate net short down 0.72pp over 30 days, now 4.54%
+- **OTB.L** (UK, fca_short_fall, 2026-12-18): ON THE BEACH GROUP PLC: aggregate net short down 0.72pp over 30 days, now 4.55%
 - **MCG.L** (UK, fca_short_fall, 2026-12-21): Mobico Group PLC: aggregate net short down 1.30pp over 30 days, now 1.96%
 - **VCT.L** (UK, fca_short_fall, 2026-12-21): VICTREX PLC: aggregate net short down 0.65pp over 30 days, now 0.31%
-- **SVT.L** (UK, fca_short_fall, 2026-12-21): SEVERN TRENT PLC: aggregate net short down 0.67pp over 30 days, now 1.98%
+- **SVT.L** (UK, fca_short_fall, 2026-12-21): SEVERN TRENT PLC: aggregate net short down 0.67pp over 30 days, now 1.99%
 - **CAML.L** (UK, fca_short_fall, 2026-12-21): Central Asia Metals Plc: aggregate net short down 1.07pp over 30 days, now 0.91%
 - **AJB.L** (UK, fca_short_fall, 2026-12-21): AJ Bell Plc: aggregate net short down 0.63pp over 30 days, now nan%
 - **AT.L** (UK, fca_short_fall, 2026-12-21): ASHTEAD TECHNOLOGY HOLDINGS PLC: aggregate net short down 2.87pp over 30 days, now 0.49%
-- **BYIT.L** (UK, fca_short_fall, 2026-12-21): BYTES TECHNOLOGY GROUP PLC: aggregate net short down 0.93pp over 30 days, now 1.48%
 - **THG.L** (UK, fca_short_fall, 2026-12-21): THG PLC: aggregate net short down 0.61pp over 30 days, now 3.62%
 - **FUTR.L** (UK, fca_short_fall, 2026-12-21): FUTURE PLC: aggregate net short down 0.60pp over 30 days, now 4.12%
-- **HIK.L** (UK, fca_short_fall, 2026-12-22): HIKMA PHARMACEUTICALS PUBLIC LIMITED COMPANY: aggregate net short down 0.58pp over 30 days, now 1.08%
+- **HIK.L** (UK, fca_short_fall, 2026-12-22): HIKMA PHARMACEUTICALS PUBLIC LIMITED COMPANY: aggregate net short down 0.58pp over 30 days, now 1.06%
 - **MONY.L** (UK, fca_short_fall, 2026-12-22): MONY GROUP PLC: aggregate net short down 2.15pp over 30 days, now 1.40%
-- **BREE.L** (UK, fca_short_fall, 2026-12-22): Breedon Group Plc: aggregate net short down 1.00pp over 30 days, now 10.51%
 - **GB00BPK66X70** (UK, fca_short_fall, 2026-12-22): HELIX EXPLORATION PLC: aggregate net short down 0.59pp over 30 days, now nan%
 - **RWS.L** (UK, fca_short_fall, 2026-12-22): RWS HOLDINGS PLC: aggregate net short down 0.65pp over 30 days, now 1.87%
-- **PAF.L** (UK, fca_short_fall, 2026-12-23): Pan African Resources Plc: aggregate net short down 0.95pp over 30 days, now 7.40%
 - **ITRK.L** (UK, fca_short_fall, 2026-12-23): INTERTEK GROUP PLC: aggregate net short down 0.61pp over 30 days, now 0.33%
 - **HOC.L** (UK, fca_short_fall, 2026-12-23): HOCHSCHILD MINING PLC: aggregate net short down 0.68pp over 30 days, now 1.28%
 - **CRDA.L** (UK, fca_short_fall, 2026-12-23): CRODA INTERNATIONAL PUBLIC LIMITED COMPANY: aggregate net short down 0.71pp over 30 days, now 1.78%
 - **BCG.L** (UK, fca_short_fall, 2026-12-23): BALTIC CLASSIFIEDS GROUP PLC: aggregate net short down 0.93pp over 30 days, now 2.78%
 - **EVOK.L** (UK, fca_short_fall, 2026-12-23): Evoke plc: aggregate net short down 0.67pp over 30 days, now 0.80%
-- **YCA.L** (UK, fca_short_fall, 2026-12-23): YELLOW CAKE PLC: aggregate net short down 1.98pp over 30 days, now 14.93%
-- **BME.L** (UK, fca_short_fall, 2026-12-23): B&M European Value Retail PLC: aggregate net short down 2.37pp over 30 days, now 3.52%
+- **BME.L** (UK, fca_short_fall, 2026-12-23): B&M European Value Retail PLC: aggregate net short down 2.37pp over 30 days, now 3.48%
 - **NCC.L** (UK, fca_short_fall, 2026-12-24): NCC GROUP PLC: aggregate net short down 1.16pp over 30 days, now 1.37%
 - **GRI.L** (UK, fca_short_fall, 2026-12-24): GRAINGER PLC: aggregate net short down 1.04pp over 30 days, now 4.23%
-- **CHG.L** (UK, fca_short_fall, 2026-12-24): CHEMRING GROUP PLC: aggregate net short down 1.02pp over 30 days, now 8.74%
-- **COA.L** (UK, fca_short_fall, 2026-12-24): COATS GROUP PLC: aggregate net short down 0.92pp over 30 days, now 6.32%
-- **BOWL.L** (UK, fca_short_fall, 2026-12-24): HOLLYWOOD BOWL GROUP PLC: aggregate net short down 0.75pp over 30 days, now 2.19%
-- **CPI.L** (UK, fca_short_fall, 2026-12-24): CAPITA PLC: aggregate net short down 1.60pp over 30 days, now 6.46%
+- **CHG.L** (UK, fca_short_fall, 2026-12-24): CHEMRING GROUP PLC: aggregate net short down 1.02pp over 30 days, now 8.65%
 - **FR0012757854** (UK, fca_short_fall, 2026-12-29): SPIE SA: aggregate net short down 0.78pp over 30 days, now 3.01%
 - **AMS.L** (UK, fca_short_fall, 2026-12-29): ADVANCED MEDICAL SOLUTIONS GROUP PLC: aggregate net short down 1.60pp over 30 days, now nan%
 - **IMB.L** (UK, fca_short_fall, 2026-12-29): IMPERIAL BRANDS PLC: aggregate net short down 1.60pp over 30 days, now nan%
-- **PSN.L** (UK, fca_short_fall, 2026-12-29): PERSIMMON PUBLIC LIMITED COMPANY: aggregate net short down 0.71pp over 30 days, now 7.37%
-- **GBG.L** (UK, fca_short_fall, 2026-12-29): GB GROUP PLC: aggregate net short down 3.10pp over 30 days, now 4.81%
+- **PSN.L** (UK, fca_short_fall, 2026-12-29): PERSIMMON PUBLIC LIMITED COMPANY: aggregate net short down 0.71pp over 30 days, now 7.34%
+- **GBG.L** (UK, fca_short_fall, 2026-12-29): GB GROUP PLC: aggregate net short down 3.10pp over 30 days, now 4.77%
 - **ITV.L** (UK, fca_short_fall, 2026-12-29): ITV PLC: aggregate net short down 0.61pp over 30 days, now 3.47%
 - **STB.L** (UK, fca_short_fall, 2026-12-29): SECURE TRUST BANK PUBLIC LIMITED COMPANY: aggregate net short down 0.50pp over 30 days, now 0.88%
-- **OXB.L** (UK, fca_short_fall, 2026-12-29): OXFORD BIOMEDICA PLC: aggregate net short down 2.21pp over 30 days, now 6.89%
+- **OXB.L** (UK, fca_short_fall, 2026-12-29): OXFORD BIOMEDICA PLC: aggregate net short down 2.21pp over 30 days, now 6.88%
 - **CGEO.L** (UK, fca_short_fall, 2026-12-29): GEORGIA CAPITAL PLC: aggregate net short down 0.58pp over 30 days, now 0.71%
 - **ALRT.L** (UK, fca_short_fall, 2026-12-29): DEFENCE HOLDINGS PLC: aggregate net short down 0.62pp over 30 days, now 0.27%
 - **AML.L** (UK, fca_short_fall, 2026-12-29): Aston Martin Lagonda Global Holdings PLC: aggregate net short down 0.53pp over 30 days, now 3.76%
@@ -136,4 +130,14 @@ _Research signals, not advice. Backtests found no standalone edge after costs; u
 - **MAB1.L** (UK, fca_short_fall, 2026-12-29): MORTGAGE ADVICE BUREAU (HOLDINGS) PLC: aggregate net short down 0.67pp over 30 days, now 5.18%
 - **GEN.L** (UK, fca_short_fall, 2026-12-30): GENUIT GROUP PLC: aggregate net short down 1.11pp over 30 days, now 12.38%
 - **DOM.L** (UK, fca_short_fall, 2026-12-30): DOMINO'S PIZZA GROUP PLC: aggregate net short down 1.14pp over 30 days, now 8.15%
+- **CY0106002112** (UK, fca_short_fall, 2026-12-31): ATALAYA MINING PLC: aggregate net short down 0.69pp over 30 days, now 1.75%
+- **PAF.L** (UK, fca_short_fall, 2026-12-31): Pan African Resources Plc: aggregate net short down 0.81pp over 30 days, now 7.54%
+- **RCH.L** (UK, fca_short_fall, 2026-12-31): REACH PLC: aggregate net short down 0.58pp over 30 days, now 6.65%
+- **COA.L** (UK, fca_short_fall, 2026-12-31): COATS GROUP PLC: aggregate net short down 0.73pp over 30 days, now 6.51%
+- **BOWL.L** (UK, fca_short_fall, 2026-12-31): HOLLYWOOD BOWL GROUP PLC: aggregate net short down 0.65pp over 30 days, now 2.29%
+- **BREE.L** (UK, fca_short_fall, 2026-12-31): Breedon Group Plc: aggregate net short down 0.80pp over 30 days, now 10.71%
+- **BYIT.L** (UK, fca_short_fall, 2026-12-31): BYTES TECHNOLOGY GROUP PLC: aggregate net short down 1.22pp over 30 days, now 1.19%
+- **CPI.L** (UK, fca_short_fall, 2026-12-31): CAPITA PLC: aggregate net short down 1.85pp over 30 days, now 6.21%
+- **PTEC.L** (UK, fca_short_fall, 2026-12-31): PLAYTECH PLC: aggregate net short down 0.64pp over 30 days, now 3.17%
+- **YCA.L** (UK, fca_short_fall, 2026-12-31): YELLOW CAKE PLC: aggregate net short down 2.11pp over 30 days, now 14.80%
 

@@ -7,18 +7,18 @@
    "side": "long",
    "cost": 0.025,
    "logged": 30,
-   "priced": 6,
+   "priced": 7,
    "ready": false,
    "sizing": {
     "leverage": 0.0,
-    "text": "None: 6 priced signals, too few to judge (need 30)."
+    "text": "None: 7 priced signals, too few to judge (need 30)."
    }
   },
   {
    "signal": "FCA short rises, shorted",
    "side": "short",
    "cost": 0.017,
-   "logged": 829,
+   "logged": 861,
    "priced": 190,
    "ready": true,
    "study": "FCA short rises, shorted",
