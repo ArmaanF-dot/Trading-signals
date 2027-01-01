@@ -15,9 +15,9 @@ Judge it on the main test once 400 bets have settled. Before that, luck decides 
 |---|---|---|---|---|---|
 | 2027-01-02 | 15:00 | Arsenal v Ipswich | Arsenal | 1.17 | 1.19 |
 | 2027-01-02 | 19:45 | Monza v Milan | Monza | 4.75 | 4.80 |
-| 2027-01-02 | 20:00 | Toulouse v Angers | Toulouse | 1.50 | 1.53 |
-| 2027-01-02 | 20:00 | Monaco v Nice | Nice | 3.90 | 3.95 |
 | 2027-01-02 | 20:00 | Espanol v Barcelona | Barcelona | 1.17 | 1.19 |
+| 2027-01-02 | 20:00 | Monaco v Nice | Nice | 3.90 | 3.95 |
+| 2027-01-02 | 20:00 | Toulouse v Angers | Toulouse | 1.50 | 1.53 |
 | 2027-01-03 | 14:00 | Udinese v Atalanta | Atalanta | 2.10 | 2.12 |
 | 2027-01-03 | 16:15 | Lille v Strasbourg | Strasbourg | 4.20 | 4.20 |
 | 2027-01-03 | 16:30 | Man City v Tottenham | Tottenham | 5.00 | 5.10 |
