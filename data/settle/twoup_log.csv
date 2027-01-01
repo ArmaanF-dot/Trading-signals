@@ -1,4 +1,12 @@
 stage,date,home,away,side,div,time,logged,back,lay,two,won,profit
 before,2026-12-26,Hull,Liverpool,A,E0,17:30,2026-12-26 15:02,1.57,1.6,0.0,0.0,-0.0262
+before,2027-01-02,Arsenal,Ipswich,H,E0,15:00,2027-01-01 18:28,1.17,1.19,,,
+before,2027-01-02,Espanol,Barcelona,A,SP1,20:00,2027-01-01 18:28,1.17,1.19,,,
+before,2027-01-02,Monaco,Nice,A,F1,20:00,2027-01-01 18:28,3.9,3.95,,,
+before,2027-01-02,Monza,Milan,H,I1,19:45,2027-01-01 18:28,4.75,4.8,,,
+before,2027-01-02,Toulouse,Angers,H,F1,20:00,2027-01-01 18:28,1.5,1.53,,,
+before,2027-01-03,Lille,Strasbourg,A,F1,16:15,2027-01-01 18:28,4.2,4.2,,,
+before,2027-01-03,Man City,Tottenham,A,E0,16:30,2027-01-01 18:28,5.0,5.1,,,
+before,2027-01-03,Udinese,Atalanta,A,I1,14:00,2027-01-01 18:28,2.1,2.12,,,
 close,2026-12-27,Hearts,Hibernian,H,SC0,12:00,2026-12-29 18:16,1.55,1.58,0.0,1.0,-0.02628
 close,2026-12-29,Everton,Man City,A,E0,20:15,2026-12-31 18:05,1.57,1.6,0.0,0.0,-0.0262
